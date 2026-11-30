@@ -1,12 +1,40 @@
 {
   "version": 2,
-  "total": 116,
+  "total": 117,
   "pageSize": 50,
   "page": 3,
   "pages": 3,
   "previous": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "next": null,
   "items": [
+    {
+      "id": "pourquoi-certaines-croyances-resistent-a-toute-b967",
+      "title": "Pourquoi certaines croyances ne vacillent jamais, même face aux preuves ?",
+      "format": "video",
+      "publishedAt": "2026-10-01T22:30:11.248Z",
+      "durationSeconds": 661,
+      "rubric": {
+        "id": "esprit-critique",
+        "name": "Esprit critique"
+      },
+      "claim": null,
+      "technique": {
+        "id": "infalsifiabilite",
+        "name": "L'affirmation à l'épreuve de tout"
+      },
+      "techniques": [],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "wIGW-ulElfk",
+        "url": "https://www.youtube.com/watch?v=wIGW-ulElfk",
+        "thumbnail": "https://i.ytimg.com/vi/wIGW-ulElfk/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/pourquoi-certaines-croyances-resistent-a-toute-b967/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/pourquoi-certaines-croyances-resistent-a-toute-b967.json"
+      }
+    },
     {
       "id": "le-coran-decrit-il-vraiment-le-developpement-de-l-3f84",
       "title": "Miracle scientifique du Coran : l'embryon décrit il y a 1400 ans ? Nutfa, alaqa, mudgha",

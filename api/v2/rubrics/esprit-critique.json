@@ -5,6 +5,51 @@
   "description": "biais cognitifs, sophismes, manipulation, complotisme, ce qui fait qu'on croit",
   "items": [
     {
+      "id": "lemurie-1e34",
+      "title": "Luc Bodin et la Lémurie : un continent imaginé pour des lémuriens (partie 1/2)",
+      "format": "short",
+      "publishedAt": "2026-11-30T10:30:50.125Z",
+      "durationSeconds": 134,
+      "rubric": {
+        "id": "esprit-critique",
+        "name": "Esprit critique"
+      },
+      "claim": {
+        "statement": "La Lémurie, continent aujourd'hui englouti, a abrité la première civilisation humaine. Elle était peuplée d'ancêtres éthérés en harmonie avec les énergies subtiles, qui ont ensuite fondé de nombreuses civilisations de l'Amérique au Tibet, en passant par la Chine et l'Australie.",
+        "verdict": "faux",
+        "verdictLabel": "Faux"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "argument-autorite",
+          "name": "L'argument d'autorité"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": {
+        "title": "Les pyramides virtuelles de Lémurie",
+        "channel": "Luc Bodin - Chaîne Officielle",
+        "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+      },
+      "series": {
+        "part": 1,
+        "parts": 2
+      },
+      "youtube": {
+        "id": "kWnymGYgWx8",
+        "url": "https://www.youtube.com/watch?v=kWnymGYgWx8",
+        "thumbnail": "https://i.ytimg.com/vi/kWnymGYgWx8/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-1e34/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-1e34.json"
+      }
+    },
+    {
       "id": "les-10-sophismes-preferes-des-apologetes-7e62",
       "title": "Prouver Dieu par la logique : quels arguments tiennent vraiment ?",
       "format": "short",

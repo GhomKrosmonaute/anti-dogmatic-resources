@@ -1,9 +1,239 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-09T14:01:06.327Z",
+  "generatedAt": "2026-11-30T10:31:50.332Z",
   "license": "CC BY 4.0",
   "site": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources",
   "videos": [
+    {
+      "id": "lemurie-1e34",
+      "title": "Luc Bodin et la Lémurie : un continent imaginé pour des lémuriens (partie 1/2)",
+      "format": "short",
+      "publishedAt": "2026-11-30T10:30:50.125Z",
+      "durationSeconds": 134,
+      "rubric": {
+        "id": "esprit-critique",
+        "name": "Esprit critique"
+      },
+      "claim": {
+        "statement": "La Lémurie, continent aujourd'hui englouti, a abrité la première civilisation humaine. Elle était peuplée d'ancêtres éthérés en harmonie avec les énergies subtiles, qui ont ensuite fondé de nombreuses civilisations de l'Amérique au Tibet, en passant par la Chine et l'Australie.",
+        "verdict": "faux",
+        "verdictLabel": "Faux",
+        "summary": "La Lémurie n'est pas un souvenir caché de l'humanité : c'est une hypothèse de zoologiste du XIXe siècle, reprise en 1888 par Helena Blavatsky. La tectonique des plaques puis la dispersion des mammifères sur des radeaux naturels l'ont rendue superflue. Le fragment de croûte ancienne étudié sous l'île Maurice est réel, mais il ne livre aucune trace humaine et ne prouve aucune civilisation."
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "argument-autorite",
+          "name": "L'argument d'autorité"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": {
+        "title": "Les pyramides virtuelles de Lémurie",
+        "channel": "Luc Bodin - Chaîne Officielle",
+        "channelId": "UC3-xNShNjWGs0InTjVHz48A",
+        "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk",
+        "passages": [
+          {
+            "text": "De l’Amérique au Tibet, en passant par la Chine et l’Australie, ils seraient à l’origine de nombreuses civilisations."
+          },
+          {
+            "text": "Selon l’histoire secrète de l’humanité, la Lémurie aurait accueilli la première civilisation humaine."
+          }
+        ]
+      },
+      "series": {
+        "part": 1,
+        "parts": 2
+      },
+      "youtube": {
+        "id": "kWnymGYgWx8",
+        "url": "https://www.youtube.com/watch?v=kWnymGYgWx8",
+        "thumbnail": "https://i.ytimg.com/vi/kWnymGYgWx8/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-1e34/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-1e34.json"
+      },
+      "facts": [
+        {
+          "text": "Le nom « Lémurie » vient du zoologiste Philip Sclater. Au XIXe siècle, il supposait sur des bases zoologiques une terre submergée allant de Madagascar à Ceylan et Sumatra, pour expliquer la répartition des lémuriens.",
+          "status": "waived",
+          "note": "Gardée sans source vérifiée, par décision de la chaîne : regardée et validée par Ɠɧॐ (Discord)",
+          "sources": [
+            {
+              "title": "The Lost Land of Lemuria: Fabulous Geographies, Catastrophic Histories",
+              "publisher": "University of California Press",
+              "url": "https://muse.jhu.edu/book/25686"
+            },
+            {
+              "title": "Lemuria (extrait de Sclater, « The Mammals of Madagascar », Quarterly Journal of Science, vol. 1, 1864, p. 219)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lemuria"
+            },
+            {
+              "title": "A Geologist's Dream: The Lost Continent of Lemuria",
+              "publisher": "Scientific American",
+              "url": "https://www.scientificamerican.com/blog/history-of-geology/a-geologists-dream-the-lost-continent-of-lemuria/"
+            },
+            {
+              "title": "H. P. Blavatsky, The Secret Doctrine, vol. II",
+              "publisher": "United Lodge of Theosophists, India",
+              "url": "https://www.ultindia.org/books/hpb/sd-ii.html"
+            },
+            {
+              "title": "The Malagasy primate radiation (Susan Cachel, dans Fossil Primates, 2015)",
+              "publisher": "Cambridge University Press",
+              "url": "https://www.cambridge.org/core/product/2619ED25EB7D0AA0A25B222B3BC48D2C"
+            },
+            {
+              "title": "A. R. Wallace, Island Life (1880)",
+              "publisher": "Darwin Online",
+              "url": "https://darwin-online.org.uk/converted/Ancillary/1880_IslandLife_S721/1880_IslandLife_S721.html"
+            }
+          ]
+        },
+        {
+          "text": "En 1888, dans The Secret Doctrine, Helena Blavatsky reprend explicitement le nom « Lemuria » à Sclater et y place sa « troisième race ».",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "H. P. Blavatsky, The Secret Doctrine, vol. II",
+              "publisher": "United Lodge of Theosophists, India",
+              "url": "https://www.ultindia.org/books/hpb/sd-ii.html"
+            },
+            {
+              "title": "H. P. Blavatsky, The Secret Doctrine, vol. II",
+              "publisher": "Theosophical Society (Pasadena)",
+              "url": "https://theosociety.org/pasadena/sd/sd2-1-12.htm"
+            }
+          ]
+        },
+        {
+          "text": "L'idée de Lémurie est passée d'une hypothèse de la science du XIXe siècle à l'occultisme euro-américain.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The Lost Land of Lemuria: Fabulous Geographies, Catastrophic Histories",
+              "publisher": "University of California Press",
+              "url": "https://muse.jhu.edu/book/25686"
+            }
+          ]
+        },
+        {
+          "text": "La tectonique des plaques a rendu superflue l'hypothèse d'une terre engloutie reliant Madagascar à l'Inde.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Lemuria (extrait de Sclater, « The Mammals of Madagascar », Quarterly Journal of Science, vol. 1, 1864, p. 219)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lemuria"
+            },
+            {
+              "title": "The Bizarre Tale Of Lemuria: A Long-Lost Continent Inspired By Lemurs",
+              "publisher": "IFLScience",
+              "url": "https://www.iflscience.com/the-bizarre-tale-of-lemuria-a-long-lost-continent-inspired-by-lemurs-68041"
+            },
+            {
+              "title": "Masters, de Wit & Asher (2006), Reconciling the origins of Africa, India and Madagascar with vertebrate dispersal scenarios, Folia Primatologica",
+              "publisher": "PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17053327/"
+            }
+          ]
+        },
+        {
+          "text": "Ali et Huber (Nature, 2010) montrent qu'au Paléogène les courants de surface allaient de l'Afrique de l'Est vers Madagascar. Ce résultat rend plausible l'arrivée des mammifères sur des radeaux naturels, sans pont terrestre.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Mammalian biodiversity on Madagascar controlled by ocean currents",
+              "publisher": "Nature, 463, p. 653-656",
+              "url": "https://docs.lib.purdue.edu/easpubs/18"
+            },
+            {
+              "title": "Mammalian biodiversity on Madagascar controlled by ocean currents",
+              "publisher": "IDEAS/RePEc",
+              "url": "https://ideas.repec.org/a/nat/nature/v463y2010i7281d10.1038_nature08706.html"
+            }
+          ]
+        },
+        {
+          "text": "Ashwal, Wiedenbeck et Torsvik (Nature Communications, 2017) décrivent à l'île Maurice des zircons vieux de 2,5 à 3 milliards d'années. Ces zircons révèlent un fragment de croûte continentale ancienne autrefois lié à Madagascar et à l'Inde.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Archaean zircons in Miocene oceanic hotspot rocks establish ancient continental crust beneath Mauritius",
+              "publisher": "Nature Communications, 8, 14086",
+              "url": "https://wiredspace.wits.ac.za/handle/10539/23325"
+            },
+            {
+              "title": "Why this small continental fragment in the Indian Ocean matters",
+              "publisher": "University of the Witwatersrand",
+              "url": "https://www.wits.ac.za/news/latest-news/in-their-own-words/2017/2017-02/why-this-small-continental-fragment-in-the-indian-ocean-matters.html"
+            }
+          ]
+        },
+        {
+          "text": "Le fragment de croûte ancienne étudié sous l'île Maurice est un résultat purement géologique. Il ne porte sur aucune civilisation et ne fournit aucune trace humaine.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Archaean zircons in Miocene oceanic hotspot rocks establish ancient continental crust beneath Mauritius",
+              "publisher": "Nature Communications, 8, 14086",
+              "url": "https://wiredspace.wits.ac.za/handle/10539/23325"
+            },
+            {
+              "title": "Why this small continental fragment in the Indian Ocean matters",
+              "publisher": "University of the Witwatersrand",
+              "url": "https://www.wits.ac.za/news/latest-news/in-their-own-words/2017/2017-02/why-this-small-continental-fragment-in-the-indian-ocean-matters.html"
+            }
+          ]
+        },
+        {
+          "text": "Aucune donnée ne montre qu'une terre engloutie de l'océan Indien ait abrité des humains, encore moins la première civilisation humaine.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Why this small continental fragment in the Indian Ocean matters",
+              "publisher": "University of the Witwatersrand",
+              "url": "https://www.wits.ac.za/news/latest-news/in-their-own-words/2017/2017-02/why-this-small-continental-fragment-in-the-indian-ocean-matters.html"
+            },
+            {
+              "title": "When and how did modern humans (Homo sapiens) spread out of Africa?",
+              "publisher": "Natural History Museum",
+              "url": "https://www.nhm.ac.uk/discover/when-how-did-modern-humans-homo-sapiens-spread-out-of-africa.html"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "kind": "not_required",
+        "approximations": [
+          {
+            "excerpt": "En 2017, Ashwal et ses collègues y décrivent des cristaux de zircon vieux de deux milliards et demi à trois milliards d'années, restes d'une croûte continentale jadis soudée à Madagascar et à l'Inde.",
+            "note": "La fourchette d'âge des zircons est un ordre de grandeur sans lien avec la santé. L'argument ne dépend pas de sa valeur exacte : il repose sur l'absence de toute trace humaine."
+          },
+          {
+            "excerpt": "Ce mot vient du zoologiste Philip Sclater : au dix-neuvième siècle, pour expliquer les lémuriens de Madagascar, il imagine une terre submergée s'étendant jusqu'à Ceylan et Sumatra.",
+            "note": "La datation « au dix-neuvième siècle » et l'étendue géographique sont volontairement générales. L'argument sur l'origine zoologique du nom ne dépend pas d'une plus grande précision."
+          }
+        ]
+      },
+      "references": [],
+      "next": null,
+      "shorts": [],
+      "corrections": []
+    },
     {
       "id": "le-son-cree-t-il-la-realite-ed71",
       "title": "Lilou Macé et la note qui guérit : où est le groupe témoin ? (partie 3/3)",
@@ -44416,6 +44646,57 @@
       "url": "https://www.youtube.com/channel/UC3-xNShNjWGs0InTjVHz48A",
       "subscribers": 283000,
       "answers": [
+        {
+          "examined": {
+            "title": "Les pyramides virtuelles de Lémurie",
+            "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+          },
+          "video": {
+            "id": "lemurie-1e34",
+            "title": "Luc Bodin et la Lémurie : un continent imaginé pour des lémuriens (partie 1/2)",
+            "format": "short",
+            "publishedAt": "2026-11-30T10:30:50.125Z",
+            "durationSeconds": 134,
+            "rubric": {
+              "id": "esprit-critique",
+              "name": "Esprit critique"
+            },
+            "claim": {
+              "statement": "La Lémurie, continent aujourd'hui englouti, a abrité la première civilisation humaine. Elle était peuplée d'ancêtres éthérés en harmonie avec les énergies subtiles, qui ont ensuite fondé de nombreuses civilisations de l'Amérique au Tibet, en passant par la Chine et l'Australie.",
+              "verdict": "faux",
+              "verdictLabel": "Faux"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "argument-autorite",
+                "name": "L'argument d'autorité"
+              },
+              {
+                "id": "infalsifiabilite",
+                "name": "L'affirmation à l'épreuve de tout"
+              }
+            ],
+            "answers": {
+              "title": "Les pyramides virtuelles de Lémurie",
+              "channel": "Luc Bodin - Chaîne Officielle",
+              "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+            },
+            "series": {
+              "part": 1,
+              "parts": 2
+            },
+            "youtube": {
+              "id": "kWnymGYgWx8",
+              "url": "https://www.youtube.com/watch?v=kWnymGYgWx8",
+              "thumbnail": "https://i.ytimg.com/vi/kWnymGYgWx8/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-1e34/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-1e34.json"
+            }
+          }
+        },
         {
           "examined": {
             "title": "La médecine de l’invisible",

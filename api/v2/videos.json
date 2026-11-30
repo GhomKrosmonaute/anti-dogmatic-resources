@@ -1,12 +1,57 @@
 {
   "version": 2,
-  "total": 116,
+  "total": 117,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "lemurie-1e34",
+      "title": "Luc Bodin et la Lémurie : un continent imaginé pour des lémuriens (partie 1/2)",
+      "format": "short",
+      "publishedAt": "2026-11-30T10:30:50.125Z",
+      "durationSeconds": 134,
+      "rubric": {
+        "id": "esprit-critique",
+        "name": "Esprit critique"
+      },
+      "claim": {
+        "statement": "La Lémurie, continent aujourd'hui englouti, a abrité la première civilisation humaine. Elle était peuplée d'ancêtres éthérés en harmonie avec les énergies subtiles, qui ont ensuite fondé de nombreuses civilisations de l'Amérique au Tibet, en passant par la Chine et l'Australie.",
+        "verdict": "faux",
+        "verdictLabel": "Faux"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "argument-autorite",
+          "name": "L'argument d'autorité"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": {
+        "title": "Les pyramides virtuelles de Lémurie",
+        "channel": "Luc Bodin - Chaîne Officielle",
+        "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+      },
+      "series": {
+        "part": 1,
+        "parts": 2
+      },
+      "youtube": {
+        "id": "kWnymGYgWx8",
+        "url": "https://www.youtube.com/watch?v=kWnymGYgWx8",
+        "thumbnail": "https://i.ytimg.com/vi/kWnymGYgWx8/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-1e34/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-1e34.json"
+      }
+    },
     {
       "id": "le-son-cree-t-il-la-realite-ed71",
       "title": "Lilou Macé et la note qui guérit : où est le groupe témoin ? (partie 3/3)",
@@ -1939,44 +1984,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-ame-survit-elle-a-la-mort-e8ea/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-ame-survit-elle-a-la-mort-e8ea.json"
-      }
-    },
-    {
-      "id": "ton-signe-astrologique-influence-t-il-vraiment-ta-ea87",
-      "title": "Ton signe astrologique influence-t-il vraiment ta personnalité ? Ce que dit la science",
-      "format": "short",
-      "publishedAt": "2026-10-11T15:30:04.719Z",
-      "durationSeconds": 126,
-      "rubric": {
-        "id": "pseudo-sciences",
-        "name": "Pseudo-sciences et charlatans"
-      },
-      "claim": {
-        "statement": "Ton signe astrologique et ton thème natal reflètent ta personnalité : la position des astres à ta naissance façonne ton caractère.",
-        "verdict": "faux",
-        "verdictLabel": "Faux"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "appel-a-l-anciennete",
-          "name": "L'appel à l'ancienneté"
-        },
-        {
-          "id": "temoignage-inverifiable",
-          "name": "Le témoignage invérifiable"
-        }
-      ],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "P457umeg3A0",
-        "url": "https://www.youtube.com/watch?v=P457umeg3A0",
-        "thumbnail": "https://i.ytimg.com/vi/P457umeg3A0/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/ton-signe-astrologique-influence-t-il-vraiment-ta-ea87/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/ton-signe-astrologique-influence-t-il-vraiment-ta-ea87.json"
       }
     }
   ],

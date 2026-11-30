@@ -1,12 +1,50 @@
 {
   "version": 2,
-  "total": 116,
+  "total": 117,
   "pageSize": 50,
   "page": 2,
   "pages": 3,
   "previous": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-1.json",
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-3.json",
   "items": [
+    {
+      "id": "ton-signe-astrologique-influence-t-il-vraiment-ta-ea87",
+      "title": "Ton signe astrologique influence-t-il vraiment ta personnalité ? Ce que dit la science",
+      "format": "short",
+      "publishedAt": "2026-10-11T15:30:04.719Z",
+      "durationSeconds": 126,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "Ton signe astrologique et ton thème natal reflètent ta personnalité : la position des astres à ta naissance façonne ton caractère.",
+        "verdict": "faux",
+        "verdictLabel": "Faux"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "appel-a-l-anciennete",
+          "name": "L'appel à l'ancienneté"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "P457umeg3A0",
+        "url": "https://www.youtube.com/watch?v=P457umeg3A0",
+        "thumbnail": "https://i.ytimg.com/vi/P457umeg3A0/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/ton-signe-astrologique-influence-t-il-vraiment-ta-ea87/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/ton-signe-astrologique-influence-t-il-vraiment-ta-ea87.json"
+      }
+    },
     {
       "id": "les-coupeurs-de-feu-et-les-magnetiseurs-peuvent-d387",
       "title": "Le secret du coupeur de feu : peut-il vraiment soulager une brûlure à distance ?",
@@ -1894,34 +1932,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-fer-est-il-vraiment-descendu-du-ciel-af91/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-fer-est-il-vraiment-descendu-du-ciel-af91.json"
-      }
-    },
-    {
-      "id": "pourquoi-certaines-croyances-resistent-a-toute-b967",
-      "title": "Pourquoi certaines croyances ne vacillent jamais, même face aux preuves ?",
-      "format": "video",
-      "publishedAt": "2026-10-01T22:30:11.248Z",
-      "durationSeconds": 661,
-      "rubric": {
-        "id": "esprit-critique",
-        "name": "Esprit critique"
-      },
-      "claim": null,
-      "technique": {
-        "id": "infalsifiabilite",
-        "name": "L'affirmation à l'épreuve de tout"
-      },
-      "techniques": [],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "wIGW-ulElfk",
-        "url": "https://www.youtube.com/watch?v=wIGW-ulElfk",
-        "thumbnail": "https://i.ytimg.com/vi/wIGW-ulElfk/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/pourquoi-certaines-croyances-resistent-a-toute-b967/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/pourquoi-certaines-croyances-resistent-a-toute-b967.json"
       }
     }
   ]
