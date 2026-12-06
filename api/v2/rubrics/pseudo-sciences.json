@@ -5,6 +5,48 @@
   "description": "astrologie, voyance, numérologie, tarot, médecines alternatives, bullshit quantique, lithothérapie, développement personnel",
   "items": [
     {
+      "id": "l-astrologie-chinoise-animal-et-element-peut-elle-5249",
+      "title": "Astrologie chinoise : ton animal et ton élément révèlent-ils vraiment ton destin ?",
+      "format": "video",
+      "publishedAt": "2026-12-06T20:15:17.727Z",
+      "durationSeconds": 698,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "L'animal et l'élément de ton année de naissance façonnent ton caractère et annoncent les grandes étapes de ton destin, y compris tes années à risque.",
+        "verdict": "non_demontre",
+        "verdictLabel": "Non démontré"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "appel-a-l-anciennete",
+          "name": "L'appel à l'ancienneté"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "mKNaGpA2eNM",
+        "url": "https://www.youtube.com/watch?v=mKNaGpA2eNM",
+        "thumbnail": "https://i.ytimg.com/vi/mKNaGpA2eNM/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-astrologie-chinoise-animal-et-element-peut-elle-5249/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-astrologie-chinoise-animal-et-element-peut-elle-5249.json"
+      }
+    },
+    {
       "id": "medecine-quantique-et-bioresonance-f6d4",
       "title": "Biorésonance et médecine quantique : les fréquences du corps peuvent-elles soigner ?",
       "format": "video",

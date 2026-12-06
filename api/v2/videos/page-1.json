@@ -1,12 +1,54 @@
 {
   "version": 2,
-  "total": 118,
+  "total": 119,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "l-astrologie-chinoise-animal-et-element-peut-elle-5249",
+      "title": "Astrologie chinoise : ton animal et ton élément révèlent-ils vraiment ton destin ?",
+      "format": "video",
+      "publishedAt": "2026-12-06T20:15:17.727Z",
+      "durationSeconds": 698,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "L'animal et l'élément de ton année de naissance façonnent ton caractère et annoncent les grandes étapes de ton destin, y compris tes années à risque.",
+        "verdict": "non_demontre",
+        "verdictLabel": "Non démontré"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "appel-a-l-anciennete",
+          "name": "L'appel à l'ancienneté"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "mKNaGpA2eNM",
+        "url": "https://www.youtube.com/watch?v=mKNaGpA2eNM",
+        "thumbnail": "https://i.ytimg.com/vi/mKNaGpA2eNM/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-astrologie-chinoise-animal-et-element-peut-elle-5249/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-astrologie-chinoise-animal-et-element-peut-elle-5249.json"
+      }
+    },
     {
       "id": "le-petit-cerveau-du-c-ur-4037",
       "title": "Non, Lilou Macé, le « petit cerveau » du cœur ne pense pas",
@@ -1942,44 +1984,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-critere-de-refutabilite-de-karl-popper-0539/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-critere-de-refutabilite-de-karl-popper-0539.json"
-      }
-    },
-    {
-      "id": "le-tarot-peut-il-vraiment-predire-l-avenir-5bbe",
-      "title": "Le tarot peut-il vraiment prédire ton avenir ? L'histoire secrète des cartes",
-      "format": "short",
-      "publishedAt": "2026-10-11T16:15:04.293Z",
-      "durationSeconds": 132,
-      "rubric": {
-        "id": "pseudo-sciences",
-        "name": "Pseudo-sciences et charlatans"
-      },
-      "claim": {
-        "statement": "Les cartes du tarot, langage symbolique hérité de l'Égypte ancienne, permettent de prédire l'avenir de celui qui les consulte.",
-        "verdict": "non_demontre",
-        "verdictLabel": "Non démontré"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "appel-a-l-anciennete",
-          "name": "L'appel à l'ancienneté"
-        },
-        {
-          "id": "selection-des-cas",
-          "name": "Le tri des cas favorables"
-        }
-      ],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "2QgUAURxKA4",
-        "url": "https://www.youtube.com/watch?v=2QgUAURxKA4",
-        "thumbnail": "https://i.ytimg.com/vi/2QgUAURxKA4/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-tarot-peut-il-vraiment-predire-l-avenir-5bbe/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-tarot-peut-il-vraiment-predire-l-avenir-5bbe.json"
       }
     }
   ]

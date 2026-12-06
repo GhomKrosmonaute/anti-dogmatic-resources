@@ -1,9 +1,431 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T00:34:19.591Z",
+  "generatedAt": "2026-12-06T20:16:18.058Z",
   "license": "CC BY 4.0",
   "site": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources",
   "videos": [
+    {
+      "id": "l-astrologie-chinoise-animal-et-element-peut-elle-5249",
+      "title": "Astrologie chinoise : ton animal et ton élément révèlent-ils vraiment ton destin ?",
+      "format": "video",
+      "publishedAt": "2026-12-06T20:15:17.727Z",
+      "durationSeconds": 698,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "L'animal et l'élément de ton année de naissance façonnent ton caractère et annoncent les grandes étapes de ton destin, y compris tes années à risque.",
+        "verdict": "non_demontre",
+        "verdictLabel": "Non démontré",
+        "summary": "Rien ne montre que l'animal ou l'élément d'une année décrive une personne ou annonce son avenir : le système range des centaines de millions de gens sous un même signe, ne s'accorde pas sur la date où l'année commence, et l'astrologie natale échoue au test en aveugle de Carlson (1985). Les seuls effets mesurés, comme la chute des naissances japonaises de 1966, passent par la croyance des gens, pas par le signe."
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "appel-a-l-anciennete",
+          "name": "L'appel à l'ancienneté"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "mKNaGpA2eNM",
+        "url": "https://www.youtube.com/watch?v=mKNaGpA2eNM",
+        "thumbnail": "https://i.ytimg.com/vi/mKNaGpA2eNM/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-astrologie-chinoise-animal-et-element-peut-elle-5249/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-astrologie-chinoise-animal-et-element-peut-elle-5249.json"
+      },
+      "facts": [
+        {
+          "text": "Le cycle chinois compte douze animaux, un par année, dans l'ordre Rat, Buffle, Tigre, Lièvre, Dragon, Serpent, Cheval, Chèvre, Singe, Coq, Chien, Cochon.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Chinese zodiac",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6IpRDTPQVIYUYIW4JCRH4QM4IobjMeXkOVbKYK31p_krhet97_gcpLV9Dhc1UzXPCE672oiacVrURA9apgtHiFnOhaOQLSWqZWnyp7xPbCcQa3ySLc1_BO3PEEAGd3x1c5gbTEQ=="
+            }
+          ]
+        },
+        {
+          "text": "Une légende populaire explique l'ordre des animaux par une course organisée par l'Empereur de Jade, que le Rat gagne en sautant du dos du Buffle.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Chinese zodiac",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6IpRDTPQVIYUYIW4JCRH4QM4IobjMeXkOVbKYK31p_krhet97_gcpLV9Dhc1UzXPCE672oiacVrURA9apgtHiFnOhaOQLSWqZWnyp7xPbCcQa3ySLc1_BO3PEEAGd3x1c5gbTEQ=="
+            },
+            {
+              "title": "The Great Race and the Chinese Zodiac",
+              "publisher": "Museum of Chinese in America (MOCA)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwJRGKbJvjjxa9NDGCDZ9ZFh_WrPooCBlWoQ514YxXP3R3h9GwpXcsR_QLXByXqyyZsdRNACCMVFb9I2jASmTqxLuj-ThJh94QyMp0JTAdP6fE80DtIY6HcemzoSx8vYW7Ovh1j5YBDl03B6TF6QCEHBJwpq68tihZBK7Q9QHU9H4zEQxcn-pyPcomZTPhLiSN"
+            }
+          ]
+        },
+        {
+          "text": "La tradition attribue à chaque animal des traits de caractère (Rat ingénieux, Buffle endurant, Tigre audacieux, Serpent intuitif, Cheval indépendant, Coq franc, etc.).",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Chinese zodiac",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6IpRDTPQVIYUYIW4JCRH4QM4IobjMeXkOVbKYK31p_krhet97_gcpLV9Dhc1UzXPCE672oiacVrURA9apgtHiFnOhaOQLSWqZWnyp7xPbCcQa3ySLc1_BO3PEEAGd3x1c5gbTEQ=="
+            }
+          ]
+        },
+        {
+          "text": "Jupiter met environ douze ans (11,86 ans) à faire le tour du ciel ; les astronomes chinois anciens l'appelaient l'étoile de l'année (suixing) et rattachaient le cycle de douze ans à son mouvement.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Jupiter Fact Sheet",
+              "publisher": "NASA",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9DZ9wzSdYS0LSBohyKT3NS_CdyUb6NrvVBvX31pRbCOd5NJxlIFoVP9ZWgHALy1tr_RZM3XfOvDJleeHTT0hmm3cwnUrs2Hr5j9TB7q2-c30Nn8k_6AbfIkEKDtSPI5v0fFg5kPsZaD80qqhzkwmTsZxWyGge"
+            },
+            {
+              "title": "Early Chinese Astronomy and the Twelve Jupiter Stations (Suixing)",
+              "publisher": "Lehigh University",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuMDbue8c_muHOFH_Zcp7h2-NruGf57Hkx6HqirYciZQGKJRZXpDIySQpAUa-FPQDy9No7Nb6xWGzln65_pzuOTNdQX3nncE-V0vH9eZkxhTmL1iuvRtVWG-qBNwqlIRuYgAnhnXzdqjU="
+            }
+          ]
+        },
+        {
+          "text": "Les cinq phases (wuxing) sont le Bois, le Feu, la Terre, le Métal et l'Eau, liées par un cycle d'engendrement et un cycle d'opposition.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Wuxing",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM05jDyVyruD2qpe7g_kPpYbstKBGkW8lhDm_vlSOfcsFJQR0wCkqGtXVULn0DqXKAdkxzIgLHZpxqOsMzVSi7BMFDEL9LNyTVcYMhAs20PacJnwBTbfTRnKOLOQ=="
+            }
+          ]
+        },
+        {
+          "text": "L'élément de l'année se déduit de son dernier chiffre : 0-1 Métal, 2-3 Eau, 4-5 Bois, 6-7 Feu, 8-9 Terre.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Sexagenary cycle (Ganzhi)",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdIe9txbSzuwbaWIbXo6vTMbRzQlSp73wSYpYCnf3kjqMkSCrRhae3Fqz3VNX1P3pv0LifMNYTnOr3ae7tnOx7k6aDX-yzEh-p84eKxL73SqpmZwoHQl3YutEYG5cTPapmOLmErhYh4Q=="
+            }
+          ]
+        },
+        {
+          "text": "Les dix tiges célestes et les douze branches terrestres forment un cycle de soixante ans ; 1966 et 2026 sont des années du Cheval de feu.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Sexagenary cycle (Ganzhi)",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdIe9txbSzuwbaWIbXo6vTMbRzQlSp73wSYpYCnf3kjqMkSCrRhae3Fqz3VNX1P3pv0LifMNYTnOr3ae7tnOx7k6aDX-yzEh-p84eKxL73SqpmZwoHQl3YutEYG5cTPapmOLmErhYh4Q=="
+            }
+          ]
+        },
+        {
+          "text": "Le calendrier chinois est lunisolaire ; le Nouvel An tombe en règle générale à la deuxième nouvelle lune après le solstice d'hiver, entre le 21 janvier et le 20 février.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Lunar New Year (Chinese New Year)",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv8ppiLnvWM676IxMd9W9JNBwsz9RZzrXfWl2ywRzIdSuG7lapvTyxAxlYZqRY8yozj2lISGYrrmzb2q_UiQO4LCCUlKotxNBYZ39iREqcrJYhV7GlonWnMWVeWcTZ_5jbYkTip066"
+            }
+          ]
+        },
+        {
+          "text": "Les livres des jours de Shuihudi et de Fangmatan, vers le IIIe siècle av. J.-C., sont les plus anciennes attestations des douze branches associées à des animaux et à des usages de prédiction, avant toute astrologie de la naissance.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Books of Fate and Popular Culture in Early China: The Daybook Manuscripts of the Warring States, Qin, and Han",
+              "publisher": "Brill (eds. Donald Harper & Marc Kalinowski, 2017)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVjA_uodWZDFN2IG4Ty3nXd9s25NelvzgrPjkUsRumCkQE60oekGIzDCWRkubi_eknhbhMlIqyYcSgBDya63I9dWuWGSkybHb-wtGEytB6uqDpq6OfjxGi7mDVb3bn2GCxSMEJAfJIc3GPCU3K-1oZFYsHDX28"
+            }
+          ]
+        },
+        {
+          "text": "Ces almanachs servent à choisir les jours favorables et contiennent des sections qui déduisent l'allure d'un voleur de l'animal du jour du vol.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Books of Fate and Popular Culture in Early China: The Daybook Manuscripts of the Warring States, Qin, and Han",
+              "publisher": "Brill (eds. Donald Harper & Marc Kalinowski, 2017)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVjA_uodWZDFN2IG4Ty3nXd9s25NelvzgrPjkUsRumCkQE60oekGIzDCWRkubi_eknhbhMlIqyYcSgBDya63I9dWuWGSkybHb-wtGEytB6uqDpq6OfjxGi7mDVb3bn2GCxSMEJAfJIc3GPCU3K-1oZFYsHDX28"
+            },
+            {
+              "title": "Thief Divination (Daozhe) in the Shuihudi and Fangmatan Daybooks",
+              "publisher": "National Institutes of Applied Research (NIAR)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4s26XRfGr1dhwRnvPIUZ00gONBr91BkwfVdYIJPEF382TMcuBmc_CwbAXHmHIIOvFc5Kwl2CrxFK7zcsl3BdHY8G3Mh4o_ImRrviPNh6A3zsjpqbSFVjJuBi_pgBt5yKzrwzY3JS-fzd3yGt_QRnFNicyoFOTpuJuFm1AWL6nrdy-jXUunW5OJ7C2GGH-MBDB"
+            }
+          ]
+        },
+        {
+          "text": "L'année de son propre animal (benming nian) passe pour risquée car elle offenserait Tai Sui ; on y porte du rouge pour se protéger.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Benming Nian and Wearing Red in Chinese Tradition",
+              "publisher": "University of Southern California (USC)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOevD9qfGbHAzCJrhLtBNy5aItajQq8FxqfVhKeYtwtbjFAgQ6EExQCCfj_Zy6U_FxrtxKNXHph34JDspevgo7hn1lhdg8qZ5jM2rD9ZSRDgqV2Tdq5ICe8DICt5z4emQ8LAmwy4Sy_gKPd5UPiWwG"
+            }
+          ]
+        },
+        {
+          "text": "Phillips, Ruth et Wagner (The Lancet, 1993) rapportent que des Sino-Américains dont l'année de naissance et la maladie formaient une combinaison jugée néfaste par l'astrologie chinoise mouraient plus jeunes.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Psychology and survival",
+              "publisher": "The Lancet (via PubMed, Phillips, Ruth & Wagner, 1993)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/7901476/"
+            },
+            {
+              "title": "Psychology and survival",
+              "publisher": "The Lancet (DOI)",
+              "url": "https://doi.org/10.1016/0140-6736(93)92124-C"
+            }
+          ]
+        },
+        {
+          "text": "L'article de Phillips et al. s'intitule Psychology and survival et ne trouve pas cet effet chez des Américains blancs nés les mêmes années et atteints des mêmes maladies.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Psychology and survival",
+              "publisher": "The Lancet (via PubMed, Phillips, Ruth & Wagner, 1993)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/7901476/"
+            },
+            {
+              "title": "Psychology and survival",
+              "publisher": "The Lancet (DOI)",
+              "url": "https://doi.org/10.1016/0140-6736(93)92124-C"
+            }
+          ]
+        },
+        {
+          "text": "En 2006, Gary Smith, dans Health Psychology, a réanalysé la question avec d'autres données et n'a pas retrouvé l'effet décrit par Phillips et al.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The five elements and Chinese-American mortality",
+              "publisher": "Health Psychology (via PubMed, Gary Smith, 2006)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16448306/"
+            },
+            {
+              "title": "The five elements and Chinese-American mortality",
+              "publisher": "Health Psychology / APA (DOI)",
+              "url": "https://doi.org/10.1037/0278-6133.25.1.124"
+            }
+          ]
+        },
+        {
+          "text": "L'histoire des animaux reste d'ailleurs un objet d'érudition : dès 1940, dans le Harvard Journal of Asiatic Studies, Peter Boodberg étudiait déjà leur usage chronogrammatique dans les noms propres.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Chinese zoographic names as chronograms",
+              "publisher": "Harvard Journal of Asiatic Studies",
+              "url": "https://www.jstor.org/stable/2718020"
+            }
+          ]
+        },
+        {
+          "text": "Selon John B. Henderson (2010), wuxing n'a pas de sens systématique dans les textes pré-Qin ; la théorie des cinq éléments se construit sous les Han.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Cosmology and Concepts of Nature in Traditional China (in Concepts of Nature: A Chinese-European Cross-Cultural Perspective)",
+              "publisher": "Brill (John B. Henderson, 2010)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdcLCsW4IP5Bp9qyaRbPo-CwZHT56ogDbe-lhXjZhz9DWAXgABrl2lpG1bzIwn5j7qd119mv5NvIvELIk0VpEmZO2xk1ZiOW32B6QI54q_ypAZPXnSWl9-b6ijqSSr1bOQE-A26ruNTuY="
+            }
+          ]
+        },
+        {
+          "text": "Zhao Lu (2022) replace les cinq phases dans la pensée corrélative décrite par Needham et Graham : une grille de correspondances cosmologiques, pas un mécanisme causal testé.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Introduction to Thought and Mantic Arts (in Handbook of Divination and Prognostication in China, Part One)",
+              "publisher": "Brill (Zhao Lu, 2022)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc71VOSXSbhRMvg25-3MiLQYbyr43jI1WBpgrWmDY6oySNrHo4qxRwzBunZjsKMD6FRj135l4SXiQZ4aB6y7B9pdKfvLSJN_hOcnXFaGKyG0K6VjqbK-6oCRhTca9Hwp25_aJYaftKSA2bROd_ZrZp7aTZp_w="
+            }
+          ]
+        },
+        {
+          "text": "La population mondiale dépasse huit milliards : en moyenne, environ 670 millions de personnes par animal et plus de 130 millions par combinaison animal-élément.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "World Population Prospects",
+              "publisher": "United Nations (UN DESA)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe4NcIux6q3dzUTLX0I3Omu0uSRBDhWhUPj1Fct9gZ_z_ceJ78wNlFiPS59oLd28BSQAKeiH0FQ7LanbkwyJtE8pKA3a49IQDFKcN8meq0sqecKP_rsTz34ylx2jThqWZ1Oj4="
+            }
+          ]
+        },
+        {
+          "text": "En France, les classes de primaire regroupent les enfants nés la même année civile.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Inscription à l'école primaire (maternelle et élémentaire)",
+              "publisher": "Service-Public.gouv.fr",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxn4C48PwavW8N-ORkfkqhV5RvzYjVvlruhOTJ5T1MpCHtq2wqB5IXTxt60ej94vcfzbjZFu3FMahYgLHM2AGzIoV3AJqXIY4AQo5O76UPjherjUSvhUWwr1DZDxFSSXpInDrC3Vzb18JiG4pll3z6W0aVALaNIMlp7W0G"
+            }
+          ]
+        },
+        {
+          "text": "Bertram Forer a montré en 1949 que des étudiants recevant tous la même description de personnalité la jugeaient très juste.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The fallacy of personal validation: A classroom demonstration of gullibility",
+              "publisher": "The Journal of Abnormal and Social Psychology (via Semantic Scholar, Bertram R. Forer, 1949)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjIribi6pOHgqg4Z_i_ty9LttCBy6OnKyGPv9VdGjl6wO1BWcPF4f1XEf3pPiibI5GNqUKe_GZ5R5OP4mNlU-1H4cchMcBzOen8DxwLBuocOUUEptChQxG9LbyV5H-LbqljsS1mQqpiG14oWFYvkPcpmSmUGBK5KoF4KXGxo78fHJdace3o0SkZd28F39gTaU1OejMrJbXENqQQ_-Rauxz88uWOyuOY4N2Z4NaVxEAz8TGpPjzjZBtzq_Ox_fJ3do="
+            }
+          ]
+        },
+        {
+          "text": "Les Quatre Piliers (bazi) combinent l'année, le mois, le jour et l'heure de naissance, soit huit caractères.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Four Pillars of Destiny (Bazi)",
+              "publisher": "Wikipedia",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-AVK5AjSRXgi84ww6hFGULsB6fUTNi6CXXodKCmuijEN8GMRNprV90o_q4Vvc4B4m5p5289IkToe2dFU-cyX8fRcjDvdZtbofKRsB16KVZBqWV6VItL0Uig0pN1rhCqQYXiOsrUxvUiib"
+            }
+          ]
+        },
+        {
+          "text": "L'astrologie des Quatre Piliers fait souvent commencer l'année à Lichun, vers le 4 février ; en 2026, Lichun tombe le 4 février et le Nouvel An lunaire le 17, si bien qu'un enfant né le 10 février 2026 est Cheval de feu ou Serpent de bois selon la convention.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Gregorian-Lunar Calendar Conversion Table of 2026 (Lichun)",
+              "publisher": "Hong Kong Observatory",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3plSLyYC2_Fg_3c157Np9e1pUQwWqGk1w3fyxoLh7azMIaOBFD5e3FBWi1Dzz2QyF31voEWYFvWMqh-iajfjgrIor2KZ4pM6oyvTiFEh9Y0W33T1UMKLt2hiMjKkD7KP2kxIv7jd90It7K7o-xixdyEu0Wk5r"
+            },
+            {
+              "title": "Chinese New Year 2026",
+              "publisher": "timeanddate.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh5NUScLe6-zGdgVml4ObCu_HsjGy5Tckk_WJJmouOuzm5isNjF0HdhjqO5iDE4tNd8SR62IcPEhhYY1h8VCt6P_APWiiAM1BqfxAD7pcInma25McPplP5iRrx03nuDebiqt7YmlzrcpgXQdsgrZbtykCe"
+            }
+          ]
+        },
+        {
+          "text": "Shawn Carlson publie en 1985 dans Nature un test en double aveugle : des astrologues devaient associer une carte du ciel au bon profil CPI parmi trois ; ils prévoyaient au moins une réussite sur deux et ont obtenu environ une sur trois, le niveau du hasard.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "A double-blind test of astrology (Nature, 318, 419-425, 1985)",
+              "publisher": "Nature (via Semantic Scholar, Shawn Carlson, 1985)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG7JXIXFvYwYnoWkjlJPExkQg6qJSHKKSX_oPS14IUPZEYBnBCV5wYp3n8Neg3au68adsdACEOT2PJfWOPnBKR_UEEDZsTfiFhototdpsX-axnqtTBOkdZDv6JyjUHo5u8EjaqbsUWiF_AkN1H6bDuo_GGyUTvt_vE8LnSTTS_85iruMrVRlMdfP3bdS9db-jtGoL4XLgc_EWpArP8gBuABRvRkEzw9dmGZ3W0ng=="
+            },
+            {
+              "title": "A double-blind test of astrology (résumé et analyse)",
+              "publisher": "Observatoire de Paris",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0dJkriwvBow-CqipdCdwFzNyoFraZOfO_TwdWNfLhjTYrVsi-Z6slUXiWfafIlmtABikX2di1rxGAc-rRKTXcUWuLdwNkYF0aYwYL2HMIimXskhgWx_ytuq_0QMfR6Lt5YXZEbwDNCkjmsQ=="
+            }
+          ]
+        },
+        {
+          "text": "Au Japon, la superstition du hinoe-uma prête aux filles nées une année du Cheval de feu un caractère emporté et funeste pour leur mari.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Hinoe-uma: Superstition and Fertility in Japan (1966)",
+              "publisher": "National Institutes of Health / PubMed",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFX67lJFOPJpFjkr5Ui41LOBKUBeIRAK_BHB6-D2Mzj5XYIGgiZc-24SqgEojVGSCH4qJLHnI_dA9X2ocsMuBoC9lMzdVph-igelOCuLTck9cIWAipm8kgJ0QV0n8cqA=="
+            },
+            {
+              "title": "The 1966 Hinoe-uma Birth Decline in Japan",
+              "publisher": "American Public Health Association (APHA)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc-fCoCWXKcD0c4pPIZxe5Jx9nqwmEoStg8sR_XJcEtay0ay-CX7nIJ4fPcK4Z4KJzrHrqnMuqPXT4ERUEC6UrXPRnPn8OPu3KPgdU9YnFtdGVdMqEMrFLZb91qmN1vKcP-R-AAzbxHED9r-Fj2Z5F-THT8_U="
+            }
+          ]
+        },
+        {
+          "text": "En 1966, la superstition du Cheval de feu a provoqué au Japon une chute spectaculaire des naissances, des parents évitant d'avoir un enfant cette année-là.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The Year of the Fire Horse (1966) and Fertility in Japan",
+              "publisher": "World Bank",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-2ZnjBpCFa-XSnRR8SvQgz3XbM6M6ockcBdPfSYlOn1kHFfxAGP1TE9QATqS8Mnf82sSAPtIU1rN7yszzyIjbN6OqE2f7EM2SJ42fYU8gV8Yb5ygu0oYw5tNi635PKpEZS6czZUItlrKDkBW3h_MTxA5GR9F-3-C8yewDSWiN6ZRlqTxgzadNYrlTZ0RLAGfNB9YmechkKCoYUDLHKA=="
+            }
+          ]
+        }
+      ],
+      "review": {
+        "kind": "human",
+        "domain": "Épidémiologie et biostatistique (interprétation d'études observationnelles et d'essais de validation de l'astrologie)",
+        "approximations": [
+          {
+            "excerpt": "Plus de huit milliards d'humains, douze animaux : en moyenne, quelque six cent soixante-dix millions de personnes par signe, et plus de cent trente millions par combinaison avec l'élément.",
+            "note": "Moyennes arrondies, avec une répartition supposée uniforme. Elles ne touchent pas à la santé, et l'argument tient pour n'importe quel ordre de grandeur de ce niveau."
+          },
+          {
+            "excerpt": "Et ce rythme de douze ans n'a rien d'arbitraire pour les astronomes de la Chine ancienne : c'est à peu près le temps que met Jupiter pour faire le tour du ciel.",
+            "note": "La période orbitale de Jupiter est d'environ 11,86 ans. Elle est ici arrondie à douze ans, ce qui est un fait connu et sans conséquence pour l'argument."
+          },
+          {
+            "excerpt": "Cent trente millions de Coqs de métal, tous francs au même degré : on imagine l'ambiance aux repas de famille.",
+            "note": "Ordre de grandeur approximatif (environ huit milliards divisés par soixante). La précision exacte n'a aucune incidence sur l'argument."
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Chemin de vie en numérologie : que révèle vraiment ta date de naissance ?",
+          "channel": null,
+          "url": "https://www.youtube.com/watch?v=G1IOo80G-P8",
+          "own": true
+        }
+      ],
+      "next": {
+        "title": "Pourquoi tout arrive pour une raison ? Destin, karma, mektoub et synchronicité",
+        "url": "https://www.youtube.com/watch?v=EaKHThIwLtk"
+      },
+      "shorts": [],
+      "corrections": []
+    },
     {
       "id": "le-petit-cerveau-du-c-ur-4037",
       "title": "Non, Lilou Macé, le « petit cerveau » du cœur ne pense pas",
