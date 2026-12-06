@@ -1,9 +1,125 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-30T10:31:50.332Z",
+  "generatedAt": "2026-12-06T00:34:19.591Z",
   "license": "CC BY 4.0",
   "site": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources",
   "videos": [
+    {
+      "id": "le-petit-cerveau-du-c-ur-4037",
+      "title": "Non, Lilou Macé, le « petit cerveau » du cœur ne pense pas",
+      "format": "short",
+      "publishedAt": "2026-12-06T00:33:19.370Z",
+      "durationSeconds": 127,
+      "rubric": {
+        "id": "systeme",
+        "name": "Le système"
+      },
+      "claim": {
+        "statement": "Le cœur possède son propre réseau de neurones, un « petit cerveau » distinct du cerveau crânien, qui pense de manière indépendante, ressent et se souvient.",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur",
+        "summary": "Le cœur abrite bien un système nerveux intrinsèque surnommé « petit cerveau » en neurocardiologie, mais cette métaphore ne décrit pas un organe qui pense, ressent ou se souvient. Les études montrent que ces neurones forment un relais connecté au nerf vague et au tronc cérébral pour réguler la fréquence cardiaque, la perfusion coronaire et protéger contre l'arrêt cardiaque. Quant aux témoignages de greffés du cœur, la revue de portée parue en 2026 conclut que les preuves actuelles ne soutiennent aucun transfert de mémoire, de personnalité ni d'identité."
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "caution-scientifique",
+          "name": "La caution scientifique détournée"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        }
+      ],
+      "answers": {
+        "title": "Le cerveau du cœur",
+        "channel": "La Télé de Lilou Macé",
+        "channelId": "UCc6i7tMzrbBX7xUZiUVzlQA",
+        "url": "https://www.youtube.com/watch?v=bEJ9YYsQhQU",
+        "passages": [
+          {
+            "text": "Gregg Braden rappelle que le cœur possède son propre réseau de neurones, distinct de celui du cerveau : ce qu'on appelle le « petit cerveau » du cœur."
+          },
+          {
+            "text": "Selon lui, cette découverte faite en 1991 a mis trois ans à être publiée, tant elle surprenait."
+          },
+          {
+            "text": "Extrait de l'entretien avec Gregg Braden."
+          }
+        ]
+      },
+      "series": null,
+      "youtube": {
+        "id": "ryjm0cIRAjc",
+        "url": "https://www.youtube.com/watch?v=ryjm0cIRAjc",
+        "thumbnail": "https://i.ytimg.com/vi/ryjm0cIRAjc/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-petit-cerveau-du-c-ur-4037/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-petit-cerveau-du-c-ur-4037.json"
+      },
+      "facts": [
+        {
+          "text": "En 2008, dans Experimental Physiology, Armour décrit le « petit cerveau » du cœur comme un réseau de neurones sensoriels, d'interneurones et de neurones moteurs situés dans les ganglions cardiaques, qui règle localement la fonction cardiaque en lien avec le cerveau, sans évoquer de pensée ni de mémoire.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Potential clinical relevance of the 'little brain' on the mammalian heart (Armour, Exp Physiol 2008, doi:10.1113/expphysiol.2007.041178)",
+              "publisher": "Experimental Physiology (notice bibliographique miroir)",
+              "url": "https://data.zhenzhi.com/details/1/877489182"
+            }
+          ]
+        },
+        {
+          "text": "En 2025, dans The Journal of Physiology, Herring et ses collègues inscrivent le système nerveux intracardiaque dans une chaîne de régulation reliée au nerf vague et au tronc cérébral.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Neurocardiology: translational advancements and potential",
+              "publisher": "University of Oxford (The Journal of Physiology, 2025)",
+              "url": "https://www.ndcn.ox.ac.uk/publications/publication_modal/2036735"
+            }
+          ]
+        },
+        {
+          "text": "En 2026, dans Cell, l'équipe de Xu montre chez la souris que des neurones cardiaques intrinsèques contrôlent la fréquence cardiaque et la perfusion coronaire, et protègent contre l'arrêt cardiaque.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Two heart nerve cell types sustain cardiac stability in mice",
+              "publisher": "News-Medical (sur Xu et al., Cell 2026)",
+              "url": "https://www.news-medical.net/news/20260723/Two-heart-nerve-cell-types-sustain-cardiac-stability-in-mice.aspx"
+            }
+          ]
+        },
+        {
+          "text": "En 2026, dans le Journal of Clinical Medicine, Nigrelli et ses collègues recensent seize sources de 1992 à 2025 de qualité méthodologique très inégale et concluent que les preuves actuelles ne soutiennent pas le transfert de la mémoire, de la personnalité ni de l'identité par un cœur greffé.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Post-Heart Transplant Changes and Perceived Donor-Recipient Correspondences: A Scoping Review",
+              "publisher": "Journal of Clinical Medicine (PMC)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13566668/"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "kind": "confidence",
+        "domain": "neurosciences et neurocardiologie",
+        "threshold": 6.6,
+        "passages": 6,
+        "approximations": []
+      },
+      "references": [],
+      "next": null,
+      "shorts": [],
+      "corrections": []
+    },
     {
       "id": "lemurie-1e34",
       "title": "Luc Bodin et la Lémurie : un continent imaginé pour des lémuriens (partie 1/2)",
@@ -43883,6 +43999,54 @@
       "url": "https://www.youtube.com/channel/UCc6i7tMzrbBX7xUZiUVzlQA",
       "subscribers": 327000,
       "answers": [
+        {
+          "examined": {
+            "title": "Le cerveau du cœur",
+            "url": "https://www.youtube.com/watch?v=bEJ9YYsQhQU"
+          },
+          "video": {
+            "id": "le-petit-cerveau-du-c-ur-4037",
+            "title": "Non, Lilou Macé, le « petit cerveau » du cœur ne pense pas",
+            "format": "short",
+            "publishedAt": "2026-12-06T00:33:19.370Z",
+            "durationSeconds": 127,
+            "rubric": {
+              "id": "systeme",
+              "name": "Le système"
+            },
+            "claim": {
+              "statement": "Le cœur possède son propre réseau de neurones, un « petit cerveau » distinct du cerveau crânien, qui pense de manière indépendante, ressent et se souvient.",
+              "verdict": "trompeur",
+              "verdictLabel": "Trompeur"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "caution-scientifique",
+                "name": "La caution scientifique détournée"
+              },
+              {
+                "id": "temoignage-inverifiable",
+                "name": "Le témoignage invérifiable"
+              }
+            ],
+            "answers": {
+              "title": "Le cerveau du cœur",
+              "channel": "La Télé de Lilou Macé",
+              "url": "https://www.youtube.com/watch?v=bEJ9YYsQhQU"
+            },
+            "series": null,
+            "youtube": {
+              "id": "ryjm0cIRAjc",
+              "url": "https://www.youtube.com/watch?v=ryjm0cIRAjc",
+              "thumbnail": "https://i.ytimg.com/vi/ryjm0cIRAjc/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-petit-cerveau-du-c-ur-4037/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-petit-cerveau-du-c-ur-4037.json"
+            }
+          }
+        },
         {
           "examined": {
             "title": "L’enquête de Lynne McTaggart sur le son : Comment le son façonne la réalité ?",

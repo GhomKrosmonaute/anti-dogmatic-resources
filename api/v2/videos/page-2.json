@@ -1,12 +1,58 @@
 {
   "version": 2,
-  "total": 117,
+  "total": 118,
   "pageSize": 50,
   "page": 2,
   "pages": 3,
   "previous": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-1.json",
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-3.json",
   "items": [
+    {
+      "id": "l-ame-survit-elle-a-la-mort-e8ea",
+      "title": "Âme éternelle : ce que La Télé de Lilou Macé ne te dit pas",
+      "format": "short",
+      "publishedAt": "2026-10-11T15:30:20.561Z",
+      "durationSeconds": 126,
+      "rubric": {
+        "id": "religions",
+        "name": "Religions"
+      },
+      "claim": {
+        "statement": "L'âme est éternelle et survit à la mort du corps : elle n'est pas localisée, une partie s'incarne tandis qu'une autre reste reliée, elle change de vie comme un acteur change de costume, et les liens d'amour continuent d'unir les âmes des vivants et des défunts.",
+        "verdict": "inverifiable",
+        "verdictLabel": "Invérifiable"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        }
+      ],
+      "answers": {
+        "title": "L’âme est éternelle  même après la mort",
+        "channel": "La Télé de Lilou Macé",
+        "url": "https://www.youtube.com/watch?v=f1JtmPaQUX8"
+      },
+      "series": null,
+      "youtube": {
+        "id": "uIjIzFSyQss",
+        "url": "https://www.youtube.com/watch?v=uIjIzFSyQss",
+        "thumbnail": "https://i.ytimg.com/vi/uIjIzFSyQss/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-ame-survit-elle-a-la-mort-e8ea/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-ame-survit-elle-a-la-mort-e8ea.json"
+      }
+    },
     {
       "id": "ton-signe-astrologique-influence-t-il-vraiment-ta-ea87",
       "title": "Ton signe astrologique influence-t-il vraiment ta personnalité ? Ce que dit la science",
@@ -1890,48 +1936,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-coran-a-t-il-annonce-l-expansion-de-l-univers-e26a/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-coran-a-t-il-annonce-l-expansion-de-l-univers-e26a.json"
-      }
-    },
-    {
-      "id": "le-fer-est-il-vraiment-descendu-du-ciel-af91",
-      "title": "Le fer est-il descendu du ciel ? Le miracle scientifique de la sourate Al-Hadid (Coran 57:25)",
-      "format": "video",
-      "publishedAt": "2026-10-02T07:30:09.838Z",
-      "durationSeconds": 638,
-      "rubric": {
-        "id": "religions",
-        "name": "Religions"
-      },
-      "claim": {
-        "statement": "Le Coran décrit le fer comme « descendu » du ciel, ce qui prouve qu'il vient de l'espace, ce que la science a confirmé",
-        "verdict": "trompeur",
-        "verdictLabel": "Trompeur"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "relecture-a-posteriori",
-          "name": "La relecture après coup"
-        },
-        {
-          "id": "selection-des-cas",
-          "name": "Le tri des cas favorables"
-        },
-        {
-          "id": "numerologie",
-          "name": "Les coïncidences comptées"
-        }
-      ],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "obm6HRxW244",
-        "url": "https://www.youtube.com/watch?v=obm6HRxW244",
-        "thumbnail": "https://i.ytimg.com/vi/obm6HRxW244/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-fer-est-il-vraiment-descendu-du-ciel-af91/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-fer-est-il-vraiment-descendu-du-ciel-af91.json"
       }
     }
   ]

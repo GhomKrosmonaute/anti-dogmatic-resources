@@ -5,6 +5,48 @@
   "description": "travail, argent, institutions, médias, politique, méritocratie, bureaucratie",
   "items": [
     {
+      "id": "le-petit-cerveau-du-c-ur-4037",
+      "title": "Non, Lilou Macé, le « petit cerveau » du cœur ne pense pas",
+      "format": "short",
+      "publishedAt": "2026-12-06T00:33:19.370Z",
+      "durationSeconds": 127,
+      "rubric": {
+        "id": "systeme",
+        "name": "Le système"
+      },
+      "claim": {
+        "statement": "Le cœur possède son propre réseau de neurones, un « petit cerveau » distinct du cerveau crânien, qui pense de manière indépendante, ressent et se souvient.",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "caution-scientifique",
+          "name": "La caution scientifique détournée"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        }
+      ],
+      "answers": {
+        "title": "Le cerveau du cœur",
+        "channel": "La Télé de Lilou Macé",
+        "url": "https://www.youtube.com/watch?v=bEJ9YYsQhQU"
+      },
+      "series": null,
+      "youtube": {
+        "id": "ryjm0cIRAjc",
+        "url": "https://www.youtube.com/watch?v=ryjm0cIRAjc",
+        "thumbnail": "https://i.ytimg.com/vi/ryjm0cIRAjc/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-petit-cerveau-du-c-ur-4037/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-petit-cerveau-du-c-ur-4037.json"
+      }
+    },
+    {
       "id": "la-loi-de-1905-de-separation-des-eglises-et-de-l-3802",
       "title": "Loi de 1905 et laïcité : que dit vraiment le texte, article par article ?",
       "format": "video",
