@@ -41,6 +41,49 @@
   ],
   "examples": [
     {
+      "id": "le-livre-d-henoch-et-le-grand-sphinx-de-gizeh-46ca",
+      "title": "Le Livre d'Hénoch et le Sphinx de Gizeh : que cache vraiment le gardien au visage brisé ?",
+      "format": "video",
+      "publishedAt": "2026-12-06T23:15:16.918Z",
+      "durationSeconds": 635,
+      "rubric": null,
+      "claim": {
+        "statement": "Le Livre d'Hénoch décrit une porte astronomique à l'équinoxe sur laquelle le Sphinx de Gizeh veille comme gardien depuis des millénaires, et le visage du Sphinx aurait été volontairement mutilé en lien avec les Veilleurs, le culte des idoles et ce que le monument protège réellement.",
+        "verdict": "faux",
+        "verdictLabel": "Faux"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "relecture-a-posteriori",
+          "name": "La relecture après coup"
+        },
+        {
+          "id": "argument-autorite",
+          "name": "L'argument d'autorité"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": {
+        "title": "Le livre d'Enoch décrit ce que le Sphinx garde et pourquoi son visage a été modifié",
+        "channel": "Énoch Décrypté",
+        "url": "https://www.youtube.com/watch?v=pGjF4Z5gMQo"
+      },
+      "series": null,
+      "youtube": {
+        "id": "4M8YOAFHPBg",
+        "url": "https://www.youtube.com/watch?v=4M8YOAFHPBg",
+        "thumbnail": "https://i.ytimg.com/vi/4M8YOAFHPBg/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-livre-d-henoch-et-le-grand-sphinx-de-gizeh-46ca/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-livre-d-henoch-et-le-grand-sphinx-de-gizeh-46ca.json"
+      }
+    },
+    {
       "id": "les-vedas-decrivent-ils-vraiment-des-vimanas-des-3dcc",
       "title": "Vimanas : les Védas décrivent-ils vraiment des vaisseaux volants ?",
       "format": "video",

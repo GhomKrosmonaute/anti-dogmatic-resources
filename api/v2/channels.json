@@ -52,6 +52,16 @@
       }
     },
     {
+      "id": "enoch-decrypte-c01d",
+      "name": "Énoch Décrypté",
+      "url": "https://www.youtube.com/channel/UCqd7qTax2kkVypncmkB9w9w",
+      "subscribers": 1350,
+      "answers": 1,
+      "links": {
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/enoch-decrypte-c01d.json"
+      }
+    },
+    {
       "id": "frere-paul-adrien-5d5b",
       "name": "Frère Paul-Adrien",
       "url": "https://www.youtube.com/channel/UCWsPptxhLaTv8ATmceTOTog",

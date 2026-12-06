@@ -1,0 +1,234 @@
+{
+  "version": 2,
+  "id": "le-livre-d-henoch-et-le-grand-sphinx-de-gizeh-46ca",
+  "title": "Le Livre d'Hénoch et le Sphinx de Gizeh : que cache vraiment le gardien au visage brisé ?",
+  "format": "video",
+  "publishedAt": "2026-12-06T23:15:16.918Z",
+  "durationSeconds": 635,
+  "rubric": null,
+  "claim": {
+    "statement": "Le Livre d'Hénoch décrit une porte astronomique à l'équinoxe sur laquelle le Sphinx de Gizeh veille comme gardien depuis des millénaires, et le visage du Sphinx aurait été volontairement mutilé en lien avec les Veilleurs, le culte des idoles et ce que le monument protège réellement.",
+    "verdict": "faux",
+    "verdictLabel": "Faux",
+    "summary": "Le rapprochement entre le Livre d'Hénoch et le Grand Sphinx de Gizeh est faux : les portes solaires de 1 Hénoch 72 décrivent un calendrier céleste juif de 364 jours d'inspiration mésopotamienne, rédigé plus de deux millénaires après le monument sans jamais citer l'Égypte. Sur le terrain, la galerie sous le Sphinx est un simple cul-de-sac sans salle des archives, et les chroniques médiévales montrent que son visage a été mutilé en 1378 par un soufi iconoclaste opposé à un rituel paysan lié à la crue du Nil."
+  },
+  "technique": null,
+  "techniques": [
+    {
+      "id": "relecture-a-posteriori",
+      "name": "La relecture après coup"
+    },
+    {
+      "id": "argument-autorite",
+      "name": "L'argument d'autorité"
+    },
+    {
+      "id": "infalsifiabilite",
+      "name": "L'affirmation à l'épreuve de tout"
+    }
+  ],
+  "answers": {
+    "title": "Le livre d'Enoch décrit ce que le Sphinx garde et pourquoi son visage a été modifié",
+    "channel": "Énoch Décrypté",
+    "channelId": "UCqd7qTax2kkVypncmkB9w9w",
+    "url": "https://www.youtube.com/watch?v=pGjF4Z5gMQo",
+    "passages": []
+  },
+  "series": null,
+  "youtube": {
+    "id": "4M8YOAFHPBg",
+    "url": "https://www.youtube.com/watch?v=4M8YOAFHPBg",
+    "thumbnail": "https://i.ytimg.com/vi/4M8YOAFHPBg/hqdefault.jpg"
+  },
+  "links": {
+    "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-livre-d-henoch-et-le-grand-sphinx-de-gizeh-46ca/",
+    "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-livre-d-henoch-et-le-grand-sphinx-de-gizeh-46ca.json"
+  },
+  "facts": [
+    {
+      "text": "Le Grand Sphinx de Gizeh est orienté vers l'est, face au lever du soleil aux équinoxes.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Orientation of Old Kingdom monuments and the Great Sphinx at Giza",
+          "publisher": "ResearchGate (Juan Antonio Belmonte et al.)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx3h2JK7OysZdNVSBy7rULjFtlwMG1n6-4KJPOh_gW7G-_BFEhQvj19Dax6_Cd1Wso5OwNdN4sxpr1YEKagpRBHkUJaQ8lgWvmbNkwivIlEtwNCEqyeYLiEL7yo_OyZQUP5Mz7pKTfHYA-UOf8Jec3Zj71_G31OXrCUskzSkXvG5C7EzMFS_QUgi653ZKoSZh4JHYr_RcgbMNCDvO9pWwKRHsS8j0OaXg0IIqshNO_e1MiUhQSkzQ4ujklS7zQ6w=="
+        }
+      ]
+    },
+    {
+      "text": "Le premier Livre d'Hénoch est absent des canons bibliques occidentaux classiques mais conservé par l'Église orthodoxe éthiopienne.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "1 Enoch and the Ethiopian Orthodox Canon",
+          "publisher": "University of Arizona",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9SCA9EbPpD9lv760RlHr-A_oRBjt76xTLG80sGV-8mcyp0OXzHEcwMH_LlAKeb3ov-W-LRh4cwpDqyTG8IT8xvaanZs7ecYfdtOo2ISR1Oc_-Svxs2ipsKVQlgMmePm0tjXeBj-KX9JthyNugklI="
+        }
+      ]
+    },
+    {
+      "text": "Dans le chapitre 72 du premier Livre d'Hénoch (traduction de R. H. Charles, 1913), le texte décrit six portes célestes à l'est et six portes à l'ouest réglant le lever et le coucher du soleil sur un calendrier schématique de 364 jours, sans jamais mentionner l'Égypte, Gizeh ni le Sphinx.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "The Book of Enoch (1 Enoch), Chapter 72, trans. R. H. Charles (1913)",
+          "publisher": "Christian Classics Ethereal Library (CCEL)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf5mDmBz1PIIXlayXxiLKeP0evHRJGScifVzQoELRUOpR0oEqpcEGZLY-i3rFN3xMFTWGRmjzW68WUI4i8Xteeicq6jfxs9LiBDLRwdthJ7whkOoKUBkkDmOwIZI0RA2pbyqAIUI5p3xsdTsQJp4E11qg="
+        },
+        {
+          "title": "Study on 1 Enoch 72 and the 364-day calendar",
+          "publisher": "University of Southern Denmark (SDU)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB2cdZO3qeseWUC3pqaWzezhh0Ew4qp5ce7gUWQ5G_FgmcoTxFNdUOowEZnCy-NhJEhCUtNEERSuwDBoUWYh1pp57rSV-iyADA8iOsFxYVf6OxI06iekeSmidWPb-2ZNH4nG4wCjcu5IGClmNIW2ToCxU="
+        }
+      ]
+    },
+    {
+      "text": "En 2012, George Nickelsburg et James VanderKam, en croisant les fragments araméens de Qumrân avec les témoins grecs et éthiopiens, datent ce Livre des Luminaires du troisième siècle avant notre ère (copié jusqu'au premier siècle), au cœur d'une polémique liturgique juive du Second Temple.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "1 Enoch 2: A Commentary on the Book of 1 Enoch, Chapters 37–82 (George W. E. Nickelsburg & James C. VanderKam, 2012)",
+          "publisher": "Fortress Press",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCkzOhmYHcR7zXt2UQyU7No6AdhPfNFu0CODMK4VZyp_DqE2NGmGU0t3HJPzn7Wp34_OJA2Ue8weFJpf4VfDy6SSs2jMS8AYHcUFYFXIsIci2UmqDKEvt2mfeskORDrqBhhEuM5PZGZvA1Jh0LLYlj9Tc211VOliIUn3GYAUd74ade2wg="
+        },
+        {
+          "title": "Review of 1 Enoch 2: A Commentary on the Book of 1 Enoch, Chapters 37–82 (Jonathan Ben-Dov, 2013)",
+          "publisher": "Dead Sea Discoveries (Brill)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7Zwm3oXFWZErnb3WZ4qGN6kgE-4mlVHrFbgU5gtf6jKpzYNZR52zHMKTpWML1fb63AwgaMLeB8oAzeYhW8qsasIxY5-7RvqU43OF54EF0hiVKlVxFAsUCW_FJ1pmcDkeSzHQ6ZXfPvGUZN_4uUAUcLQ=="
+        }
+      ]
+    },
+    {
+      "text": "Selon Jonathan Ben-Dov (2008), le modèle des douze portes de l'horizon et des équinoxes dans 1 Hénoch 72–82 dérive directement de l'astronomie schématique mésopotamienne de type MUL.APIN adaptée à l'époque hellénistique.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Head of All Years: Astronomy and Calendars at Qumran in their Ancient Context (Jonathan Ben-Dov, 2008)",
+          "publisher": "University of Haifa",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr18Q0yVqfw5mNDxNkjki_FPlaCG5YP7kD5BMLjXBHG3R1SdcpEpaokgs6kykMA4WgM-mAHP4TMZMCTLAc3qdOV60M4Rnc3hoMYeK72IlmKxwHFee4idNEinueTvGGW3RnZbvEq8IF5uYq8hvevskqB-OuIINpxc1OcU7L-g=="
+        },
+        {
+          "title": "Review and analysis of Ben-Dov (2008) on MUL.APIN and Qumran/Enochic astronomy",
+          "publisher": "Liverpool University Press",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf9gS7540qG0rLxUfAj5yIND2TZLRei8RIBlUD_XnzQT0X6kb5hsDL73V2gq3OQOU6B-r8xcxHRhtgWD3JnkghzPMk92h-5mjj_HGeqiM3jnUydkW_xChM0ZyP2xR69IvIPV52gCDb5Cl22euWIbB6js29pynGj0MEcFPTmEvSBLrpPm4L4gxoT-zTZQ=="
+        }
+      ]
+    },
+    {
+      "text": "Les travaux de Mark Lehner (ARCE Sphinx Project, 1979–1983), synthétisés par Evan Hadingham dans Smithsonian Magazine (2010), datent le Grand Sphinx de la IVe dynastie, vers 2500 av. J.-C.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Uncovering Secrets of the Sphinx (Evan Hadingham, February 2010)",
+          "publisher": "Smithsonian Magazine",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGh54agzTdPhX0X0E2vk6okvOSIIF75ZaavSDSl3dxni04VvrvEKLtTZx8YBhJYeKKi1IPashNRWNHbsP_pg4fTF0jQOijKPjyD0QDF22G_B3E3UVIkcSuJKwOhnZe3CGWtkvm-zLDCh04iFpPxQUxzR7y6dxTE0R46G-pg7xikzH1R0PnCQ=="
+        },
+        {
+          "title": "ARCE Sphinx Project Archive (1979–1983)",
+          "publisher": "American Research Center in Egypt (ARCE)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHguT_VG_2CIYq6b-vhQhNj5faH6iLD-J6JF2R7g8EaLYJLqpJaFc-OYcAnQ9nF0DOnQiEoSGAj5VjDXoLks2eTmTiyJW7zL0u-5h_r_KHJy7thQ3egeHP08ArihVR0bHe010xAKJMtNAA6z1UazWY="
+        }
+      ]
+    },
+    {
+      "text": "En 1994, Zahi Hawass et Mark Lehner ont documenté la galerie sous la croupe du Sphinx, dégagée par Émile Baraize dans les années 1920, et conclu qu'il s'agit d'un passage en cul-de-sac probablement creusé ultérieurement par des chercheurs de trésors, sans chambre secrète ni salle des archives.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Zahi Hawass and Mark Lehner, The Passage under the Sphinx (Hommages à Jean Leclant, 1994)",
+          "publisher": "Harvard University (Digital Giza)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz_gKliiiL7IU0H0DbPiNOGpYCKIjz0H9Ci8cibcLgCxl4_wDCSgQ90iEbJBYPhNlNsgym-tdgFZJ5cNwHEVQNdZBAzUxvABSueUjQ742-Azsm98XZ8t1qYt-GNHyJxVE7qPQ="
+        },
+        {
+          "title": "Riddles of the Sphinx: The Rump Passage",
+          "publisher": "PBS NOVA",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjF5i-1QxP7LogUVUp2DYsxXpugj7w0NYtNyaf0LLHIt5c_xolSx7d45AFZY4JCrnNBoWfuROOJl39bL0EIqR0TENJUDGrp9GrMo7u86M82NKBpZs2c1khBapioN3wN5mq3b8dkFzWiBNYYTl70D1VmiSdZg=="
+        }
+      ]
+    },
+    {
+      "text": "Le motif moderne d'une « salle des archives » atlante cachée sous les pattes du Sphinx provient des prophéties du médium américain Edgar Cayce au XXe siècle et a été réfuté par les explorations de Mark Lehner.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Uncovering Secrets of the Sphinx (Evan Hadingham, February 2010)",
+          "publisher": "Smithsonian Magazine",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIzYdWtmEdRiVpnDtn7Gvtc06x5uAyiHonItJehsG4-Zm64aR1AWiHAl66cbOZD0PTzgl8cCN4kzEkM0Efwla8NhHRTTUyJOeD8Sjufs7465OrkMDC710b6GDH4Sh7LZE8K5qWrLL8LRg1ajk95J3-J-qYaQNMTHM27_Jj8uc6-a8EuIfSqA=="
+        },
+        {
+          "title": "Mark Lehner and the Giza Plateau Mapping Project",
+          "publisher": "American Research Center in Egypt (ARCE)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnlLlp9AC3DZsVYBZOj-tD8Jeq_y7hSNw5QGS986-ue4d_5c_Xusp9EXX6wNph-1PpRYYDoDDiAdtPG37OxtZuGe1Wu1rutpCdL1GJ80-bwPSJ7bGqPZN99ypYM6_U2FTbeQ2Z4rGJP1-jSy3yv-o="
+        }
+      ]
+    },
+    {
+      "text": "Les relevés de Mark Lehner confirment la présence de traces d'outils indiquant que le nez du Sphinx a été volontairement arraché.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Uncovering Secrets of the Sphinx (Evan Hadingham, February 2010)",
+          "publisher": "Smithsonian Magazine",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkRDrFYeY4jvnEhzU2ZuYCumSSuTAjnUpOgUHaC9eF_DvJH0P8b0nUMN6tF1vDNuNAehTJxgeEfta5Xl9qj_8MPY_DHy8ihffMh3Eu4a0YNwAfbcoejQT4-PW-x3tFhlq2TLp5fBrFBA9vIO0YJw0ogeCzWe4B22wFKzLy_7n38kxSyKdUNA=="
+        }
+      ]
+    },
+    {
+      "text": "D'après l'étude d'Ulrich Haarmann (1978, Saeculum) sur les chroniques arabes médiévales et en particulier celle d'al-Maqrizi, le visage et le nez du Sphinx ont été délibérément mutilés en 1378 par le soufi iconoclaste Muhammad Sa'im al-Dahr pour mettre fin aux offrandes populaires de paysans voyant la statue comme un talisman de la crue du Nil.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Ulrich Haarmann, Die Sphinx. Synkretistische Volksreligiosität im spätmittelalterlichen islamischen Ägypten (Saeculum 29, 1978, pp. 367–384)",
+          "publisher": "Universität Freiburg",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs80BhEvM9nJmMd5Vfhj9V3WGBac60P-wfLMrgxbGa0kLlNx27iRzccCqptROiKqpfAUlmbFTungF2u23CZqoqp7uW9FAExQ_LPYDU9cFxvpU8UrrSxyvLZcjvwbTV7Q=="
+        },
+        {
+          "title": "Ulrich Haarmann (1978), Die Sphinx in Saeculum 29",
+          "publisher": "Islam-Akademie",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDEouzksLTOy2FbVLb24-3zQOSy2L35nSNZPlfhRHqJSj8KsA0YPtgFVtEKMqnNwPtHvAoic8v0RH5A9fZWHTIU8bomXqUU3r4-GCfIZVQRVc80KDGrZGjpAi0kr5s7Iwa_UkhrM1NTUVWE_DEcl8EIvNBA_D_ItS2S-k11hqSUHf1OPsqDocQ_J_wv9l6D75LKyxWytLcYYq_zuAdBMYDWhWdD20YwVkOGqXcKb1LOVQeQXE="
+        }
+      ]
+    },
+    {
+      "text": "Dans Archaeological Fantasies (2006, dirigé par Garrett G. Fagan), le chapitre 5 de Paul Jordan analyse comment les récits pseudo-archéologiques de l'« Égypte ésotérique » projettent des chambres secrètes et des mythes modernes sur Gizeh hors de leur contexte historique et archéologique.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Archaeological Fantasies: How Pseudoarchaeology Misrepresents the Past and Misleads the Public (Garrett G. Fagan, ed., 2006)",
+          "publisher": "Routledge",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyuKYevijTHYE8ZXc-4Qmym75Iv0R-Qm1LznlazeAwg1Zd6E5lTTT7QGVFTlmpnttswTUFjajKmJO9aFYzjKice0ZQkbnYsq4XxslhRV4GSqvb3b5nQIqwsCdS1nXCD5EA_zWbGUEfamjKowCaO7Pg9d1ocATKP_42gAJp9f4vj5ug8M2LGc-TlhVmoBQxHb4l4RvFjq5n9g9yG0eunqLTB7v5yISn6EyqgzwL5l9h80Hl3ccch8uBpDTvW1AkmD_kY3YMUnYINBw=="
+        }
+      ]
+    }
+  ],
+  "review": {
+    "kind": "not_required",
+    "approximations": []
+  },
+  "references": [
+    {
+      "title": "Complotisme et Ancienne Egypte (Table Ronde)",
+      "channel": "La Tronche en Biais",
+      "url": "https://www.youtube.com/watch?v=3iVjA_MtXVA",
+      "own": false
+    }
+  ],
+  "next": {
+    "title": "Moïse, les dix plaies et la sortie d'Égypte : l'archéologie a-t-elle retrouvé l'Exode ?",
+    "url": "https://www.youtube.com/watch?v=8S1ZlulD8OA"
+  },
+  "shorts": [],
+  "corrections": []
+}
