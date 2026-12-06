@@ -1,12 +1,57 @@
 {
   "version": 2,
-  "total": 119,
+  "total": 120,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "lemurie-c7fa",
+      "title": "Luc Bodin, où est l'original des pyramides subtiles ? (partie 2/2)",
+      "format": "short",
+      "publishedAt": "2026-12-06T20:45:04.034Z",
+      "durationSeconds": 136,
+      "rubric": {
+        "id": "esprit-critique",
+        "name": "Esprit critique"
+      },
+      "claim": {
+        "statement": "Les Lémuriens ont bâti trois types de pyramides subtiles, d'énergie, de savoir et de médecine, toujours présentes en sommeil dans une dimension subtile et perceptibles par la recherche vibratoire ; après avoir perdu leurs facultés subtiles, les humains en ont bâti des copies de pierre, comme les pyramides de Gizeh.",
+        "verdict": "inverifiable",
+        "verdictLabel": "Invérifiable"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        }
+      ],
+      "answers": {
+        "title": "Les pyramides virtuelles de Lémurie",
+        "channel": "Luc Bodin - Chaîne Officielle",
+        "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+      },
+      "series": {
+        "part": 2,
+        "parts": 2
+      },
+      "youtube": {
+        "id": "faDfQ9ow79Q",
+        "url": "https://www.youtube.com/watch?v=faDfQ9ow79Q",
+        "thumbnail": "https://i.ytimg.com/vi/faDfQ9ow79Q/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-c7fa/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-c7fa.json"
+      }
+    },
     {
       "id": "l-astrologie-chinoise-animal-et-element-peut-elle-5249",
       "title": "Astrologie chinoise : ton animal et ton élément révèlent-ils vraiment ton destin ?",
@@ -1945,45 +1990,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/comment-on-sait-que-la-terre-a-4-5-milliards-d-84de/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/comment-on-sait-que-la-terre-a-4-5-milliards-d-84de.json"
-      }
-    },
-    {
-      "id": "le-critere-de-refutabilite-de-karl-popper-0539",
-      "title": "Qu'est-ce qu'une vraie science ? Le critère de Karl Popper expliqué simplement",
-      "format": "video",
-      "publishedAt": "2026-10-11T18:15:09.458Z",
-      "durationSeconds": 702,
-      "rubric": null,
-      "claim": {
-        "statement": "Une théorie que toutes les observations confirment et qu'aucun fait ne contredit est une théorie solide, et c'est ce qui en fait une vraie science.",
-        "verdict": "trompeur",
-        "verdictLabel": "Trompeur"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "infalsifiabilite",
-          "name": "L'affirmation à l'épreuve de tout"
-        },
-        {
-          "id": "selection-des-cas",
-          "name": "Le tri des cas favorables"
-        },
-        {
-          "id": "relecture-a-posteriori",
-          "name": "La relecture après coup"
-        }
-      ],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "p27jwkSkWlM",
-        "url": "https://www.youtube.com/watch?v=p27jwkSkWlM",
-        "thumbnail": "https://i.ytimg.com/vi/p27jwkSkWlM/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-critere-de-refutabilite-de-karl-popper-0539/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-critere-de-refutabilite-de-karl-popper-0539.json"
       }
     }
   ]

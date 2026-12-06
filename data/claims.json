@@ -1,9 +1,176 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T20:16:18.058Z",
+  "generatedAt": "2026-12-06T20:46:04.226Z",
   "license": "CC BY 4.0",
   "site": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources",
   "videos": [
+    {
+      "id": "lemurie-c7fa",
+      "title": "Luc Bodin, où est l'original des pyramides subtiles ? (partie 2/2)",
+      "format": "short",
+      "publishedAt": "2026-12-06T20:45:04.034Z",
+      "durationSeconds": 136,
+      "rubric": {
+        "id": "esprit-critique",
+        "name": "Esprit critique"
+      },
+      "claim": {
+        "statement": "Les Lémuriens ont bâti trois types de pyramides subtiles, d'énergie, de savoir et de médecine, toujours présentes en sommeil dans une dimension subtile et perceptibles par la recherche vibratoire ; après avoir perdu leurs facultés subtiles, les humains en ont bâti des copies de pierre, comme les pyramides de Gizeh.",
+        "verdict": "inverifiable",
+        "verdictLabel": "Invérifiable",
+        "summary": "Les pyramides subtiles sont définies de manière à échapper à toute mesure, et quand une perception de type radiesthésique est testée en double aveugle, elle ne fait pas mieux que le hasard. Gizeh n'a besoin d'aucun original invisible : de la pyramide à gradins de Djoser à la pente corrigée de Snéfrou et au journal de Merer, son histoire est celle d'un apprentissage humain documenté."
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        }
+      ],
+      "answers": {
+        "title": "Les pyramides virtuelles de Lémurie",
+        "channel": "Luc Bodin - Chaîne Officielle",
+        "channelId": "UC3-xNShNjWGs0InTjVHz48A",
+        "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk",
+        "passages": [
+          {
+            "text": "Après avoir perdu leurs facultés subtiles, les humains auraient bâti des pyramides de pierre, comme celles de Gizeh."
+          }
+        ]
+      },
+      "series": {
+        "part": 2,
+        "parts": 2
+      },
+      "youtube": {
+        "id": "faDfQ9ow79Q",
+        "url": "https://www.youtube.com/watch?v=faDfQ9ow79Q",
+        "thumbnail": "https://i.ytimg.com/vi/faDfQ9ow79Q/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-c7fa/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-c7fa.json"
+      },
+      "facts": [
+        {
+          "text": "La page de Luc Bodin consacrée à la vidéo « Les pyramides virtuelles de Lémurie » attribue à la Lémurie des pyramides subtiles d'énergie, de savoir et de médecine, perceptibles par la recherche vibratoire.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Les pyramides virtuelles de Lémurie",
+              "publisher": "luc-bodin.fr",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ikz0UQzdvKFKjYXllZAgYJni5Whk7ZKmabvZdH87tKnRDMEbdo_Qyyux3ISKb8y-O_q0aVG4JY583UFrjKM_UwVijoKr6-sIcZPcX9gGVIoUUPXiXlYY2DYzXHlCbWh_kVF7GJSGfVBcp5KchneagbbL66vGUQt3N4kjvFpp"
+            }
+          ]
+        },
+        {
+          "text": "La pyramide à degrés de Djoser, à Saqqarah, est la plus ancienne pyramide égyptienne et précède les pyramides de Snéfrou et de Khéops.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Step Pyramid of Djoser at Saqqara",
+              "publisher": "Ministry of Tourism and Antiquities (Egypt)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK8H6HAksWasfTww3bgJlZn_1eEo36jn2_iqBxER7GxBRwTT6Iz0tEZiaOuuPlEu-YduF0jbl1G7h9MHtITbNy1bUwBCUezJJobslEA9aiqd62Td0k6EJ0QTWrTAZqACc65hCmzyDWlOjn3nskxihFQBbsf74LwUSXo_bIUqOdB10="
+            },
+            {
+              "title": "Pyramids of Giza and Old Kingdom pyramid evolution",
+              "publisher": "Encyclopaedia Britannica",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiRwcUNYuZCQOTUQ9qE5rSpr_Bf6EMiUAmbGOT6bA2Q1YZRrUPTmV5K7JMe328iz4_nGtzKk8Vp1fudIS7NSOyQ_ggUENVRxau6Le8RxS9VCi6qMeVJJGjCs-YFE6KzlRev6VteWWhJhh6_MGY"
+            }
+          ]
+        },
+        {
+          "text": "La pyramide rhomboïdale de Snéfrou, à Dahchour, change d'angle de pente vers la mi-hauteur, changement le plus souvent attribué à des problèmes de stabilité de l'ouvrage.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Structural analysis and architectural evolution of the Bent Pyramid of Sneferu at Dahshur",
+              "publisher": "ResearchGate",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGWnGpL5MTXASGH3pexAfBnzEH5ho1PIH16-Oz27H-pQpZCEligKEGXcNifPr00VEzbmYSMV48cOTQJWp9kyXK6x7jzz3K7ENEXUkMQneLHf1Y6rUIQgPsUH-_XKWa1GDPBucC_SJJfuMOdOm2s1DFT_jgFohTh1w="
+            },
+            {
+              "title": "The Bent Pyramid of Sneferu at Dahshur",
+              "publisher": "Ministry of Tourism and Antiquities (Egypt)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVbpuPyGZrF_4ldfMjUKO80SRkOtYkyklu7Ib20q0ups6pPnmSVKloyhraaOwyvWkeZIW4s1Z9pOZhdXnxNi7VQcifSBXJvGlXY_sfamI53Ho3tWF9ikpFbA9tNFyVsHan7VVlnLGaS057GGlh"
+            }
+          ]
+        },
+        {
+          "text": "En 2013, la mission de l'égyptologue Pierre Tallet a mis au jour, au ouadi el-Jarf sur la mer Rouge, les plus anciens papyrus inscrits connus.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt (Tallet & Marouard, 2014)",
+              "publisher": "Near Eastern Archaeology (via Semantic Scholar)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAit7PJtcLYQC8K_CEHpyPz7rLwX1iFYILT17kKehkIW0A2B71krT2sjW2S6jivcafktzIq7Dz37JZzFzap3yXqNfBKOEQifKLSChbwA4mexyK8S_ezNrXGhRTnEk7fjhaCIrWud8-5tlgrLRv_iRMgGLVpH6HKU11ywYHsEaDg5nx3_JZZPMvI-M0Nowki-1rC2oxaYqfAJYNhzESD1lgc0CvG-bFIwWyMtbLm2_Td80LzZjwFSA6AS_hBcz1FowARngZ9rqoIA=="
+            },
+            {
+              "title": "Les papyrus de la mer Rouge I. Le « Journal de Merer » (Papyrus Jarf A et B) (Tallet, 2017, MIFAO 136)",
+              "publisher": "IFAO / UMR Orient & Méditerranée",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY3ZhJaKvm9ujG_pqaBGpkdfWT7XQn6mpNtwo4H6hI3yLJ2wjlkwUJiqkpSFYpyf76EVdMF3UsbYGpIoCuIs_b8-21gdLNE1N09gKkTArCsQSnvGnLYzqFl2fcB-Zg0VIDGRjPMUt0eMPTb1-tGLDsiZRQnXMvfvxnFAq0LQgrDO7kcvfuDdYYus9rVzlWQrIMOZwmU4CRGqln"
+            }
+          ]
+        },
+        {
+          "text": "Parmi ces papyrus, le journal de Merer décrit le transport de blocs de calcaire des carrières de Tourah vers le chantier de la pyramide de Khéops à Gizeh.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Les papyrus de la mer Rouge I. Le « Journal de Merer » (Papyrus Jarf A et B) (Tallet, 2017, MIFAO 136)",
+              "publisher": "IFAO / UMR Orient & Méditerranée",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY3ZhJaKvm9ujG_pqaBGpkdfWT7XQn6mpNtwo4H6hI3yLJ2wjlkwUJiqkpSFYpyf76EVdMF3UsbYGpIoCuIs_b8-21gdLNE1N09gKkTArCsQSnvGnLYzqFl2fcB-Zg0VIDGRjPMUt0eMPTb1-tGLDsiZRQnXMvfvxnFAq0LQgrDO7kcvfuDdYYus9rVzlWQrIMOZwmU4CRGqln"
+            },
+            {
+              "title": "Le Journal de Merer et le transport du calcaire de Tourah vers Gizeh",
+              "publisher": "Hypothèses.org",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbfWicqx9952tbPhW_2NOzITlM4fwJz57clHE73p7ueNbgyDuQHbKMlpjUmVo9AzUJPNLoa-luiZimC-QPmmbOb5GnKlOy5hEGQR22ANb_rrd-SyIoK_NAbJ4SRzDxkBQXdbuy4LhT4VKPmpn0e84zYBEIG8f0pZh_ixkjCFa15iKh49MTI3NQADs="
+            }
+          ]
+        },
+        {
+          "text": "En 2002, dans un essai randomisé en double aveugle contre placebo publié dans le Journal of the Royal Society of Medicine, McCarney et ses collègues ont demandé à six homéopathes pratiquant le pendule d'identifier le remède dans des paires de flacons : ils n'ont réussi que pour 75 paires sur 156, soit 48,1 %, le niveau du hasard.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Can homeopaths detect homeopathic medicines by dowsing? A randomized, double-blind, placebo-controlled trial (McCarney et al., 2002)",
+              "publisher": "Journal of the Royal Society of Medicine (via PubMed/PMC, NIH)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRskTuwSNpEoadTw7nFcwKrMJl40mPvA6f-Sy4LpdSA4GY8vrZBbCBZ8QT2PQFX4ZUh8X8ucc2N-ybtLPvVISSzTn2PGe6cUd1tlUNvCGFuzUwLfg_ihG986lgtFwRyg=="
+            }
+          ]
+        },
+        {
+          "text": "Cet essai portait sur la détection de remèdes homéopathiques au pendule et ne testait ni des pyramides ni l'ensemble de la « recherche vibratoire ».",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Can homeopaths detect homeopathic medicines by dowsing? A randomized, double-blind, placebo-controlled trial (McCarney et al., 2002)",
+              "publisher": "Journal of the Royal Society of Medicine (via PubMed/PMC, NIH)",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRskTuwSNpEoadTw7nFcwKrMJl40mPvA6f-Sy4LpdSA4GY8vrZBbCBZ8QT2PQFX4ZUh8X8ucc2N-ybtLPvVISSzTn2PGe6cUd1tlUNvCGFuzUwLfg_ihG986lgtFwRyg=="
+            }
+          ]
+        }
+      ],
+      "review": {
+        "kind": "human",
+        "domain": null,
+        "approximations": []
+      },
+      "references": [],
+      "next": null,
+      "shorts": [],
+      "corrections": []
+    },
     {
       "id": "l-astrologie-chinoise-animal-et-element-peut-elle-5249",
       "title": "Astrologie chinoise : ton animal et ton élément révèlent-ils vraiment ton destin ?",
@@ -44892,6 +45059,223 @@
       }
     },
     {
+      "id": "luc-bodin-chaine-officielle-4281",
+      "name": "Luc Bodin - Chaîne Officielle",
+      "url": "https://www.youtube.com/channel/UC3-xNShNjWGs0InTjVHz48A",
+      "subscribers": 283000,
+      "answers": [
+        {
+          "examined": {
+            "title": "Les pyramides virtuelles de Lémurie",
+            "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+          },
+          "video": {
+            "id": "lemurie-c7fa",
+            "title": "Luc Bodin, où est l'original des pyramides subtiles ? (partie 2/2)",
+            "format": "short",
+            "publishedAt": "2026-12-06T20:45:04.034Z",
+            "durationSeconds": 136,
+            "rubric": {
+              "id": "esprit-critique",
+              "name": "Esprit critique"
+            },
+            "claim": {
+              "statement": "Les Lémuriens ont bâti trois types de pyramides subtiles, d'énergie, de savoir et de médecine, toujours présentes en sommeil dans une dimension subtile et perceptibles par la recherche vibratoire ; après avoir perdu leurs facultés subtiles, les humains en ont bâti des copies de pierre, comme les pyramides de Gizeh.",
+              "verdict": "inverifiable",
+              "verdictLabel": "Invérifiable"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "infalsifiabilite",
+                "name": "L'affirmation à l'épreuve de tout"
+              },
+              {
+                "id": "temoignage-inverifiable",
+                "name": "Le témoignage invérifiable"
+              }
+            ],
+            "answers": {
+              "title": "Les pyramides virtuelles de Lémurie",
+              "channel": "Luc Bodin - Chaîne Officielle",
+              "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+            },
+            "series": {
+              "part": 2,
+              "parts": 2
+            },
+            "youtube": {
+              "id": "faDfQ9ow79Q",
+              "url": "https://www.youtube.com/watch?v=faDfQ9ow79Q",
+              "thumbnail": "https://i.ytimg.com/vi/faDfQ9ow79Q/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-c7fa/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-c7fa.json"
+            }
+          }
+        },
+        {
+          "examined": {
+            "title": "Les pyramides virtuelles de Lémurie",
+            "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+          },
+          "video": {
+            "id": "lemurie-1e34",
+            "title": "Luc Bodin et la Lémurie : un continent imaginé pour des lémuriens (partie 1/2)",
+            "format": "short",
+            "publishedAt": "2026-11-30T10:30:50.125Z",
+            "durationSeconds": 134,
+            "rubric": {
+              "id": "esprit-critique",
+              "name": "Esprit critique"
+            },
+            "claim": {
+              "statement": "La Lémurie, continent aujourd'hui englouti, a abrité la première civilisation humaine. Elle était peuplée d'ancêtres éthérés en harmonie avec les énergies subtiles, qui ont ensuite fondé de nombreuses civilisations de l'Amérique au Tibet, en passant par la Chine et l'Australie.",
+              "verdict": "faux",
+              "verdictLabel": "Faux"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "argument-autorite",
+                "name": "L'argument d'autorité"
+              },
+              {
+                "id": "infalsifiabilite",
+                "name": "L'affirmation à l'épreuve de tout"
+              }
+            ],
+            "answers": {
+              "title": "Les pyramides virtuelles de Lémurie",
+              "channel": "Luc Bodin - Chaîne Officielle",
+              "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+            },
+            "series": {
+              "part": 1,
+              "parts": 2
+            },
+            "youtube": {
+              "id": "kWnymGYgWx8",
+              "url": "https://www.youtube.com/watch?v=kWnymGYgWx8",
+              "thumbnail": "https://i.ytimg.com/vi/kWnymGYgWx8/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-1e34/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-1e34.json"
+            }
+          }
+        },
+        {
+          "examined": {
+            "title": "La médecine de l’invisible",
+            "url": "https://www.youtube.com/watch?v=07J7vzmZWm4"
+          },
+          "video": {
+            "id": "les-soins-energetiques-a-distance-guides-de-f774",
+            "title": "Soins énergétiques à distance : ce que Luc Bodin ne te dit pas",
+            "format": "short",
+            "publishedAt": "2026-10-20T10:34:37.064Z",
+            "durationSeconds": 125,
+            "rubric": {
+              "id": "religions",
+              "name": "Religions"
+            },
+            "claim": {
+              "statement": "Les soins énergétiques, y compris à distance, agissent réellement sur le corps et les émotions : des guides de lumière et des messages de l'âme existent, nos émotions sont liées à nos maladies, et la Terre connaît une élévation vibratoire qui bouleverse notre époque.",
+              "verdict": "non_demontre",
+              "verdictLabel": "Non démontré"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "placebo",
+                "name": "Le placebo pris pour un remède"
+              },
+              {
+                "id": "temoignage-inverifiable",
+                "name": "Le témoignage invérifiable"
+              },
+              {
+                "id": "caution-scientifique",
+                "name": "La caution scientifique détournée"
+              }
+            ],
+            "answers": {
+              "title": "La médecine de l’invisible",
+              "channel": "Luc Bodin - Chaîne Officielle",
+              "url": "https://www.youtube.com/watch?v=07J7vzmZWm4"
+            },
+            "series": null,
+            "youtube": {
+              "id": "UrhNoXOUrQI",
+              "url": "https://www.youtube.com/watch?v=UrhNoXOUrQI",
+              "thumbnail": "https://i.ytimg.com/vi/UrhNoXOUrQI/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-soins-energetiques-a-distance-guides-de-f774/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-soins-energetiques-a-distance-guides-de-f774.json"
+            }
+          }
+        },
+        {
+          "examined": {
+            "title": "«100 techniques pour votre santé et votre bien-être» un coffret de Luc Bodin aux édit. Guy Trédaniel",
+            "url": "https://www.youtube.com/watch?v=-rfyRznzgqg"
+          },
+          "video": {
+            "id": "les-techniques-de-luc-bodin-pour-elever-son-d6f2",
+            "title": "Luc Bodin : élever ta vibration pour ta santé ? C'est trompeur",
+            "format": "short",
+            "publishedAt": "2026-10-15T11:25:17.889Z",
+            "durationSeconds": 134,
+            "rubric": {
+              "id": "pseudo-sciences",
+              "name": "Pseudo-sciences et charlatans"
+            },
+            "claim": {
+              "statement": "Des techniques simples, rapides et accessibles à tous, comme la déprogrammation, la connexion à ses guides, le mouvement primordial ou l'élévation du niveau vibratoire, permettent de soulager de nombreux maux physiques, psychiques et émotionnels, de prévenir la maladie, de renforcer les défenses immunitaires, de clarifier sa mission de vie et d'approfondir son développement spirituel.",
+              "verdict": "trompeur",
+              "verdictLabel": "Trompeur"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "placebo",
+                "name": "Le placebo pris pour un remède"
+              },
+              {
+                "id": "caution-scientifique",
+                "name": "La caution scientifique détournée"
+              },
+              {
+                "id": "infalsifiabilite",
+                "name": "L'affirmation à l'épreuve de tout"
+              }
+            ],
+            "answers": {
+              "title": "«100 techniques pour votre santé et votre bien-être» un coffret de Luc Bodin aux édit. Guy Trédaniel",
+              "channel": "Luc Bodin - Chaîne Officielle",
+              "url": "https://www.youtube.com/watch?v=-rfyRznzgqg"
+            },
+            "series": null,
+            "youtube": {
+              "id": "VuEYAr71RK0",
+              "url": "https://www.youtube.com/watch?v=VuEYAr71RK0",
+              "thumbnail": "https://i.ytimg.com/vi/VuEYAr71RK0/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-techniques-de-luc-bodin-pour-elever-son-d6f2/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-techniques-de-luc-bodin-pour-elever-son-d6f2.json"
+            }
+          }
+        }
+      ],
+      "links": {
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/luc-bodin-chaine-officielle-4281.json"
+      }
+    },
+    {
       "id": "cercle-des-amis-de-bruno-groning-512f",
       "name": "Cercle des Amis de Bruno Gröning",
       "url": "https://www.youtube.com/channel/UCoF0Pnl5WcCGOJ1Au76K3-A",
@@ -45224,172 +45608,6 @@
       ],
       "links": {
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/elohim-b7b2.json"
-      }
-    },
-    {
-      "id": "luc-bodin-chaine-officielle-4281",
-      "name": "Luc Bodin - Chaîne Officielle",
-      "url": "https://www.youtube.com/channel/UC3-xNShNjWGs0InTjVHz48A",
-      "subscribers": 283000,
-      "answers": [
-        {
-          "examined": {
-            "title": "Les pyramides virtuelles de Lémurie",
-            "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
-          },
-          "video": {
-            "id": "lemurie-1e34",
-            "title": "Luc Bodin et la Lémurie : un continent imaginé pour des lémuriens (partie 1/2)",
-            "format": "short",
-            "publishedAt": "2026-11-30T10:30:50.125Z",
-            "durationSeconds": 134,
-            "rubric": {
-              "id": "esprit-critique",
-              "name": "Esprit critique"
-            },
-            "claim": {
-              "statement": "La Lémurie, continent aujourd'hui englouti, a abrité la première civilisation humaine. Elle était peuplée d'ancêtres éthérés en harmonie avec les énergies subtiles, qui ont ensuite fondé de nombreuses civilisations de l'Amérique au Tibet, en passant par la Chine et l'Australie.",
-              "verdict": "faux",
-              "verdictLabel": "Faux"
-            },
-            "technique": null,
-            "techniques": [
-              {
-                "id": "argument-autorite",
-                "name": "L'argument d'autorité"
-              },
-              {
-                "id": "infalsifiabilite",
-                "name": "L'affirmation à l'épreuve de tout"
-              }
-            ],
-            "answers": {
-              "title": "Les pyramides virtuelles de Lémurie",
-              "channel": "Luc Bodin - Chaîne Officielle",
-              "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
-            },
-            "series": {
-              "part": 1,
-              "parts": 2
-            },
-            "youtube": {
-              "id": "kWnymGYgWx8",
-              "url": "https://www.youtube.com/watch?v=kWnymGYgWx8",
-              "thumbnail": "https://i.ytimg.com/vi/kWnymGYgWx8/hqdefault.jpg"
-            },
-            "links": {
-              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-1e34/",
-              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-1e34.json"
-            }
-          }
-        },
-        {
-          "examined": {
-            "title": "La médecine de l’invisible",
-            "url": "https://www.youtube.com/watch?v=07J7vzmZWm4"
-          },
-          "video": {
-            "id": "les-soins-energetiques-a-distance-guides-de-f774",
-            "title": "Soins énergétiques à distance : ce que Luc Bodin ne te dit pas",
-            "format": "short",
-            "publishedAt": "2026-10-20T10:34:37.064Z",
-            "durationSeconds": 125,
-            "rubric": {
-              "id": "religions",
-              "name": "Religions"
-            },
-            "claim": {
-              "statement": "Les soins énergétiques, y compris à distance, agissent réellement sur le corps et les émotions : des guides de lumière et des messages de l'âme existent, nos émotions sont liées à nos maladies, et la Terre connaît une élévation vibratoire qui bouleverse notre époque.",
-              "verdict": "non_demontre",
-              "verdictLabel": "Non démontré"
-            },
-            "technique": null,
-            "techniques": [
-              {
-                "id": "placebo",
-                "name": "Le placebo pris pour un remède"
-              },
-              {
-                "id": "temoignage-inverifiable",
-                "name": "Le témoignage invérifiable"
-              },
-              {
-                "id": "caution-scientifique",
-                "name": "La caution scientifique détournée"
-              }
-            ],
-            "answers": {
-              "title": "La médecine de l’invisible",
-              "channel": "Luc Bodin - Chaîne Officielle",
-              "url": "https://www.youtube.com/watch?v=07J7vzmZWm4"
-            },
-            "series": null,
-            "youtube": {
-              "id": "UrhNoXOUrQI",
-              "url": "https://www.youtube.com/watch?v=UrhNoXOUrQI",
-              "thumbnail": "https://i.ytimg.com/vi/UrhNoXOUrQI/hqdefault.jpg"
-            },
-            "links": {
-              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-soins-energetiques-a-distance-guides-de-f774/",
-              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-soins-energetiques-a-distance-guides-de-f774.json"
-            }
-          }
-        },
-        {
-          "examined": {
-            "title": "«100 techniques pour votre santé et votre bien-être» un coffret de Luc Bodin aux édit. Guy Trédaniel",
-            "url": "https://www.youtube.com/watch?v=-rfyRznzgqg"
-          },
-          "video": {
-            "id": "les-techniques-de-luc-bodin-pour-elever-son-d6f2",
-            "title": "Luc Bodin : élever ta vibration pour ta santé ? C'est trompeur",
-            "format": "short",
-            "publishedAt": "2026-10-15T11:25:17.889Z",
-            "durationSeconds": 134,
-            "rubric": {
-              "id": "pseudo-sciences",
-              "name": "Pseudo-sciences et charlatans"
-            },
-            "claim": {
-              "statement": "Des techniques simples, rapides et accessibles à tous, comme la déprogrammation, la connexion à ses guides, le mouvement primordial ou l'élévation du niveau vibratoire, permettent de soulager de nombreux maux physiques, psychiques et émotionnels, de prévenir la maladie, de renforcer les défenses immunitaires, de clarifier sa mission de vie et d'approfondir son développement spirituel.",
-              "verdict": "trompeur",
-              "verdictLabel": "Trompeur"
-            },
-            "technique": null,
-            "techniques": [
-              {
-                "id": "placebo",
-                "name": "Le placebo pris pour un remède"
-              },
-              {
-                "id": "caution-scientifique",
-                "name": "La caution scientifique détournée"
-              },
-              {
-                "id": "infalsifiabilite",
-                "name": "L'affirmation à l'épreuve de tout"
-              }
-            ],
-            "answers": {
-              "title": "«100 techniques pour votre santé et votre bien-être» un coffret de Luc Bodin aux édit. Guy Trédaniel",
-              "channel": "Luc Bodin - Chaîne Officielle",
-              "url": "https://www.youtube.com/watch?v=-rfyRznzgqg"
-            },
-            "series": null,
-            "youtube": {
-              "id": "VuEYAr71RK0",
-              "url": "https://www.youtube.com/watch?v=VuEYAr71RK0",
-              "thumbnail": "https://i.ytimg.com/vi/VuEYAr71RK0/hqdefault.jpg"
-            },
-            "links": {
-              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-techniques-de-luc-bodin-pour-elever-son-d6f2/",
-              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-techniques-de-luc-bodin-pour-elever-son-d6f2.json"
-            }
-          }
-        }
-      ],
-      "links": {
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/luc-bodin-chaine-officielle-4281.json"
       }
     },
     {

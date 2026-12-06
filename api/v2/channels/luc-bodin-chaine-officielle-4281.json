@@ -11,6 +11,57 @@
         "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
       },
       "video": {
+        "id": "lemurie-c7fa",
+        "title": "Luc Bodin, où est l'original des pyramides subtiles ? (partie 2/2)",
+        "format": "short",
+        "publishedAt": "2026-12-06T20:45:04.034Z",
+        "durationSeconds": 136,
+        "rubric": {
+          "id": "esprit-critique",
+          "name": "Esprit critique"
+        },
+        "claim": {
+          "statement": "Les Lémuriens ont bâti trois types de pyramides subtiles, d'énergie, de savoir et de médecine, toujours présentes en sommeil dans une dimension subtile et perceptibles par la recherche vibratoire ; après avoir perdu leurs facultés subtiles, les humains en ont bâti des copies de pierre, comme les pyramides de Gizeh.",
+          "verdict": "inverifiable",
+          "verdictLabel": "Invérifiable"
+        },
+        "technique": null,
+        "techniques": [
+          {
+            "id": "infalsifiabilite",
+            "name": "L'affirmation à l'épreuve de tout"
+          },
+          {
+            "id": "temoignage-inverifiable",
+            "name": "Le témoignage invérifiable"
+          }
+        ],
+        "answers": {
+          "title": "Les pyramides virtuelles de Lémurie",
+          "channel": "Luc Bodin - Chaîne Officielle",
+          "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+        },
+        "series": {
+          "part": 2,
+          "parts": 2
+        },
+        "youtube": {
+          "id": "faDfQ9ow79Q",
+          "url": "https://www.youtube.com/watch?v=faDfQ9ow79Q",
+          "thumbnail": "https://i.ytimg.com/vi/faDfQ9ow79Q/hqdefault.jpg"
+        },
+        "links": {
+          "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lemurie-c7fa/",
+          "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lemurie-c7fa.json"
+        }
+      }
+    },
+    {
+      "examined": {
+        "title": "Les pyramides virtuelles de Lémurie",
+        "url": "https://www.youtube.com/watch?v=VHWLIiTz4dk"
+      },
+      "video": {
         "id": "lemurie-1e34",
         "title": "Luc Bodin et la Lémurie : un continent imaginé pour des lémuriens (partie 1/2)",
         "format": "short",
