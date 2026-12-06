@@ -1,0 +1,142 @@
+{
+  "version": 2,
+  "id": "chamanisme-et-therapies-holistiques-b6e7",
+  "title": "Non, ABC Talk, ce chamanisme holistique n'a rien d'ancestral (partie 1/3)",
+  "format": "short",
+  "publishedAt": "2026-12-06T23:30:05.321Z",
+  "durationSeconds": 135,
+  "rubric": {
+    "id": "pseudo-sciences",
+    "name": "Pseudo-sciences et charlatans"
+  },
+  "claim": {
+    "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
+    "verdict": "trompeur",
+    "verdictLabel": "Trompeur",
+    "summary": "L'amalgame entre traditions ancestrales et soin holistique est trompeur : le néochamanisme occidental est une construction culturelle née au XIXe siècle, distincte des lignées autochtones. Si les rituels et le tambour provoquent des effets contextuels et neurophysiologiques bien réels, ceux-ci relèvent du cerveau et de la relation thérapeutique, non d'un pouvoir spirituel curatif, et exposent à des risques d'emprise ou de rupture de soins."
+  },
+  "technique": null,
+  "techniques": [
+    {
+      "id": "appel-a-l-anciennete",
+      "name": "L'appel à l'ancienneté"
+    },
+    {
+      "id": "placebo",
+      "name": "Le placebo pris pour un remède"
+    }
+  ],
+  "answers": {
+    "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+    "channel": "ABC TALK TV",
+    "channelId": "UCmq4zc4J2u4IOpuwnYjSv6A",
+    "url": "https://www.youtube.com/watch?v=K8xTts55Rlk",
+    "passages": [
+      {
+        "text": "Depuis l’enfance, Katia DUCRET voyage au gré des missions diplomatiques de son père."
+      },
+      {
+        "text": "Katia DUCRET se présente comme chamane et thérapeute holistique."
+      }
+    ]
+  },
+  "series": {
+    "part": 1,
+    "parts": 3
+  },
+  "youtube": {
+    "id": "5aCYn2k40-Y",
+    "url": "https://www.youtube.com/watch?v=5aCYn2k40-Y",
+    "thumbnail": "https://i.ytimg.com/vi/5aCYn2k40-Y/hqdefault.jpg"
+  },
+  "links": {
+    "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-b6e7/",
+    "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-b6e7.json"
+  },
+  "facts": [
+    {
+      "text": "En 2002, l'historien des religions Kocku von Stuckrad montre que le néochamanisme occidental, apparu dans la seconde moitié du vingtième siècle, ne prolonge pas les traditions autochtones : il puise ses racines dans le romantisme européen et nord-américain du dix-neuvième siècle.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Reenchanting Nature: Modern Western Shamanism and Nineteenth-Century Thought",
+          "publisher": "Journal of the American Academy of Religion (Oxford University Press)",
+          "url": "https://academic.oup.com/jaar/article-abstract/70/4/771/755600"
+        },
+        {
+          "title": "The Beauty of the Primitive: Shamanism and the Western Imagination",
+          "publisher": "Oxford University Press",
+          "url": "https://academic.oup.com/book/9924"
+        }
+      ]
+    },
+    {
+      "text": "En 2023, l'étude méta-épidémiologique menée par Yusuke Tsutsumi et ses collègues sur 328 revues Cochrane (plus de 2,6 millions de participants) montre qu'en moyenne 65 % de l'effet thérapeutique observé relève des effets contextuels, dont le placebo.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Proportion attributable to contextual effects in general medicine: a meta-epidemiological study based on Cochrane reviews",
+          "publisher": "BMJ Evidence-Based Medicine",
+          "url": "https://doi.org/10.1136/bmjebm-2021-111861"
+        },
+        {
+          "title": "Examination of overall treatment effect and the proportion attributable to contextual effect in osteoarthritis: meta-analysis of randomised controlled trials",
+          "publisher": "Annals of the Rheumatic Diseases",
+          "url": "https://doi.org/10.1136/annrheumdis-2015-208387"
+        }
+      ]
+    },
+    {
+      "text": "En 2011, Ted Kaptchuk montre que les effets placebo correspondent à des réponses psychologiques et neurobiologiques spécifiques déclenchées par le rituel thérapeutique partagé et le contexte relationnel.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Placebo studies and ritual theory: a comparative analysis of Navajo, acupuncture and biomedical healing",
+          "publisher": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+          "url": "https://doi.org/10.1098/rstb.2010.0385"
+        }
+      ]
+    },
+    {
+      "text": "En 2021, l'étude par EEG d'Emma Huels et de ses collègues établit que l'écoute du tambour chamanique induit sans substance des états modifiés de conscience mesurables, avec une augmentation de la puissance des ondes gamma.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Neural Correlates of the Shamanic State of Consciousness",
+          "publisher": "Frontiers in Human Neuroscience",
+          "url": "https://doi.org/10.3389/fnhum.2021.610466"
+        }
+      ]
+    },
+    {
+      "text": "Côté risques, la MIVILUDES compte 4 571 saisines en 2024, et 37 % concernent la santé et le bien-être sur 2022-2024, tout en alertant sur le néochamanisme : emprise et ruptures de soins.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Rapport d'activité 2022-2024 : des signalements en hausse",
+          "publisher": "MIVILUDES (Ministère de l'Intérieur)",
+          "url": "https://www.miviludes.interieur.gouv.fr/actualites/rapport-dactivite-2022-2024-des-signalements-en-hausse"
+        },
+        {
+          "title": "Mission interministérielle de vigilance et de lutte contre les dérives sectaires : rapport d'activité 2022-2024",
+          "publisher": "Vie-publique.fr",
+          "url": "https://www.vie-publique.fr/rapport/298539-mission-interministerielle-de-vigilance-et-de-lutte-contre-les-derives-sectaires-rapport-dactivite-2022-2024"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "kind": "human",
+    "domain": "Médecine clinique, épidémiologie/biostatistiques et neurosciences",
+    "approximations": []
+  },
+  "references": [],
+  "next": null,
+  "shorts": [],
+  "corrections": []
+}
