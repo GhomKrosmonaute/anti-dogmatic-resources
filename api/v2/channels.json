@@ -32,6 +32,16 @@
       }
     },
     {
+      "id": "abc-talk-tv-ef06",
+      "name": "ABC TALK TV",
+      "url": "https://www.youtube.com/channel/UCmq4zc4J2u4IOpuwnYjSv6A",
+      "subscribers": 316000,
+      "answers": 3,
+      "links": {
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/abc-talk-tv-ef06.json"
+      }
+    },
+    {
       "id": "cercle-des-amis-de-bruno-groning-512f",
       "name": "Cercle des Amis de Bruno Gröning",
       "url": "https://www.youtube.com/channel/UCoF0Pnl5WcCGOJ1Au76K3-A",
@@ -39,16 +49,6 @@
       "answers": 3,
       "links": {
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/cercle-des-amis-de-bruno-groning-512f.json"
-      }
-    },
-    {
-      "id": "abc-talk-tv-ef06",
-      "name": "ABC TALK TV",
-      "url": "https://www.youtube.com/channel/UCmq4zc4J2u4IOpuwnYjSv6A",
-      "subscribers": 316000,
-      "answers": 2,
-      "links": {
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/abc-talk-tv-ef06.json"
       }
     },
     {

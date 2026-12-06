@@ -1,9 +1,144 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T23:51:02.376Z",
+  "generatedAt": "2026-12-06T23:57:09.448Z",
   "license": "CC BY 4.0",
   "site": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources",
   "videos": [
+    {
+      "id": "chamanisme-et-therapies-holistiques-bb0d",
+      "title": "ABC Talk, mêler des traditions chamaniques ne fait pas un soin (partie 2/3)",
+      "format": "short",
+      "publishedAt": "2026-12-06T23:56:09.244Z",
+      "durationSeconds": 131,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur",
+        "summary": "Présenter une synthèse d'initiations reçues auprès de plusieurs chamanes comme un savoir ancestral qui soigne est trompeur. L'histoire et l'anthropologie montrent que ce néo-chamanisme universel est une réinvention occidentale moderne qui décontextualise des pratiques autochtones, tandis que leurs traits communs s'expliquent par nos biais psychologiques face à l'incertitude. Les états modifiés de conscience et le cadre rituel produisent un ressenti cérébral et un soulagement subjectif réels, mais ne démontrent aucune guérison biologique."
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "appel-a-l-anciennete",
+          "name": "L'appel à l'ancienneté"
+        },
+        {
+          "id": "placebo",
+          "name": "Le placebo pris pour un remède"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        }
+      ],
+      "answers": {
+        "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+        "channel": "ABC TALK TV",
+        "channelId": "UCmq4zc4J2u4IOpuwnYjSv6A",
+        "url": "https://www.youtube.com/watch?v=K8xTts55Rlk",
+        "passages": [
+          {
+            "text": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes"
+          },
+          {
+            "text": "Élevée entre plusieurs pays en raison du métier de son père, elle explique avoir été initiée dès son plus jeune âge à différentes traditions ancestrales."
+          }
+        ]
+      },
+      "series": {
+        "part": 2,
+        "parts": 3
+      },
+      "youtube": {
+        "id": "KJ4iSLgYxic",
+        "url": "https://www.youtube.com/watch?v=KJ4iSLgYxic",
+        "thumbnail": "https://i.ytimg.com/vi/KJ4iSLgYxic/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-bb0d/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-bb0d.json"
+      },
+      "facts": [
+        {
+          "text": "Dans The Beauty of the Primitive (2007), l'historien Andrei Znamenski montre que le néo-chamanisme occidental moderne, notamment le core shamanism de Michael Harner, est une réinvention contemporaine qui décontextualise des pratiques autochtones diverses pour en faire une spiritualité de développement personnel.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The Beauty of the Primitive: Shamanism and the Western Imagination",
+              "publisher": "Oxford University Press",
+              "url": "https://doi.org/10.1093/acprof:oso/9780195172317.001.0001"
+            },
+            {
+              "title": "Neo-Shamanism (Encyclopedia of Latin American Religions)",
+              "publisher": "Springer",
+              "url": "https://doi.org/10.1007/978-3-319-08956-0_49-1"
+            }
+          ]
+        },
+        {
+          "text": "En 2018, l'anthropologue Manvir Singh explique les traits récurrents des chamanismes traditionnels entre cultures par l'évolution culturelle de pratiques exploitant les biais psychologiques humains face à l'incertitude (initiations, transes), plutôt que par des savoirs surnaturels.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The cultural evolution of shamanism",
+              "publisher": "Behavioral and Brain Sciences",
+              "url": "https://doi.org/10.1017/S0140525X17001893"
+            },
+            {
+              "title": "Why is there shamanism? Developing the cultural evolutionary theory and addressing alternative accounts",
+              "publisher": "Behavioral and Brain Sciences",
+              "url": "https://doi.org/10.1017/S0140525X17002230"
+            }
+          ]
+        },
+        {
+          "text": "En 2021, l'étude d'Emma Huels et ses collègues en électroencéphalographie montre que le tambour chamanique modifie de façon mesurable l'activité cérébrale associée aux visions.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Neural Correlates of the Shamanic State of Consciousness",
+              "publisher": "Frontiers in Human Neuroscience",
+              "url": "https://doi.org/10.3389/fnhum.2021.610466"
+            }
+          ]
+        },
+        {
+          "text": "En 2010, la revue systématique Cochrane d'Asbjørn Hróbjartsson et Peter C. Gøtzsche portant sur 202 essais cliniques établit que les interventions placebo apportent un soulagement subjectif modeste, sans effet clinique majeur démontré sur l'évolution biologique objective des maladies.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Placebo interventions for all clinical conditions",
+              "publisher": "Cochrane Database of Systematic Reviews",
+              "url": "https://doi.org/10.1002/14651858.CD003974.pub3"
+            },
+            {
+              "title": "Placebo Effects in Medicine",
+              "publisher": "New England Journal of Medicine",
+              "url": "https://doi.org/10.1056/NEJMp1504023"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "kind": "confidence",
+        "domain": "neurosciences et médecine clinique (recherche sur la conscience et essais cliniques)",
+        "threshold": 6.6,
+        "passages": 2,
+        "approximations": []
+      },
+      "references": [],
+      "next": null,
+      "shorts": [],
+      "corrections": []
+    },
     {
       "id": "experiences-de-mort-imminente-emi-et-sorties-hors-7afa",
       "title": "Non, ABC Talk, sortir de son corps n'a jamais passé le test",
@@ -46439,6 +46574,171 @@
       }
     },
     {
+      "id": "abc-talk-tv-ef06",
+      "name": "ABC TALK TV",
+      "url": "https://www.youtube.com/channel/UCmq4zc4J2u4IOpuwnYjSv6A",
+      "subscribers": 316000,
+      "answers": [
+        {
+          "examined": {
+            "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+            "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
+          },
+          "video": {
+            "id": "chamanisme-et-therapies-holistiques-bb0d",
+            "title": "ABC Talk, mêler des traditions chamaniques ne fait pas un soin (partie 2/3)",
+            "format": "short",
+            "publishedAt": "2026-12-06T23:56:09.244Z",
+            "durationSeconds": 131,
+            "rubric": {
+              "id": "pseudo-sciences",
+              "name": "Pseudo-sciences et charlatans"
+            },
+            "claim": {
+              "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
+              "verdict": "trompeur",
+              "verdictLabel": "Trompeur"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "appel-a-l-anciennete",
+                "name": "L'appel à l'ancienneté"
+              },
+              {
+                "id": "placebo",
+                "name": "Le placebo pris pour un remède"
+              },
+              {
+                "id": "temoignage-inverifiable",
+                "name": "Le témoignage invérifiable"
+              }
+            ],
+            "answers": {
+              "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+              "channel": "ABC TALK TV",
+              "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
+            },
+            "series": {
+              "part": 2,
+              "parts": 3
+            },
+            "youtube": {
+              "id": "KJ4iSLgYxic",
+              "url": "https://www.youtube.com/watch?v=KJ4iSLgYxic",
+              "thumbnail": "https://i.ytimg.com/vi/KJ4iSLgYxic/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-bb0d/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-bb0d.json"
+            }
+          }
+        },
+        {
+          "examined": {
+            "title": "Piétinée par ma jument, je me suis vue au-dessus de mon corps",
+            "url": "https://www.youtube.com/watch?v=z8BMy91WDLc"
+          },
+          "video": {
+            "id": "experiences-de-mort-imminente-emi-et-sorties-hors-7afa",
+            "title": "Non, ABC Talk, sortir de son corps n'a jamais passé le test",
+            "format": "short",
+            "publishedAt": "2026-12-06T23:50:01.481Z",
+            "durationSeconds": 123,
+            "rubric": {
+              "id": "philosophie",
+              "name": "Philosophie moderne"
+            },
+            "claim": {
+              "statement": "Lors d'une expérience de mort imminente, la conscience peut quitter le corps physique pour l'observer d'au-dessus et vivre une initiation cosmique avant de réintégrer la matière.",
+              "verdict": "non_demontre",
+              "verdictLabel": "Non démontré"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "temoignage-inverifiable",
+                "name": "Le témoignage invérifiable"
+              },
+              {
+                "id": "selection-des-cas",
+                "name": "Le tri des cas favorables"
+              }
+            ],
+            "answers": {
+              "title": "Piétinée par ma jument, je me suis vue au-dessus de mon corps",
+              "channel": "ABC TALK TV",
+              "url": "https://www.youtube.com/watch?v=z8BMy91WDLc"
+            },
+            "series": null,
+            "youtube": {
+              "id": "7UWQ8glgHVg",
+              "url": "https://www.youtube.com/watch?v=7UWQ8glgHVg",
+              "thumbnail": "https://i.ytimg.com/vi/7UWQ8glgHVg/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/experiences-de-mort-imminente-emi-et-sorties-hors-7afa/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/experiences-de-mort-imminente-emi-et-sorties-hors-7afa.json"
+            }
+          }
+        },
+        {
+          "examined": {
+            "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+            "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
+          },
+          "video": {
+            "id": "chamanisme-et-therapies-holistiques-b6e7",
+            "title": "Non, ABC Talk, ce chamanisme holistique n'a rien d'ancestral (partie 1/3)",
+            "format": "short",
+            "publishedAt": "2026-12-06T23:30:05.321Z",
+            "durationSeconds": 135,
+            "rubric": {
+              "id": "pseudo-sciences",
+              "name": "Pseudo-sciences et charlatans"
+            },
+            "claim": {
+              "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
+              "verdict": "trompeur",
+              "verdictLabel": "Trompeur"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "appel-a-l-anciennete",
+                "name": "L'appel à l'ancienneté"
+              },
+              {
+                "id": "placebo",
+                "name": "Le placebo pris pour un remède"
+              }
+            ],
+            "answers": {
+              "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+              "channel": "ABC TALK TV",
+              "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
+            },
+            "series": {
+              "part": 1,
+              "parts": 3
+            },
+            "youtube": {
+              "id": "5aCYn2k40-Y",
+              "url": "https://www.youtube.com/watch?v=5aCYn2k40-Y",
+              "thumbnail": "https://i.ytimg.com/vi/5aCYn2k40-Y/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-b6e7/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-b6e7.json"
+            }
+          }
+        }
+      ],
+      "links": {
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/abc-talk-tv-ef06.json"
+      }
+    },
+    {
       "id": "cercle-des-amis-de-bruno-groning-512f",
       "name": "Cercle des Amis de Bruno Gröning",
       "url": "https://www.youtube.com/channel/UCoF0Pnl5WcCGOJ1Au76K3-A",
@@ -46612,116 +46912,6 @@
       ],
       "links": {
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/cercle-des-amis-de-bruno-groning-512f.json"
-      }
-    },
-    {
-      "id": "abc-talk-tv-ef06",
-      "name": "ABC TALK TV",
-      "url": "https://www.youtube.com/channel/UCmq4zc4J2u4IOpuwnYjSv6A",
-      "subscribers": 316000,
-      "answers": [
-        {
-          "examined": {
-            "title": "Piétinée par ma jument, je me suis vue au-dessus de mon corps",
-            "url": "https://www.youtube.com/watch?v=z8BMy91WDLc"
-          },
-          "video": {
-            "id": "experiences-de-mort-imminente-emi-et-sorties-hors-7afa",
-            "title": "Non, ABC Talk, sortir de son corps n'a jamais passé le test",
-            "format": "short",
-            "publishedAt": "2026-12-06T23:50:01.481Z",
-            "durationSeconds": 123,
-            "rubric": {
-              "id": "philosophie",
-              "name": "Philosophie moderne"
-            },
-            "claim": {
-              "statement": "Lors d'une expérience de mort imminente, la conscience peut quitter le corps physique pour l'observer d'au-dessus et vivre une initiation cosmique avant de réintégrer la matière.",
-              "verdict": "non_demontre",
-              "verdictLabel": "Non démontré"
-            },
-            "technique": null,
-            "techniques": [
-              {
-                "id": "temoignage-inverifiable",
-                "name": "Le témoignage invérifiable"
-              },
-              {
-                "id": "selection-des-cas",
-                "name": "Le tri des cas favorables"
-              }
-            ],
-            "answers": {
-              "title": "Piétinée par ma jument, je me suis vue au-dessus de mon corps",
-              "channel": "ABC TALK TV",
-              "url": "https://www.youtube.com/watch?v=z8BMy91WDLc"
-            },
-            "series": null,
-            "youtube": {
-              "id": "7UWQ8glgHVg",
-              "url": "https://www.youtube.com/watch?v=7UWQ8glgHVg",
-              "thumbnail": "https://i.ytimg.com/vi/7UWQ8glgHVg/hqdefault.jpg"
-            },
-            "links": {
-              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/experiences-de-mort-imminente-emi-et-sorties-hors-7afa/",
-              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/experiences-de-mort-imminente-emi-et-sorties-hors-7afa.json"
-            }
-          }
-        },
-        {
-          "examined": {
-            "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
-            "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
-          },
-          "video": {
-            "id": "chamanisme-et-therapies-holistiques-b6e7",
-            "title": "Non, ABC Talk, ce chamanisme holistique n'a rien d'ancestral (partie 1/3)",
-            "format": "short",
-            "publishedAt": "2026-12-06T23:30:05.321Z",
-            "durationSeconds": 135,
-            "rubric": {
-              "id": "pseudo-sciences",
-              "name": "Pseudo-sciences et charlatans"
-            },
-            "claim": {
-              "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
-              "verdict": "trompeur",
-              "verdictLabel": "Trompeur"
-            },
-            "technique": null,
-            "techniques": [
-              {
-                "id": "appel-a-l-anciennete",
-                "name": "L'appel à l'ancienneté"
-              },
-              {
-                "id": "placebo",
-                "name": "Le placebo pris pour un remède"
-              }
-            ],
-            "answers": {
-              "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
-              "channel": "ABC TALK TV",
-              "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
-            },
-            "series": {
-              "part": 1,
-              "parts": 3
-            },
-            "youtube": {
-              "id": "5aCYn2k40-Y",
-              "url": "https://www.youtube.com/watch?v=5aCYn2k40-Y",
-              "thumbnail": "https://i.ytimg.com/vi/5aCYn2k40-Y/hqdefault.jpg"
-            },
-            "links": {
-              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-b6e7/",
-              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-b6e7.json"
-            }
-          }
-        }
-      ],
-      "links": {
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/abc-talk-tv-ef06.json"
       }
     },
     {

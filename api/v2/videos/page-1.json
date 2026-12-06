@@ -1,12 +1,61 @@
 {
   "version": 2,
-  "total": 125,
+  "total": 126,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "chamanisme-et-therapies-holistiques-bb0d",
+      "title": "ABC Talk, mêler des traditions chamaniques ne fait pas un soin (partie 2/3)",
+      "format": "short",
+      "publishedAt": "2026-12-06T23:56:09.244Z",
+      "durationSeconds": 131,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "appel-a-l-anciennete",
+          "name": "L'appel à l'ancienneté"
+        },
+        {
+          "id": "placebo",
+          "name": "Le placebo pris pour un remède"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        }
+      ],
+      "answers": {
+        "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+        "channel": "ABC TALK TV",
+        "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
+      },
+      "series": {
+        "part": 2,
+        "parts": 3
+      },
+      "youtube": {
+        "id": "KJ4iSLgYxic",
+        "url": "https://www.youtube.com/watch?v=KJ4iSLgYxic",
+        "thumbnail": "https://i.ytimg.com/vi/KJ4iSLgYxic/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-bb0d/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-bb0d.json"
+      }
+    },
     {
       "id": "experiences-de-mort-imminente-emi-et-sorties-hors-7afa",
       "title": "Non, ABC Talk, sortir de son corps n'a jamais passé le test",
@@ -1991,41 +2040,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/point-sur-l-ia-en-2026-dd4a/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/point-sur-l-ia-en-2026-dd4a.json"
-      }
-    },
-    {
-      "id": "l-evolution-est-elle-juste-une-theorie-9acc",
-      "title": "L'évolution n'est-elle vraiment qu'une théorie ? Ce que « théorie » veut dire en science",
-      "format": "short",
-      "publishedAt": "2026-10-12T12:00:04.082Z",
-      "durationSeconds": 133,
-      "rubric": null,
-      "claim": {
-        "statement": "L'évolution n'est qu'une théorie : une simple hypothèse, jamais prouvée.",
-        "verdict": "trompeur",
-        "verdictLabel": "Trompeur"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "faux-dilemme",
-          "name": "Le faux dilemme"
-        },
-        {
-          "id": "selection-des-cas",
-          "name": "Le tri des cas favorables"
-        }
-      ],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "bcXQP5B9gXQ",
-        "url": "https://www.youtube.com/watch?v=bcXQP5B9gXQ",
-        "thumbnail": "https://i.ytimg.com/vi/bcXQP5B9gXQ/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-evolution-est-elle-juste-une-theorie-9acc/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-evolution-est-elle-juste-une-theorie-9acc.json"
       }
     }
   ]

@@ -41,6 +41,55 @@
   ],
   "examples": [
     {
+      "id": "chamanisme-et-therapies-holistiques-bb0d",
+      "title": "ABC Talk, mêler des traditions chamaniques ne fait pas un soin (partie 2/3)",
+      "format": "short",
+      "publishedAt": "2026-12-06T23:56:09.244Z",
+      "durationSeconds": 131,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "appel-a-l-anciennete",
+          "name": "L'appel à l'ancienneté"
+        },
+        {
+          "id": "placebo",
+          "name": "Le placebo pris pour un remède"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        }
+      ],
+      "answers": {
+        "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+        "channel": "ABC TALK TV",
+        "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
+      },
+      "series": {
+        "part": 2,
+        "parts": 3
+      },
+      "youtube": {
+        "id": "KJ4iSLgYxic",
+        "url": "https://www.youtube.com/watch?v=KJ4iSLgYxic",
+        "thumbnail": "https://i.ytimg.com/vi/KJ4iSLgYxic/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-bb0d/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-bb0d.json"
+      }
+    },
+    {
       "id": "experiences-de-mort-imminente-emi-et-sorties-hors-7afa",
       "title": "Non, ABC Talk, sortir de son corps n'a jamais passé le test",
       "format": "short",
