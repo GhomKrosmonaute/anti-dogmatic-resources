@@ -69,6 +69,48 @@
   ],
   "examples": [
     {
+      "id": "experiences-de-mort-imminente-emi-et-sorties-hors-7afa",
+      "title": "Non, ABC Talk, sortir de son corps n'a jamais passé le test",
+      "format": "short",
+      "publishedAt": "2026-12-06T23:50:01.481Z",
+      "durationSeconds": 123,
+      "rubric": {
+        "id": "philosophie",
+        "name": "Philosophie moderne"
+      },
+      "claim": {
+        "statement": "Lors d'une expérience de mort imminente, la conscience peut quitter le corps physique pour l'observer d'au-dessus et vivre une initiation cosmique avant de réintégrer la matière.",
+        "verdict": "non_demontre",
+        "verdictLabel": "Non démontré"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        }
+      ],
+      "answers": {
+        "title": "Piétinée par ma jument, je me suis vue au-dessus de mon corps",
+        "channel": "ABC TALK TV",
+        "url": "https://www.youtube.com/watch?v=z8BMy91WDLc"
+      },
+      "series": null,
+      "youtube": {
+        "id": "7UWQ8glgHVg",
+        "url": "https://www.youtube.com/watch?v=7UWQ8glgHVg",
+        "thumbnail": "https://i.ytimg.com/vi/7UWQ8glgHVg/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/experiences-de-mort-imminente-emi-et-sorties-hors-7afa/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/experiences-de-mort-imminente-emi-et-sorties-hors-7afa.json"
+      }
+    },
+    {
       "id": "les-pouvoirs-des-yogis-b5ef",
       "title": "Non, Elohim, ton esprit ne maîtrise pas la matière",
       "format": "short",
