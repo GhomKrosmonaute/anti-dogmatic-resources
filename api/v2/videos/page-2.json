@@ -1,12 +1,50 @@
 {
   "version": 2,
-  "total": 121,
+  "total": 122,
   "pageSize": 50,
   "page": 2,
   "pages": 3,
   "previous": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-1.json",
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-3.json",
   "items": [
+    {
+      "id": "suis-je-dieu-a022",
+      "title": "Non, Elohim, faire partie du réel ne fait pas de toi Dieu",
+      "format": "short",
+      "publishedAt": "2026-10-11T22:00:07.442Z",
+      "durationSeconds": 136,
+      "rubric": {
+        "id": "religions",
+        "name": "Religions"
+      },
+      "claim": {
+        "statement": "Puisque rien n'existe en dehors de la réalité et que tu fais partie de cette réalité, tu es forcément Dieu : chaque être humain est une manifestation de la conscience divine unique, et Dieu se confond avec la totalité de ce qui existe.",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": {
+        "title": "Puisque rien n’existe en dehors de la réalité, tu es forcément DIEU  #conscience #réalité #dieu",
+        "channel": "Elohim",
+        "url": "https://www.youtube.com/watch?v=EEySIXziRrs"
+      },
+      "series": null,
+      "youtube": {
+        "id": "SKOGDibP428",
+        "url": "https://www.youtube.com/watch?v=SKOGDibP428",
+        "thumbnail": "https://i.ytimg.com/vi/SKOGDibP428/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/suis-je-dieu-a022/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/suis-je-dieu-a022.json"
+      }
+    },
     {
       "id": "comment-on-sait-que-la-terre-a-4-5-milliards-d-84de",
       "title": "Comment sait-on vraiment que la Terre a 4,5 milliards d'années ?",
@@ -1899,48 +1937,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-montagnes-des-piquets-qui-empechent-la-terre-7c57/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-montagnes-des-piquets-qui-empechent-la-terre-7c57.json"
-      }
-    },
-    {
-      "id": "qui-a-vraiment-ecrit-les-evangiles-c8bc",
-      "title": "Qui a vraiment écrit les Évangiles ? Ce que l'on sait de Matthieu, Marc, Luc et Jean",
-      "format": "video",
-      "publishedAt": "2026-10-03T16:45:12.087Z",
-      "durationSeconds": 685,
-      "rubric": {
-        "id": "religions",
-        "name": "Religions"
-      },
-      "claim": {
-        "statement": "Les Évangiles ont été écrits par les apôtres Matthieu et Jean, témoins oculaires de Jésus, et par Marc et Luc, disciples directs de Pierre et de Paul.",
-        "verdict": "non_demontre",
-        "verdictLabel": "Non démontré"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "chaine-de-transmission",
-          "name": "La chaîne de témoins comme preuve"
-        },
-        {
-          "id": "argument-autorite",
-          "name": "L'argument d'autorité"
-        },
-        {
-          "id": "appel-a-l-anciennete",
-          "name": "L'appel à l'ancienneté"
-        }
-      ],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "qlG4FebMRmg",
-        "url": "https://www.youtube.com/watch?v=qlG4FebMRmg",
-        "thumbnail": "https://i.ytimg.com/vi/qlG4FebMRmg/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/qui-a-vraiment-ecrit-les-evangiles-c8bc/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/qui-a-vraiment-ecrit-les-evangiles-c8bc.json"
       }
     }
   ]

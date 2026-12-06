@@ -1,0 +1,160 @@
+{
+  "version": 2,
+  "id": "deprogrammation-mouvement-primordial-et-chemin-de-4c5a",
+  "title": "Ce que Luc Bodin ne te dit pas sur ces pratiques de santé",
+  "format": "short",
+  "publishedAt": "2026-12-06T22:45:43.705Z",
+  "durationSeconds": 116,
+  "rubric": {
+    "id": "pseudo-sciences",
+    "name": "Pseudo-sciences et charlatans"
+  },
+  "claim": {
+    "statement": "Des pratiques de médecine alternative et de développement personnel telles que la déprogrammation, le mouvement primordial et le chemin de vie constituent des moyens concrets, issus de la recherche et de l'expérience de terrain, pour agir sur sa santé et son équilibre au quotidien.",
+    "verdict": "trompeur",
+    "verdictLabel": "Trompeur",
+    "summary": "Aucun essai clinique rigoureux ne démontre d'action propre de la déprogrammation, du mouvement primordial ou du chemin de vie sur la santé. Les ressentis favorables rapportés s'expliquent par des mécanismes bien documentés comme l'effet placebo, la qualité de l'écoute et l'effet Barnum. Présenter ces pratiques comme des outils concrets de santé expose en outre à des risques réels de retard ou de refus de soins éprouvés."
+  },
+  "technique": null,
+  "techniques": [
+    {
+      "id": "placebo",
+      "name": "Le placebo pris pour un remède"
+    },
+    {
+      "id": "temoignage-inverifiable",
+      "name": "Le témoignage invérifiable"
+    },
+    {
+      "id": "caution-scientifique",
+      "name": "La caution scientifique détournée"
+    }
+  ],
+  "answers": {
+    "title": "100 techniques pour prendre votre santé en main",
+    "channel": "Luc Bodin - Chaîne Officielle",
+    "channelId": "UC3-xNShNjWGs0InTjVHz48A",
+    "url": "https://www.youtube.com/watch?v=L1IdmYYcnbY",
+    "passages": [
+      {
+        "text": "Interrogé par Christian Bourit, Luc Bodin présente son nouveau coffret 100 techniques pour votre santé et votre bien-être, paru aux éditions Guy Trédaniel."
+      },
+      {
+        "text": "Au fil de l’entretien, Luc Bodin revient sur ce qui l’a guidé dans la création de ce coffret : le désir de donner à chacun des moyens concrets d’agir pour sa santé et son équilibre."
+      },
+      {
+        "text": "Il y a réuni des pratiques simples, expliquées pas à pas, pour prendre soin de vous au quotidien."
+      }
+    ]
+  },
+  "series": null,
+  "youtube": {
+    "id": "gT4l1aWMdGw",
+    "url": "https://www.youtube.com/watch?v=gT4l1aWMdGw",
+    "thumbnail": "https://i.ytimg.com/vi/gT4l1aWMdGw/hqdefault.jpg"
+  },
+  "links": {
+    "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/deprogrammation-mouvement-primordial-et-chemin-de-4c5a/",
+    "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/deprogrammation-mouvement-primordial-et-chemin-de-4c5a.json"
+  },
+  "facts": [
+    {
+      "text": "Aucun essai clinique rigoureux ne démontre l'efficacité propre de la déprogrammation, du mouvement primordial ou du chemin de vie sur la santé.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Cochrane Systematic Reviews on Biofield and Energy Therapies",
+          "publisher": "Cochrane",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwwavYzaFMzkqtDAxg7Su4UDHE54-v2n4Yq70EXJe80s5pyBREL91gxy-G0n-koGnUDNu3B3eN5bKYcc_ysGUWINCDG8lroRyDRTPVmGscTI0k4JQNtp_Izp0yqSe3x8mboyXLuBVqHt3OTyA07hNj6m0q-MTEUH1oCi34_xRrWoY07bAHRQ=="
+        },
+        {
+          "title": "Thérapies complémentaires et pratiques de soins non conventionnelles",
+          "publisher": "Académie nationale de médecine",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWXs-grqvkjxe8j36Tl-4DQHahJdFPiMbPPjyAwesiWp82-BDGQ_AIiYidkKc_o1Gw5SrIbQXuMgthlmBIr8C6EiGQy5N_dBG6CkEJKU9UvOVMFfVfP4R6bM4uRqexgzpdusNEuKbhyzEg45yaSUW4nkqn1a465zW5wiBG3KEmwlgjd_Xg7MOy3SmWHAdlFrXtBvc_0xYkBVOHlEGqRFpCaAK9iiRrxQ=="
+        }
+      ]
+    },
+    {
+      "text": "Dans une revue systématique Cochrane de 2010 portant sur 234 essais cliniques, Asbjørn Hróbjartsson et Peter C. Gøtzsche montrent que les interventions placebo n'ont pas d'effet clinique majeur sur les critères objectifs mais atténuent modestement des symptômes subjectifs comme la douleur.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Placebo interventions for all clinical conditions (Hróbjartsson & Gøtzsche, 2010)",
+          "publisher": "PubMed / Cochrane Database of Systematic Reviews",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8IKwCWPrW829R6W6kFUYpuF_o9JILbs3hCCHzhAm6yvzRTw08T-GKkNliXMl2Ha9LJ-YnOG59xKIh-rPCb6QyRPc7oX_ardj7hi2YzWENq9LKkOEJ1H0Mow4KgcFkFQ=="
+        }
+      ]
+    },
+    {
+      "text": "Dans une méta-analyse de 2014 portant sur 13 essais contrôlés randomisés, John M. Kelley et ses collègues montrent que la qualité de la relation et de l'écoute soignant-patient exerce à elle seule un effet positif faible mais statistiquement significatif sur les résultats de santé.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "The Influence of the Patient-Clinician Relationship on Healthcare Outcomes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials (Kelley et al., 2014)",
+          "publisher": "PubMed / PLoS ONE",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4nqdliCLqHClIaNmrADsmg8n_K5vY6s5l00hqZoco355ZOIgVc0_QWvZWynjKtuqzupwUZBeV7s97qYby2QyL_1AiNhrTWWBPcqWFFt9VdhIDlpnC7sN5R3CkvtZrJq1rgub4dnbp"
+        }
+      ]
+    },
+    {
+      "text": "Dans son expérience de 1949 sur l'effet Barnum, Bertram R. Forer montre que des participants évaluent en moyenne à 4,26 sur 5 la pertinence d'un profil vague et générique identique pour tous.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "The fallacy of personal validation: a classroom demonstration of gullibility (Forer, 1949)",
+          "publisher": "PubMed / Journal of Abnormal and Social Psychology",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY1rBwsPs-CZQrdVr_SBeuiNogHS3h5JvRR_nvvos4uIduw4uvX_p38qVzHsUN5xujKm-rFsCV-M7ej-0txGVYoOTvuJ5vpfqSQLVWqnCHeKVumsAOW12WM2o_edojyg=="
+        }
+      ]
+    },
+    {
+      "text": "Dans une étude de cohorte publiée en 2018 dans JAMA Oncology portant sur 1 290 patients atteints de cancers curables, Skyler B. Johnson et ses collègues établissent que le recours aux médecines complémentaires non éprouvées est associé à un refus plus élevé des traitements conventionnels et à un risque de décès doublé.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers (Johnson et al., 2018)",
+          "publisher": "PubMed / JAMA Oncology",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhSw0V6so_BOtSkZ5wYnuELOjLB3zIKyIMBYxguolCCptpH874A5ivldIhCjIIv6Hgnos8Hrl5EToU3g6_oEVSow3VwdBOK8t5vHwQYY_7yRV97hxd-X9-oA6X6KfL3Q=="
+        },
+        {
+          "title": "Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers (PMC full text)",
+          "publisher": "PubMed Central / NIH",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7jmA3BgDJYF32UKCAdyxSJvMF47TenTM5wZvOpcvAIgR2KVFC2JUE-DUdcmo-YHZppAA4S4deGQOwt2O7FHSTtnBciRvXlI-deTOdAjhSrK9mVZpF2nz4UKZbLX9uILFkflDXBekf"
+        }
+      ]
+    },
+    {
+      "text": "Le rapport d'activité 2022-2024 de la Miviludes publié en 2025 recense 4 571 signalements en 2024, dont 37 % concernent la santé et le bien-être.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Rapport d'activité 2022-2024 de la Miviludes",
+          "publisher": "Ministère de l'Intérieur / Miviludes",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1pquCyOVLIasV0-LyUAT91yh7Ysvc70mp5FU0JGKZpEAs8xzRv0AKHU5CWzTOi2dNhEg49CcXSLEAg0GGY62Fl5aEDRPsT_wYDcbLkpYdbjbO1RxOmF2_UZpmpr17tz8EkluCw3PFOkFkkWiomUciIqAzxbDKWsJqQk6XSDlv8sdDJ_pzYQ=="
+        },
+        {
+          "title": "Dérives sectaires en santé : les chiffres du rapport 2022-2024 de la Miviludes",
+          "publisher": "VIDAL",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsjO9DjkOkuXixdoXlr9SJOLRn1RQCvmHNjKkGIj7WQ9vQgGhjfgE8OGYD9f710qKDSKgcRBVgaIL9zEejSMG5b6hBgH8VKjO8_A0NhnEe29kC6TiowEPfeNV516L9MHRkd-z1_AH_2wgyMPuKMbx1OX03mqHnL0EXTzPPzZu44uoDBuw5-3C9Xyx-ZwnbJwmwBfO5cOD4vo-W4Y_yaRgt"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "kind": "confidence",
+    "domain": "médecine clinique et épidémiologie",
+    "threshold": 6.6,
+    "passages": 5,
+    "approximations": []
+  },
+  "references": [],
+  "next": null,
+  "shorts": [],
+  "corrections": []
+}

@@ -1,12 +1,58 @@
 {
   "version": 2,
-  "total": 121,
+  "total": 122,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "deprogrammation-mouvement-primordial-et-chemin-de-4c5a",
+      "title": "Ce que Luc Bodin ne te dit pas sur ces pratiques de santé",
+      "format": "short",
+      "publishedAt": "2026-12-06T22:45:43.705Z",
+      "durationSeconds": 116,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "Des pratiques de médecine alternative et de développement personnel telles que la déprogrammation, le mouvement primordial et le chemin de vie constituent des moyens concrets, issus de la recherche et de l'expérience de terrain, pour agir sur sa santé et son équilibre au quotidien.",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "placebo",
+          "name": "Le placebo pris pour un remède"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        },
+        {
+          "id": "caution-scientifique",
+          "name": "La caution scientifique détournée"
+        }
+      ],
+      "answers": {
+        "title": "100 techniques pour prendre votre santé en main",
+        "channel": "Luc Bodin - Chaîne Officielle",
+        "url": "https://www.youtube.com/watch?v=L1IdmYYcnbY"
+      },
+      "series": null,
+      "youtube": {
+        "id": "gT4l1aWMdGw",
+        "url": "https://www.youtube.com/watch?v=gT4l1aWMdGw",
+        "thumbnail": "https://i.ytimg.com/vi/gT4l1aWMdGw/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/deprogrammation-mouvement-primordial-et-chemin-de-4c5a/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/deprogrammation-mouvement-primordial-et-chemin-de-4c5a.json"
+      }
+    },
     {
       "id": "les-pouvoirs-des-yogis-b5ef",
       "title": "Non, Elohim, ton esprit ne maîtrise pas la matière",
@@ -1972,44 +2018,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-energie-nucleaire-est-elle-vraiment-dangereuse-c718/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-energie-nucleaire-est-elle-vraiment-dangereuse-c718.json"
-      }
-    },
-    {
-      "id": "suis-je-dieu-a022",
-      "title": "Non, Elohim, faire partie du réel ne fait pas de toi Dieu",
-      "format": "short",
-      "publishedAt": "2026-10-11T22:00:07.442Z",
-      "durationSeconds": 136,
-      "rubric": {
-        "id": "religions",
-        "name": "Religions"
-      },
-      "claim": {
-        "statement": "Puisque rien n'existe en dehors de la réalité et que tu fais partie de cette réalité, tu es forcément Dieu : chaque être humain est une manifestation de la conscience divine unique, et Dieu se confond avec la totalité de ce qui existe.",
-        "verdict": "trompeur",
-        "verdictLabel": "Trompeur"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "infalsifiabilite",
-          "name": "L'affirmation à l'épreuve de tout"
-        }
-      ],
-      "answers": {
-        "title": "Puisque rien n’existe en dehors de la réalité, tu es forcément DIEU  #conscience #réalité #dieu",
-        "channel": "Elohim",
-        "url": "https://www.youtube.com/watch?v=EEySIXziRrs"
-      },
-      "series": null,
-      "youtube": {
-        "id": "SKOGDibP428",
-        "url": "https://www.youtube.com/watch?v=SKOGDibP428",
-        "thumbnail": "https://i.ytimg.com/vi/SKOGDibP428/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/suis-je-dieu-a022/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/suis-je-dieu-a022.json"
       }
     }
   ],
