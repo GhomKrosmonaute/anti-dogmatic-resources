@@ -1,0 +1,218 @@
+{
+  "version": 2,
+  "id": "les-pouvoirs-des-yogis-b5ef",
+  "title": "Non, Elohim, ton esprit ne maîtrise pas la matière",
+  "format": "short",
+  "publishedAt": "2026-12-06T22:40:15.415Z",
+  "durationSeconds": 133,
+  "rubric": {
+    "id": "religions",
+    "name": "Religions"
+  },
+  "claim": {
+    "statement": "L'esprit humain, par la conscience et la méditation, peut maîtriser et transformer la matière : des yogis seraient capables d'exercer sur leur corps et sur le monde physique un contrôle qui dépasse les lois de la physique et de la biologie connues.",
+    "verdict": "non_demontre",
+    "verdictLabel": "Non démontré",
+    "summary": "Les prouesses mesurées, comme la chaleur du g-tummo ou les effets de la méthode Wim Hof, sont réelles mais restent dans la biologie : elles passent par la respiration, le système nerveux autonome et le cerveau. Aucun cas de vie sans nourriture n'a été confirmé (Mast, 2020), et aucune action de l'esprit sur la matière à distance n'a été démontrée."
+  },
+  "technique": null,
+  "techniques": [
+    {
+      "id": "caution-scientifique",
+      "name": "La caution scientifique détournée"
+    },
+    {
+      "id": "temoignage-inverifiable",
+      "name": "Le témoignage invérifiable"
+    },
+    {
+      "id": "selection-des-cas",
+      "name": "Le tri des cas favorables"
+    }
+  ],
+  "answers": {
+    "title": "Votre esprit peut MAÎTRISER LA MATIÈRE (l'extrait du yogi va te choquer !)  #conscience #yogi",
+    "channel": "Elohim",
+    "channelId": "UC2w81_CZFXgQ1RJWgjQlZcQ",
+    "url": "https://www.youtube.com/watch?v=iWz8nV3H590",
+    "passages": [
+      {
+        "text": "Elles ne constituent pas des conseils professionnels."
+      },
+      {
+        "text": "➜ Musique fournie par Epidemic Sound"
+      },
+      {
+        "text": "➜ Les informations fournies dans cette chaîne YouTube sont à titre éducatif uniquement."
+      }
+    ]
+  },
+  "series": null,
+  "youtube": {
+    "id": "1Ex1NSdFol4",
+    "url": "https://www.youtube.com/watch?v=1Ex1NSdFol4",
+    "thumbnail": "https://i.ytimg.com/vi/1Ex1NSdFol4/hqdefault.jpg"
+  },
+  "links": {
+    "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-pouvoirs-des-yogis-b5ef/",
+    "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-pouvoirs-des-yogis-b5ef.json"
+  },
+  "facts": [
+    {
+      "text": "Une légende attribue aux pratiquants du g-tummo la capacité de sécher des draps glacés sur leur corps.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Neurocognitive and Somatic Components of Temperature Increases during g-Tummo Meditation: Legend and Reality",
+          "publisher": "PLOS ONE (Kozhevnikov et al., 2013)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN-4o97zmGkt3Mfi9AaYtADB3I11nQ3ie06xkPXRvOijiVsUy5gZPv3DQwcu9q1pdGSNwxDij8aHhePolZUjaTrpabTpbSKuh2Lu-BsaaxHCHWWR3tpXM6V459jAVE3Z6kKliSxa_mnDVzKdi1wg3dPdQYK2oTfJhxjeBQFtg7"
+        },
+        {
+          "title": "Body temperature changes during the practice of g Tum-mo yoga",
+          "publisher": "Nature / PubMed (Benson et al., 1982)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQjmNvNBc-6wLbJXmEXqwiBxpF04whsZJInk09IMJRS15qXHQtKVOqveiubXUvlQuk14c61YEcHQzN2E6i8Spw7mJ7oqpLPgxr_RYjg_SXkRND50NGhOKQMJ4ShUC7"
+        }
+      ]
+    },
+    {
+      "text": "En 2013, chez dix experts du g-tummo au Tibet, l'équipe de Kozhevnikov a mesuré une température axillaire montant au plus à 38,3 °C, une fièvre modérée, seulement pendant la respiration forcée.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Neurocognitive and Somatic Components of Temperature Increases during g-Tummo Meditation: Legend and Reality",
+          "publisher": "PLOS ONE (Kozhevnikov et al., 2013)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDWIOPu43rzsIWNugCYI3RS8MB6yso_9_PRIKHWYsFNB01z9V8Z4ON7hv2fNziMCWzz-I1Lj-y2OLNmNArev6Zn_NDwTkbbS0msB4Unym_BB4yPPaDPX6p2GnnXiuAtEQ06ff_sQydX7JTE3bBSkCMarrFoJTEkBEcxWQf8G0="
+        }
+      ]
+    },
+    {
+      "text": "Dans l'essai randomisé de Kox et al. (PNAS, 2014), douze volontaires entraînés à la méthode Wim Hof, exposés à une endotoxine bactérienne, ont libéré plus d'adrénaline et présenté moins de symptômes grippaux que douze témoins.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans",
+          "publisher": "PNAS (Kox et al., 2014)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMoEhx-2KmtpbYbhJO-aPe9_MV-KOeTzOK3LbxlCLm1siNSro-tqdU_-YEpgPgYdNsYaFKxZMsGTfRZhHltW9JpFkJvEZMcu1oxYO_11-92xzHvFsaQwGpKqGIvXpxk9C9SyJv3rk="
+        }
+      ]
+    },
+    {
+      "text": "La respiration et l'entraînement permettent d'influencer volontairement le système nerveux autonome, qui intervient dans la régulation de la chaleur et de l'inflammation.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans",
+          "publisher": "PNAS / PubMed (Kox et al., 2014)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6DwwPwCa3XO3NQ-vqsCCjE1u6Nyq0R7SwfKSZEuF-7KlZag_x8RzNPCn6V-OZMiagNpa3ZBrs-f-IR3MUbtiVtbCXHgAu_pvmSse8JIPMmnMpPwjyA0FoywQWm2Esjd35nVw_rmPR"
+        }
+      ]
+    },
+    {
+      "text": "L'effet placebo et la neuroplasticité agissent sur le corps par l'intermédiaire du cerveau, sans aucune action démontrée à distance sur la matière.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "The neuroscience of placebo effects: connecting context, learning and health",
+          "publisher": "Nature Reviews Neuroscience / PubMed (Wager & Atlas, 2015)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1Mr2n_BXbtEAj58CHrVID_UP2SV9hFXP8FNtux__Fl1ORdBhSaSue4lli7MCpaAE616QnPPmGtK7fEJURNRxvPC4JnqVnv5RWI1zxyqC9DKg3s5KvgV5SEuMxbzwjgQ=="
+        },
+        {
+          "title": "Harnessing neuroplasticity for clinical applications",
+          "publisher": "Brain / PubMed (Cramer et al., 2011)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZIyP4Pi5X6ssxFy_KAK7OzR9q8bkVh25cHy1e3XAJX54-UeFGyuMoal_2Yd72Cd9BjDUdNeqasE0leO7ZYPkQSxHu3r61pK2n6RYWbvxS1DMPU7-nHKJ3DwQoNNgFBA=="
+        }
+      ]
+    },
+    {
+      "text": "Une revue de Mast (Explore, 2020) portant sur 47 enquêtes et 38 cas de « vie sans nourriture » établit la fraude dans 10 cas et ne confirme aucun cas d'inédie.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Claims of anomalously long fasting: An assessment of the evidence from investigated cases",
+          "publisher": "Explore / PubMed (Mast, 2020)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG81isgB5MFr_qYkDMhO2q3TQo5zCXEdWGKyOipKY6FLeMrYutGIb2OmHNjYUZ7qeCxY1q1fHHKsH6oI1w10vyh-fW-I0IR5ZLkuqKcHF9RsuPHVWVNTSDhMeYEv7bGQw=="
+        },
+        {
+          "title": "Fuel metabolism in starvation",
+          "publisher": "Annual Review of Nutrition / PubMed (Cahill, 2006)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw373xyPdQEx-vYqMfOAuhbjXEMlp0hyIcmzDRS-xvLtTlBtQDSy_ue0ZWudUT9HceflJGJK6BNsBMEUEnFJLQ67s_ZwfnUfvfphAJ8ibvctktZZFw5EFf7rhXPB4z"
+        }
+      ]
+    },
+    {
+      "text": "La mécanique quantique décrit le comportement des particules et n'établit aucune action de la pensée sur des objets.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Quantum mechanics needs no consciousness",
+          "publisher": "Annalen der Physik / arXiv (Yu & Nikolić, 2011)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF5dOu9T91qVjMKEKXFGzhSE4BroY0MdVRZoVFAWN6rBR72EYTMoB5oODzINssAagc_0J01aObl6xMmTV84sOcivT4FS4HQiHA7lpIeG5sj7U8wB0o7uJD"
+        },
+        {
+          "title": "The importance of quantum decoherence in brain processes",
+          "publisher": "Physical Review E / PubMed (Tegmark, 2000)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVSFHDcXj_HXaCWaqmApoybmGWA_XJNVPRbrwzl3ASGEqoalkyIqupawyMgGP8lax4KFGB-OiyNzzyYV9shZnW1bOi6FkPCI7agsKdWedR9c4PYs6FLy6Lmp3Ga4s-cQ=="
+        }
+      ]
+    },
+    {
+      "text": "La méta-analyse de Goyal et al. (JAMA Internal Medicine, 2014) trouve des effets faibles à modérés de la pleine conscience sur l'anxiété, la dépression et la douleur, sans avantage démontré sur les traitements actifs.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Meditation Programs for Psychological Stress and Well-being: A Systematic Review and Meta-analysis",
+          "publisher": "JAMA Internal Medicine / PubMed (Goyal et al., 2014)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBOiLzMgmfgTZ-buGfuftiZICJoural3KluwO3hgX2LVeQlCQBIC9OqgF-4T_Vpc1VkvJaw3fYlqE4wMB5AYvQNRjZHBOi2T3h0ivJlZ168w8o4ttb5FLYYpWeqRf8"
+        },
+        {
+          "title": "Mindfulness-based interventions for psychiatric disorders: A systematic review and meta-analysis",
+          "publisher": "Clinical Psychology Review / PubMed (Goldberg et al., 2018)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRB-rTSKpVPSchRkVuNyvXf1yFMA9F4DngZ0se-foji6vuN1ExDAgBKh3scnJFx98KlmTgUqcLKx9VXVlc959P4o6j17V6DfrtwG56GmU3dBlJPN-uq5z7L_nC2peJmw=="
+        }
+      ]
+    },
+    {
+      "text": "Aucune action de l'esprit sur la matière au-delà des lois connues de la physique et de la biologie, comme la lévitation ou la télékinésie, n'a été démontrée en conditions contrôlées.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Examining psychokinesis: The interaction of human intention with random number generators—A meta-analysis",
+          "publisher": "Psychological Bulletin / PubMed (Bösch, Steinkamp & Boller, 2006)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI7byI6UDF8A2RWhqe0RoRKuNMcbawu5p7nVVw5e8x_NoorCRCGNubuCQI_cudOeEH2rfTqKiMfMfnxCDqhHQAOf4TcPbugb73_180N47OYOs9FyWPtA4S5n0nmn_XJg=="
+        },
+        {
+          "title": "Searching for the impossible: Parapsychology's elusive quest",
+          "publisher": "American Psychologist / PubMed (Reber & Alcock, 2020)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-4-rimb1A0J8VcrSGQwDg2lEJjwlVUiyi97gzx5T6etDGoLa25HQomSU9bl_FD83GGCxcGFzh2bqcGrqUrlTxXPqDhxmDsL48tbOjMvR0Hl0UsGHAi8MhMcnrQtXs_Q=="
+        }
+      ]
+    }
+  ],
+  "review": {
+    "kind": "human",
+    "domain": "neuroscience, physiologie de la thermorégulation et de l'immunité (clinical medicine / pharmacology), avec une mention de la mécanique quantique et de l'épidémiologie/biostatistique",
+    "approximations": [
+      {
+        "excerpt": "En 2020, Mast examine trente-huit cas de vie sans nourriture : dix fraudes établies, aucun confirmé.",
+        "note": "Chiffres d'une étude, vérifiés par la vérification factuelle ; le décompte exact ne change pas l'argument (aucun cas confirmé) et ne touche pas à un dosage ou un risque."
+      },
+      {
+        "excerpt": "En 2013, chez dix experts du g-tummo, Kozhevnikov relève au plus trente-huit virgule trois degrés : une fièvre modérée, seulement pendant une respiration forcée.",
+        "note": "La valeur de 38,3 °C est un résultat rapporté, vérifié ailleurs ; l'argument tient sur l'ordre de grandeur (une hausse modeste, pas un exploit surnaturel)."
+      }
+    ]
+  },
+  "references": [],
+  "next": null,
+  "shorts": [],
+  "corrections": []
+}

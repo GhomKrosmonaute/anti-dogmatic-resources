@@ -12,6 +12,16 @@
       }
     },
     {
+      "id": "elohim-b7b2",
+      "name": "Elohim",
+      "url": "https://www.youtube.com/channel/UC2w81_CZFXgQ1RJWgjQlZcQ",
+      "subscribers": 200000,
+      "answers": 4,
+      "links": {
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/elohim-b7b2.json"
+      }
+    },
+    {
       "id": "luc-bodin-chaine-officielle-4281",
       "name": "Luc Bodin - Chaîne Officielle",
       "url": "https://www.youtube.com/channel/UC3-xNShNjWGs0InTjVHz48A",
@@ -29,16 +39,6 @@
       "answers": 3,
       "links": {
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/cercle-des-amis-de-bruno-groning-512f.json"
-      }
-    },
-    {
-      "id": "elohim-b7b2",
-      "name": "Elohim",
-      "url": "https://www.youtube.com/channel/UC2w81_CZFXgQ1RJWgjQlZcQ",
-      "subscribers": 200000,
-      "answers": 3,
-      "links": {
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/elohim-b7b2.json"
       }
     },
     {

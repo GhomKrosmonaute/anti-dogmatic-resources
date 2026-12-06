@@ -69,6 +69,52 @@
   ],
   "examples": [
     {
+      "id": "les-pouvoirs-des-yogis-b5ef",
+      "title": "Non, Elohim, ton esprit ne maîtrise pas la matière",
+      "format": "short",
+      "publishedAt": "2026-12-06T22:40:15.415Z",
+      "durationSeconds": 133,
+      "rubric": {
+        "id": "religions",
+        "name": "Religions"
+      },
+      "claim": {
+        "statement": "L'esprit humain, par la conscience et la méditation, peut maîtriser et transformer la matière : des yogis seraient capables d'exercer sur leur corps et sur le monde physique un contrôle qui dépasse les lois de la physique et de la biologie connues.",
+        "verdict": "non_demontre",
+        "verdictLabel": "Non démontré"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "caution-scientifique",
+          "name": "La caution scientifique détournée"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        }
+      ],
+      "answers": {
+        "title": "Votre esprit peut MAÎTRISER LA MATIÈRE (l'extrait du yogi va te choquer !)  #conscience #yogi",
+        "channel": "Elohim",
+        "url": "https://www.youtube.com/watch?v=iWz8nV3H590"
+      },
+      "series": null,
+      "youtube": {
+        "id": "1Ex1NSdFol4",
+        "url": "https://www.youtube.com/watch?v=1Ex1NSdFol4",
+        "thumbnail": "https://i.ytimg.com/vi/1Ex1NSdFol4/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-pouvoirs-des-yogis-b5ef/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-pouvoirs-des-yogis-b5ef.json"
+      }
+    },
+    {
       "id": "l-astrologie-chinoise-animal-et-element-peut-elle-5249",
       "title": "Astrologie chinoise : ton animal et ton élément révèlent-ils vraiment ton destin ?",
       "format": "video",
