@@ -1,0 +1,255 @@
+{
+  "version": 2,
+  "id": "la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6",
+  "title": "Fréquence 432 Hz vs 440 Hz : guérit-elle vraiment le corps et l'esprit ?",
+  "format": "video",
+  "publishedAt": "2026-12-08T21:15:14.097Z",
+  "durationSeconds": 685,
+  "rubric": {
+    "id": "pseudo-sciences",
+    "name": "Pseudo-sciences et charlatans"
+  },
+  "claim": {
+    "statement": "La musique accordée à 432 Hz guérit et harmonise le corps et l'esprit",
+    "verdict": "non_demontre",
+    "verdictLabel": "Non démontré",
+    "summary": "Rien ne démontre que le diapason à 432 Hz possède un pouvoir particulier de guérison ou d'harmonisation. Le chiffre 432 dépend d'une unité humaine arbitraire, la seconde, tandis que l'histoire du 440 Hz relève d'une convention technique d'interopérabilité et non d'un complot. Quant aux rares études scientifiques disponibles, elles ne confirment aucun effet curatif propre à cette fréquence au-delà de l'apaisement général procuré par une musique calme."
+  },
+  "technique": null,
+  "techniques": [
+    {
+      "id": "numerologie",
+      "name": "Les coïncidences comptées"
+    },
+    {
+      "id": "caution-scientifique",
+      "name": "La caution scientifique détournée"
+    },
+    {
+      "id": "placebo",
+      "name": "Le placebo pris pour un remède"
+    }
+  ],
+  "answers": null,
+  "series": null,
+  "youtube": {
+    "id": "PBh4CHeJ1Co",
+    "url": "https://www.youtube.com/watch?v=PBh4CHeJ1Co",
+    "thumbnail": "https://i.ytimg.com/vi/PBh4CHeJ1Co/hqdefault.jpg"
+  },
+  "links": {
+    "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6/",
+    "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6.json"
+  },
+  "facts": [
+    {
+      "text": "L'écart entre un accordage en 440 Hz et un accordage en 432 Hz représente un peu moins d'un tiers de demi-ton, soit environ trente-deux cents en acoustique.",
+      "status": "waived",
+      "note": "Calcul vérifié par recalcul, sans source requise : 1200 * log2(440 / 432) = 1200 * log2(55 / 54) = 1200 * (ln(55/54) / ln(2)) ≈ 1200 * (0,01834914 / 0,69314718) ≈ 31,77 cents. Un demi-ton valant 100 cents, un tiers de demi-ton vaut 100 / 3 ≈ 33,33 cents : 31,77 cents représente bien un peu moins d'un tiers de demi-ton, soit environ 32 cents.. Le calcul logarithmique donne un écart d'environ 31,77 cents, soit effectivement environ 32 cents et un peu moins d'un tiers de demi-ton (33,33 cents).",
+      "sources": []
+    },
+    {
+      "text": "Un hertz correspond à une oscillation par seconde et un jour de vingt-quatre heures compte 86 400 secondes.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "SI Base Units and Derived Units (Second and Hertz)",
+          "publisher": "Bureau international des poids et mesures (BIPM)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbJpAGlZT86v5uqWTkEaBdr9nKCe7vhjW36Th9qZBLDc3YG2BsfFQD3KqLTo0_HBkIjVru7eAW9ZV4DFNcdnmK3vE_S4ziASyMc0U9BCFA_sxDUQquiVFFAb7tgryJz3UcAId3ZZ0JZ0osbnsPUjFp1WSJaXjWVkBLS47OvvQ-q9l11_QDrayj7-W-Rmo78tgIEZs_AZ9nKJm1MQ=="
+        }
+      ]
+    },
+    {
+      "text": "Selon le National Institute of Standards and Technology, la seconde du Système international est définie par convention métrologique comme 9 192 631 770 périodes d'une radiation de l'atome de césium 133, ce qui rend le chiffre 432 dépendant d'une unité humaine arbitraire.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "SI Units – Time (Definition of the Second)",
+          "publisher": "National Institute of Standards and Technology (NIST)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3ScPo-2zngVgOX7HxpFxEKyBsG_mWlfKwLC3bg5G_BMonnn4DrnDR2u9pomA_Uz5enS8Yq0sBVHMpntK8PmI5gBDLER_Rc9n2I5o2WM1gHnT_DRkp8jzqo6ObWdia"
+        },
+        {
+          "title": "SI Base Units and Derived Units (Second and Hertz)",
+          "publisher": "Bureau international des poids et mesures (BIPM)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbJpAGlZT86v5uqWTkEaBdr9nKCe7vhjW36Th9qZBLDc3YG2BsfFQD3KqLTo0_HBkIjVru7eAW9ZV4DFNcdnmK3vE_S4ziASyMc0U9BCFA_sxDUQquiVFFAb7tgryJz3UcAId3ZZ0JZ0osbnsPUjFp1WSJaXjWVkBLS47OvvQ-q9l11_QDrayj7-W-Rmo78tgIEZs_AZ9nKJm1MQ=="
+        }
+      ]
+    },
+    {
+      "text": "En 2023, Fanny Gribenski retrace dans Tuning the World (1859–1955) la naissance du la à 440 Hz à travers un siècle de négociations internationales entre musiciens, physiciens, industriels et diplomates, du diapason normal français de 1859 à la conférence de Londres de 1939 et à la recommandation ISO de 1955.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Tuning the World: The Rise of 440 Hertz in Music, Science, and Politics, 1859–1955",
+          "publisher": "University of Chicago Press",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB-CLonHadO1sK5823cBnL2Ppj6SB8VciN13oIhJbuOhq5UkDvnHI962_zSvEMHno0gSQmwsiG9dS9amEEp80n7TNHK3bTIcmjEQqLZINB4sLzOtYmllNnmEU3m0E5dP-B32oUJq7pLr7zgWS1vfhL6JwcIQ9Y8GUaDg=="
+        },
+        {
+          "title": "Review of Tuning the World: The Rise of 440 Hertz in Music, Science, and Politics, 1859–1955",
+          "publisher": "The British Journal for the History of Science (Cambridge University Press)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo3j0SLHLytOvu4OPKjHo3mMtmByDKmcPCLI_zbwrp7P_sf9lVApDAYSxh-vZ_deQjIVH5hgqTFsGPtrF_4z6xY2-tD79jC3i6f0LsNEWfPq2-UBc_XB1olVajXeYOCXeQRs1nW6kHuZERLWnmTb518NIXahQVSqyCgBZlePvT3MichpwegvhDOsdIR1_YDSgN7u0dCIGqplIkL9kvXv_WUnJe3k73PQniV8R5flhdRYwPANRl7g_k4FS9KOqMu9VJyt9HFmjc4tdbTgB8uFaF9-1h6EjMzIIWH2rE1MsZwUTReU6yOfIhS9A2kNh8isE4CgqrYkx18liSN-DXS_BmBiMKG4COQD08GmI-TXmchI0IJg_bpgQGyYulXKGRQAF_lppRUgFIooXbRrdnsnsuJ1QnkdAsYyiTX6WJP4D3-wOYfdo-R44y9M_rVgXBI3_NEcFRl3tx9kGz0tla"
+        }
+      ]
+    },
+    {
+      "text": "Le diapason normal adopté par la France en 1859 était fixé à 435 Hz et non à 432 Hz.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Écrire l'histoire du la. Entre histoire de la musique et études des sciences",
+          "publisher": "Revue d'anthropologie des connaissances (Fanny Gribenski, 2019)",
+          "url": "https://doi.org/10.3917/rac.044.0733"
+        },
+        {
+          "title": "Tuning the World: The Rise of 440 Hertz in Music, Science, and Politics, 1859–1955",
+          "publisher": "University of Chicago Press",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB-CLonHadO1sK5823cBnL2Ppj6SB8VciN13oIhJbuOhq5UkDvnHI962_zSvEMHno0gSQmwsiG9dS9amEEp80n7TNHK3bTIcmjEQqLZINB4sLzOtYmllNnmEU3m0E5dP-B32oUJq7pLr7zgWS1vfhL6JwcIQ9Y8GUaDg=="
+        }
+      ]
+    },
+    {
+      "text": "La norme ISO 16:1975 fixe la fréquence d'accord de référence du la4 à 440 Hz avec une précision recommandée de plus ou moins 0,5 Hz comme convention technique d'interopérabilité.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "ISO 16:1975 – Acoustics — Standard tuning frequency (Standard musical pitch)",
+          "publisher": "International Organization for Standardization (ISO)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2RzjUCV4OUTp-KCcWweAKU-YO7mHnHheeIfXatVr2WQ7bOsELKcfASsYsaB0g3uXvXzROR8IcDU3QYypcgPdIqY7UegobPtM-ngdCbHEplAaSJBshPyg7EJlzCElNuYPOZGLrKdDDueyn8rSBAj7Fu1m0duXmgLOAe4sqLXjgqx0mLSloNQDatyox-gJBLdFwU08LJbAAcmaUwXqiZGYQGshOc04KpRF2A9UqMA=="
+        },
+        {
+          "title": "ISO 16:1975 – Acoustique — Fréquence d'accord normale (Fréquence musicale normale)",
+          "publisher": "AFNOR",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx8VatErB44vO_qpoP5Bsqfkwaa2EnbzUTOvULUFWWPX4ITeAqhqEW4lr2gDZYuYPnaqa5NtjL72jBxsd2oeSq-n9QLhTzEmJ_fm9j6bcNHc1Sh25Dp67Bak4OVrnaFvQTnLSnGDu_3cfbUwcYhRJUoeFmIG0Ve94260JHiqJ73IpLQi1LEnY2Vrh7D0gFScTDDxakyzv0yWa7TixztGmC2khRJXW-aJy5NUXcsvhnIALdZVc5V3e3oF4="
+        }
+      ]
+    },
+    {
+      "text": "En 2021 dans le Journal of Popular Music Studies, Ruth E. Rosenberg analyse la sous-culture du 432 Hz comme un mélange de soin sonore, de numérologie, de réinterprétations ésotériques (Rudolf Steiner, Maria Renold) et de récits complotistes imputant à tort le 440 Hz aux nazis ou à la fondation Rockefeller.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Perfect Pitch: 432 Hz Music and the Promise of Frequency",
+          "publisher": "Journal of Popular Music Studies (University of California Press, Ruth E. Rosenberg, 2021)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMfWow1eUh_PHcAgDZAihPXCX25WVk9_WgQFpPNmjLce6KMZ83gsHwIO6M1q4r3z_NdYFo7QzBMHPx3VdEkZ_1MTBDF5Rio2lSYofjb3bKhLsqrLS9o7Okr7MgUbOBHa690RgHWcidRmWh22I4yCOuvlYmblPu"
+        },
+        {
+          "title": "Perfect Pitch: 432 Hz Music and the Promise of Frequency (Abstract & Details)",
+          "publisher": "ResearchGate (Ruth E. Rosenberg, 2021)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjwF-A17YAW2tcqh7-mt4ivB7sWuGrf_dsSGwRYpwGvk8bZ7k8y8-89DYPz5TKYMqsQV20dOYp_lmHQkAdKav49jmNvOi25ZhNOzk0vsVrBlFvXaXsiBhTBQcxzVPgm28CN4WlQoJXL6QD8p6XyzUatAeOKyIgI8ZXv5WSj76zOx2mrhv1jbYky7AEtzXIRzTyjou1yYucFrUIF8so4F5KLHhfJawGJ2ZGWQCgd5LUZX9b-ePru9iSA8VKSfNLUQZsZKoy5Tit2QmlyrLRVaUuekEYjtyNFbjJZQ76Oc2zL3afAfKfDpY4-9P-3rzWS1s8uJFjBsBTZq-bzmpl"
+        }
+      ]
+    },
+    {
+      "text": "La popularisation moderne du 432 Hz provient notamment de la campagne lancée le 9 avril 1988 à Milan par l'Institut Schiller, mouvement de Lyndon LaRouche, pour promouvoir le diapason Verdi (do = 256 Hz, la = 432 Hz).",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "The Schiller Institute's April 9, 1988 Milan Conference for Verdi Tuning (C=256 Hz / A=432 Hz)",
+          "publisher": "Schiller Institute",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1chYggRMnVEhXA1BEPsX2-Vrj5zoWin9TQ63mRh3LIEwFpEzg6Gu8ksfl5eUvPCtzXrms2vG5W7rC5LIWA7j176MZ_q-eKBbARUgBxa7U3qJ3f-Qe8rLPslJ2yOCa3ReiFUNjIxaF21UNa2fs5oE9HCFMgjEHuSVePE3Ui3n8xrvR-sI="
+        },
+        {
+          "title": "Perfect Pitch: 432 Hz Music and the Promise of Frequency",
+          "publisher": "Journal of Popular Music Studies (University of California Press, Ruth E. Rosenberg, 2021)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMfWow1eUh_PHcAgDZAihPXCX25WVk9_WgQFpPNmjLce6KMZ83gsHwIO6M1q4r3z_NdYFo7QzBMHPx3VdEkZ_1MTBDF5Rio2lSYofjb3bKhLsqrLS9o7Okr7MgUbOBHa690RgHWcidRmWh22I4yCOuvlYmblPu"
+        }
+      ]
+    },
+    {
+      "text": "En 2019 dans Explore, Diletta Calamassi et Gian Paolo Pomponi ont mené une étude pilote en double aveugle sur 33 volontaires sains rapportant une baisse modeste du rythme cardiaque (−4,79 bpm, p = 0,05), sans diminution statistiquement significative de la pression artérielle ni preuve d'effet guérisseur.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Music Tuned to 440 Hz Versus 432 Hz and the Health Effects: A Double-blind Cross-over Pilot Study",
+          "publisher": "Explore: The Journal of Science & Healing",
+          "url": "https://doi.org/10.1016/j.explore.2019.04.001"
+        },
+        {
+          "title": "Music Tuned to 440 Hz Versus 432 Hz and the Health Effects (PubMed PMID: 31053425)",
+          "publisher": "National Library of Medicine (PubMed)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP92nvas3_sK_Z_m1sH3VLROSAG-IjZY7Ru5A-TadXk4Zcb6tN2d1kdOOBQ0u8Qv5DQAGv4sDf2YOlc3ENtUvY-4TaXlriBs6VQCL2Wy8zhlqWTZu7_45z7o_ycnq7"
+        }
+      ]
+    },
+    {
+      "text": "En 2020 dans le Journal of Applied Oral Science, Pedro Christian Aravena, C. Almonacid et M. I. Mancilla ont mené une étude randomisée sur 42 patients en chirurgie dentaire montrant que les musiques en 432 Hz et en 440 Hz réduisent toutes deux significativement l'anxiété clinique par rapport au silence, seul le cortisol salivaire étant plus bas dans le groupe 432 Hz.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Effect of music at 432 Hz and 440 Hz on dental anxiety and salivary cortisol levels in patients undergoing tooth extraction: a randomized clinical trial",
+          "publisher": "Journal of Applied Oral Science",
+          "url": "https://doi.org/10.1590/1678-7757-2019-0601"
+        },
+        {
+          "title": "Effect of music at 432 Hz and 440 Hz on dental anxiety and salivary cortisol levels (PubMed Central)",
+          "publisher": "National Library of Medicine (NIH / PMC)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQw8U5C8sQKb7jEF55Fx1ZhFqzuRD02UICvOOuSi9NCwSq3vaymm_YHKG1GnroRlrNhVDRjxng7sqXi3hMBxGju5B0IEu5WiBF6uM6TkFNhgq8hKcbuc-FjwTtIux2kA=="
+        }
+      ]
+    },
+    {
+      "text": "En 2021 dans le Journal of Human Sciences, Barış Erdal, Yeliz Kındap Tepe, Serdar Çelik, Büşra Güçyetmez et leurs collègues ont testé 51 participants (variabilité de la fréquence cardiaque et échelles POMS et GEMS) : aucune différence significative n'a été mesurée sur la variabilité de la fréquence cardiaque entre 432 Hz et 440 Hz, mais les participants exposés au 440 Hz ont rapporté une humeur post-écoute légèrement plus négative sur l'échelle POMS.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "432 Hz vs. 440 Hz: Do cheerful and sad music tuned to different frequencies cause different effects on human psychophysiology? A neuropsychology study on music and emotions",
+          "publisher": "Journal of Human Sciences",
+          "url": "https://doi.org/10.14687/jhs.v18i1.6108"
+        },
+        {
+          "title": "Frekansların sihri – 432 Hz 440 Hz'e karşı (Journal of Human Sciences, Vol. 18, No. 1)",
+          "publisher": "Journal of Human Sciences",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7mvoJGDnctpYC5PUBdnJR721UFifjTUoLy8m-6uA4qJh8WXTwlEidqxQhJWP4bHCHbzoCwfrV-S_CBSXRq9_bAPns1m7N6RbWGqtlU794jCt0uecuXmPo5pOoDk6hIY66_3t-NdQDW0IvRmxycJKtAK1_IgTp"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "kind": "confidence",
+    "domain": "médecine clinique, biostatistiques et psychophysiologie",
+    "threshold": 6.6,
+    "passages": 6,
+    "approximations": [
+      {
+        "excerpt": "L'écart représente un peu moins d'un tiers de demi-ton, soit environ trente-deux cents en acoustique.",
+        "note": "Arrondi d'environ 31,77 cents à « environ trente-deux cents » et « un peu moins d'un tiers de demi-ton » ; cela ne concerne pas la santé et l'argument ne dépend pas de la décimale exacte."
+      },
+      {
+        "excerpt": "L'argument mathématique séduit vite : en partant des puissances de deux jusqu'à 256, on obtient une échelle jugée harmonieuse où la note la se place autour de 432 hertz.",
+        "note": "Formulation volontairement approximative (« autour de 432 hertz », selon le tempérament choisi à partir de do = 256 Hz) sans enjeu médical ni incidence sur le raisonnement."
+      },
+      {
+        "excerpt": "En 2023, l'historienne Fanny Gribenski retrace près d'un siècle d'archives dans Tuning the World: The Rise of 440 Hertz in Music, Science, and Politics, 1859–1955, aux presses de l'université de Chicago.",
+        "note": "Arrondi d'une période de 96 ans à « près d'un siècle », purement descriptif et sans impact sur l'argument."
+      },
+      {
+        "excerpt": "Ensuite, un abaissement d'un tiers de demi-ton rend parfois une piste légèrement plus mate à l'oreille, et les playlists 432 hertz sont délibérément composées sur des tempos lents, sans percussions brusques.",
+        "note": "Arrondi de l'écart acoustique (~31,77 cents) à « un tiers de demi-ton » (~33,33 cents), sans rapport avec la santé et sans conséquence sur l'explication."
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Comment fact-checker une étude scientifique ?",
+      "channel": "ScienceEtonnante",
+      "url": "https://www.youtube.com/watch?v=NkdczX1Sq-U",
+      "own": false
+    }
+  ],
+  "next": {
+    "title": "Biorésonance et médecine quantique : les fréquences du corps peuvent-elles soigner ?",
+    "url": "https://www.youtube.com/watch?v=YlvZ3XArJPM"
+  },
+  "shorts": [],
+  "corrections": []
+}

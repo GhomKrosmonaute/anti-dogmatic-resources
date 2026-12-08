@@ -6,7 +6,18 @@
 <atom:link href="https://ghomkrosmonaute.github.io/anti-dogmatic-resources/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Chaque affirmation examinée, son verdict, ses sources et ses corrections.</description>
 <language>fr</language>
-<lastBuildDate>Tue, 08 Dec 2026 18:01:29 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 21:16:14 GMT</lastBuildDate>
+<item>
+<title>Fréquence 432 Hz vs 440 Hz : guérit-elle vraiment le corps et l&apos;esprit ?</title>
+<link>https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6/</link>
+<guid isPermaLink="true">https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6/</guid>
+<pubDate>Tue, 08 Dec 2026 21:15:14 GMT</pubDate>
+<description>Non démontré : « La musique accordée à 432 Hz guérit et harmonise le corps et l&apos;esprit ». Rien ne démontre que le diapason à 432 Hz possède un pouvoir particulier de guérison ou d&apos;harmonisation. Le chiffre 432 dépend d&apos;une unité humaine arbitraire, la seconde, tandis que l&apos;histoire du 440 Hz relève d&apos;une convention technique d&apos;interopérabilité et non d&apos;un complot. Quant aux rares études scientifiques disponibles, elles ne confirment aucun effet curatif propre à cette fréquence au-delà de l&apos;apaisement général procuré par une musique calme.</description>
+<category>Les coïncidences comptées</category>
+<category>La caution scientifique détournée</category>
+<category>Le placebo pris pour un remède</category>
+<category>Pseudo-sciences et charlatans</category>
+</item>
 <item>
 <title>Les laboratoires cachent-ils vraiment un remède contre le cancer ?</title>
 <link>https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-laboratoires-pharmaceutiques-cachent-ils-un-1e2d/</link>
@@ -536,16 +547,6 @@
 <category>L&apos;affirmation à l&apos;épreuve de tout</category>
 <category>Le faux dilemme</category>
 <category>Esprit critique</category>
-</item>
-<item>
-<title>Cafards cyborgs : peut-on vraiment télécommander le cerveau d&apos;un insecte ?</title>
-<link>https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-cafards-cyborgs-7922/</link>
-<guid isPermaLink="true">https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-cafards-cyborgs-7922/</guid>
-<pubDate>Thu, 15 Oct 2026 08:30:14 GMT</pubDate>
-<description>Non démontré : « Grâce à des électrodes, les chercheurs savent désormais faire obéir le système nerveux des cafards, qui deviendront bientôt des sauveteurs télécommandés capables de retrouver des survivants sous les décombres. ». On dirige bien ces insectes, mais en déclenchant leurs réflexes de fuite et d&apos;évitement, pas en commandant leur cerveau. Et aucun des travaux publiés ne décrit de sauvetage réel : trente minutes de recharge pour deux minutes de transmission, une stabilisation réussie dans seulement 72 % des cas, une navigation limitée à des parcours maîtrisés.</description>
-<category>La caution scientifique détournée</category>
-<category>Le tri des cas favorables</category>
-<category>Religions</category>
 </item>
 </channel>
 </rss>

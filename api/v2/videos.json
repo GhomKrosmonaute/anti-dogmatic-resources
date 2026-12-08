@@ -1,12 +1,54 @@
 {
   "version": 2,
-  "total": 131,
+  "total": 132,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6",
+      "title": "Fréquence 432 Hz vs 440 Hz : guérit-elle vraiment le corps et l'esprit ?",
+      "format": "video",
+      "publishedAt": "2026-12-08T21:15:14.097Z",
+      "durationSeconds": 685,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "La musique accordée à 432 Hz guérit et harmonise le corps et l'esprit",
+        "verdict": "non_demontre",
+        "verdictLabel": "Non démontré"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "numerologie",
+          "name": "Les coïncidences comptées"
+        },
+        {
+          "id": "caution-scientifique",
+          "name": "La caution scientifique détournée"
+        },
+        {
+          "id": "placebo",
+          "name": "Le placebo pris pour un remède"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "PBh4CHeJ1Co",
+        "url": "https://www.youtube.com/watch?v=PBh4CHeJ1Co",
+        "thumbnail": "https://i.ytimg.com/vi/PBh4CHeJ1Co/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6.json"
+      }
+    },
     {
       "id": "les-laboratoires-pharmaceutiques-cachent-ils-un-1e2d",
       "title": "Les laboratoires cachent-ils vraiment un remède contre le cancer ?",
@@ -2029,44 +2071,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/le-connectome-complet-d-une-mouche-du-vinaigre-0bf3/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/le-connectome-complet-d-une-mouche-du-vinaigre-0bf3.json"
-      }
-    },
-    {
-      "id": "les-cafards-cyborgs-7922",
-      "title": "Cafards cyborgs : peut-on vraiment télécommander le cerveau d'un insecte ?",
-      "format": "video",
-      "publishedAt": "2026-10-15T08:30:14.956Z",
-      "durationSeconds": 659,
-      "rubric": {
-        "id": "religions",
-        "name": "Religions"
-      },
-      "claim": {
-        "statement": "Grâce à des électrodes, les chercheurs savent désormais faire obéir le système nerveux des cafards, qui deviendront bientôt des sauveteurs télécommandés capables de retrouver des survivants sous les décombres.",
-        "verdict": "non_demontre",
-        "verdictLabel": "Non démontré"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "caution-scientifique",
-          "name": "La caution scientifique détournée"
-        },
-        {
-          "id": "selection-des-cas",
-          "name": "Le tri des cas favorables"
-        }
-      ],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "z54NDRXZtzI",
-        "url": "https://www.youtube.com/watch?v=z54NDRXZtzI",
-        "thumbnail": "https://i.ytimg.com/vi/z54NDRXZtzI/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-cafards-cyborgs-7922/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-cafards-cyborgs-7922.json"
       }
     }
   ],

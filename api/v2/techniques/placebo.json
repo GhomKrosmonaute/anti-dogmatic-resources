@@ -41,6 +41,48 @@
   ],
   "examples": [
     {
+      "id": "la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6",
+      "title": "Fréquence 432 Hz vs 440 Hz : guérit-elle vraiment le corps et l'esprit ?",
+      "format": "video",
+      "publishedAt": "2026-12-08T21:15:14.097Z",
+      "durationSeconds": 685,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "La musique accordée à 432 Hz guérit et harmonise le corps et l'esprit",
+        "verdict": "non_demontre",
+        "verdictLabel": "Non démontré"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "numerologie",
+          "name": "Les coïncidences comptées"
+        },
+        {
+          "id": "caution-scientifique",
+          "name": "La caution scientifique détournée"
+        },
+        {
+          "id": "placebo",
+          "name": "Le placebo pris pour un remède"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "PBh4CHeJ1Co",
+        "url": "https://www.youtube.com/watch?v=PBh4CHeJ1Co",
+        "thumbnail": "https://i.ytimg.com/vi/PBh4CHeJ1Co/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/la-musique-en-432-hz-peut-elle-vraiment-guerir-et-74e6.json"
+      }
+    },
+    {
       "id": "chamanisme-et-therapies-holistiques-11e6",
       "title": "ABC Talk, ces « trésors intérieurs » ne guérissent rien (partie 3/3)",
       "format": "short",
