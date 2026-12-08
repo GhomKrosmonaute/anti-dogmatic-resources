@@ -1,12 +1,54 @@
 {
   "version": 2,
-  "total": 130,
+  "total": 131,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "les-laboratoires-pharmaceutiques-cachent-ils-un-1e2d",
+      "title": "Les laboratoires cachent-ils vraiment un remède contre le cancer ?",
+      "format": "video",
+      "publishedAt": "2026-12-08T18:00:28.817Z",
+      "durationSeconds": 693,
+      "rubric": {
+        "id": "systeme",
+        "name": "Le système"
+      },
+      "claim": {
+        "statement": "Les grandes entreprises pharmaceutiques cachent des traitements capables de guérir le cancer pour continuer à vendre leurs médicaments",
+        "verdict": "faux",
+        "verdictLabel": "Faux"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        },
+        {
+          "id": "faux-dilemme",
+          "name": "Le faux dilemme"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "6hVNjIqKwMs",
+        "url": "https://www.youtube.com/watch?v=6hVNjIqKwMs",
+        "thumbnail": "https://i.ytimg.com/vi/6hVNjIqKwMs/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-laboratoires-pharmaceutiques-cachent-ils-un-1e2d/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-laboratoires-pharmaceutiques-cachent-ils-un-1e2d.json"
+      }
+    },
     {
       "id": "la-pleine-conscience-supprime-t-elle-vraiment-l-20df",
       "title": "La pleine conscience peut-elle vraiment supprimer la peur de la mort ?",
@@ -2025,28 +2067,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-cafards-cyborgs-7922/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-cafards-cyborgs-7922.json"
-      }
-    },
-    {
-      "id": "lsd-et-psilocybine-63fe",
-      "title": "LSD et psilocybine : pourquoi sont-ils interdits alors qu'ils pourraient guérir ?",
-      "format": "video",
-      "publishedAt": "2026-10-13T13:30:24.790Z",
-      "durationSeconds": 747,
-      "rubric": null,
-      "claim": null,
-      "technique": null,
-      "techniques": [],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "pkWmvjiYoAE",
-        "url": "https://www.youtube.com/watch?v=pkWmvjiYoAE",
-        "thumbnail": "https://i.ytimg.com/vi/pkWmvjiYoAE/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/lsd-et-psilocybine-63fe/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/lsd-et-psilocybine-63fe.json"
       }
     }
   ],

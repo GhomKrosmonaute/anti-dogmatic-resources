@@ -1,0 +1,258 @@
+{
+  "version": 2,
+  "id": "les-laboratoires-pharmaceutiques-cachent-ils-un-1e2d",
+  "title": "Les laboratoires cachent-ils vraiment un remède contre le cancer ?",
+  "format": "video",
+  "publishedAt": "2026-12-08T18:00:28.817Z",
+  "durationSeconds": 693,
+  "rubric": {
+    "id": "systeme",
+    "name": "Le système"
+  },
+  "claim": {
+    "statement": "Les grandes entreprises pharmaceutiques cachent des traitements capables de guérir le cancer pour continuer à vendre leurs médicaments",
+    "verdict": "faux",
+    "verdictLabel": "Faux",
+    "summary": "L'hypothèse d'un remède contre le cancer caché par l'industrie pharmaceutique est fausse, bien que les fraudes, amendes et dépenses de lobbying du secteur soient documentées. Le cancer rassemble des centaines de pathologies évolutives excluant un remède unique, l'exemple du sofosbuvir prouve qu'une cure définitive peut rapporter des dizaines de milliards, et la recherche biomédicale mobilise trop d'acteurs publics et privés dans le monde pour qu'un tel secret résiste plus de quelques années."
+  },
+  "technique": null,
+  "techniques": [
+    {
+      "id": "infalsifiabilite",
+      "name": "L'affirmation à l'épreuve de tout"
+    },
+    {
+      "id": "faux-dilemme",
+      "name": "Le faux dilemme"
+    },
+    {
+      "id": "selection-des-cas",
+      "name": "Le tri des cas favorables"
+    }
+  ],
+  "answers": null,
+  "series": null,
+  "youtube": {
+    "id": "6hVNjIqKwMs",
+    "url": "https://www.youtube.com/watch?v=6hVNjIqKwMs",
+    "thumbnail": "https://i.ytimg.com/vi/6hVNjIqKwMs/hqdefault.jpg"
+  },
+  "links": {
+    "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-laboratoires-pharmaceutiques-cachent-ils-un-1e2d/",
+    "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-laboratoires-pharmaceutiques-cachent-ils-un-1e2d.json"
+  },
+  "facts": [
+    {
+      "text": "En 2014, une enquête d'Eric Oliver et Thomas Wood publiée dans JAMA Internal Medicine sur 1 351 adultes américains montre que 37 % pensent que la FDA bloque délibérément des remèdes naturels contre le cancer sous la pression des laboratoires pharmaceutiques, ce qui en fait la théorie du complot médicale la plus répandue.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Medical Conspiracy Theories and Health Behaviors in the United States",
+          "publisher": "JAMA Internal Medicine / PubMed (NIH)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu6Wz2xzOdnIVnTly9nKGd4FPW5ENMVV7GjZkKbyCF84qYVWz30V3XOReYZ0eYFkVOhOs3QUaiuHlFiKQT9Rnq98zs0AglhB8FtVddOcK-BzWuEHrgcn3Ox6eDkX6fCQ=="
+        },
+        {
+          "title": "Medical Conspiracy Theories and Health Behaviors in the United States (summary)",
+          "publisher": "The BMJ",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQtIodmdZd5epYoQR2tMsxJRwyOjerUeGTf7kp1s9dN-4Vl2ZhR6Yq9UlePKzWJJU5ht4EBXAy9Pr7eTM9n2j_FSDANv0GksNfmZo0GGzXsj5bVYJukhgoyGaR5B4uEgWIkKsnWB9E34kpTzQ=="
+        }
+      ]
+    },
+    {
+      "text": "L'étude d'Oliver et Wood de 2014 montrait déjà qu'adhérer aux théories du complot médicales, dont celle sur les remèdes naturels bloqués par les autorités, s'associe à un moindre recours aux soins préventifs conventionnels.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Medical conspiracy theories and health behaviors in the United States",
+          "publisher": "JAMA Internal Medicine (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24638266/"
+        },
+        {
+          "title": "BMJ 2014;348:g2277 — Report on Oliver & Wood (2014) medical conspiracy theories study",
+          "publisher": "BMJ",
+          "url": "https://www.bmj.com/content/348/bmj.g2277"
+        }
+      ]
+    },
+    {
+      "text": "Entre 2003 et 2016, 22 des 26 plus grands laboratoires pharmaceutiques (85 %) ont été sanctionnés aux États-Unis pour des pratiques illégales (promotion hors AMM, fraudes tarifaires, pots-de-vin) pour près de 33 milliards de dollars d'amendes selon Arnold, Stewart et Beck (JAMA, 2020).",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Financial Penalties Imposed on Large Pharmaceutical Firms for Illegal Activities",
+          "publisher": "JAMA / PubMed (NIH)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMKAX0QRHK569ElK_gmgXsik_tzaMMr7uCJgeKXNcLmi9dF9E5Luc5vrdMN7AiU7rf6ebi9RLJnH-LboEl5jGefHiVELnpsTql34fYswOpnvQYvxp0c2cPAQovF4S7"
+        },
+        {
+          "title": "Financial Penalties Imposed on Large Pharmaceutical Firms for Illegal Activities (research overview)",
+          "publisher": "University of North Carolina at Charlotte",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMG6Fmg6iPRJnOshcX8f-04em5Prnau02-sX4YwrBHMn_ICvPnei_ycp_D3bAnjii3Sc9dGd6Kqu6NvRZ_kDjlmecy7fn6FplF9aGlWAkf3hMPuYF2tKOIpYX_gMBYzvKFyL3Ym51j2Tf8YsC8tjTaJomLDGHRdqDSsBb5rHBB6kbDnB96Vc6dW4oZOGFTC7IjvQ5K3rISCnC_VmKbi0cOpNKpSnsHFaAztRo="
+        }
+      ]
+    },
+    {
+      "text": "Entre 1999 et 2018, l'industrie pharmaceutique et des produits de santé a dépensé 4,7 milliards de dollars en lobbying fédéral aux États-Unis (premier secteur devant tous les autres), plus 414 millions en campagnes fédérales et 877 millions au niveau des États selon Olivier Wouters (JAMA Internal Medicine, 2020).",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Lobbying Expenditures and Campaign Contributions by the Pharmaceutical and Health Product Industry in the United States, 1999–2018",
+          "publisher": "JAMA Internal Medicine",
+          "url": "https://doi.org/10.1001/jamainternmed.2020.0146"
+        },
+        {
+          "title": "Lobbying Expenditures and Campaign Contributions by the Pharmaceutical and Health Product Industry in the United States, 1999–2018 (PMC7054854)",
+          "publisher": "PubMed Central (NIH)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7054854/"
+        }
+      ]
+    },
+    {
+      "text": "Le cancer recouvre des centaines de pathologies cellulaires distinctes et, selon McGranahan et Swanton (Cell, 2017), une tumeur individuelle est un écosystème hétérogène de sous-clones génétiques en évolution darwinienne qui développent des résistances, rendant biologiquement inexistant un remède unique.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Clonal Heterogeneity and Tumor Evolution: Past, Present, and the Future",
+          "publisher": "Cell / PubMed (NIH)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhnLNX6hAkLvvOhWJ2cIy_olom0q4ZsW849MZC0tqF6fnDeVxpiVoT5QpwbYdMtrzd0VEwuZ8RZVAXW9sh8EqgIaJfk0ktnw7SgGrTjKTYcb4Lwikw31097RiAaCxB"
+        },
+        {
+          "title": "Types of cancer (more than 200 types)",
+          "publisher": "Cancer Research UK",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrLDTjPQi1uaPfz_dlTm4YmyOSKatqQ02CdWetSxU-gDhEmjFVBYOPuLoIhZxXOVESYF_B4NbcxlSRRX4ywsDSID_pllmvYvVwI8faKHs3E2_gwo_LYu-omNbhHF2_qgagmbQ0cAc6lcrkmoKy85dPZsY="
+        }
+      ]
+    },
+    {
+      "text": "Le sofosbuvir (Sovaldi et Harvoni), antiviral curatif contre l'hépatite C commercialisé par Gilead après le rachat de son développeur pour 11,1 milliards de dollars, a généré plus de 35 milliards de dollars de revenus entre fin 2013 et début 2016 selon Victor Roy et Lawrence King (The BMJ, 2016).",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Betting on hepatitis C: how financial speculation in drug development influences access to medicines",
+          "publisher": "The BMJ",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB8zA0POjTRKuwPJ4UJzHTfdzhsHBL40R8TcF-wciAz9kxk84ZAs3Vff-uipTLQw8YXfsK3CTMFNHpi6540kgKmqDFew78CEpN3ZMhh5CEI425zkQDm4bacwe-lY02k1aWKSz7GHjrntmV-7g="
+        },
+        {
+          "title": "Betting on hepatitis C: how financial speculation in drug development influences access to medicines",
+          "publisher": "The BMJ / ResearchGate",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbqeB-6ZpvIM1UMjN0vAfb_YGWkBzdTo4scIzK08WGIUzTYcdulx3vGwVjXb7T-tnhO5_tWqDPPrqevZP5oDy5SWNe0jy1AWqQkKhkpDFgHCvgrH21IDx_iyDOEDrBqC-XoA3jr1omevIhRzorRRcg3xgGkRjT_NaZzurMfWqLIuW6glccbbdWTTNWZf89xH-0iYPtoVIKbiLGUDJ73jREmJPZpJJBpBqPZdZyNH_KaHYromX8acikNeZyIABz0Im_kDFGhnvo4MjcKk-L"
+        }
+      ]
+    },
+    {
+      "text": "Selon Ekaterina Galkina Cleary et ses collègues (PNAS, 2018), les financements publics des National Institutes of Health (plus de 100 milliards de dollars, dont plus de 90 % en recherche fondamentale) ont contribué aux travaux à l'origine de l'ensemble des 210 nouveaux médicaments approuvés par la FDA entre 2010 et 2016.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Contribution of NIH funding to new drug approvals 2010–2016",
+          "publisher": "PNAS",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaGZfvwfLOo7Jaq-dX70GaWOa1g1uQ9y7QcL0b7d62LjBm6TzMn-BAPr0SbiB8_-gRtw9PCouQ8S5UXJ9gzIk_Sue0QRNyWXbeY70G7Z1j5pqZeiLCImqMaQTCXT7S67JS10ziFg=="
+        },
+        {
+          "title": "Contribution of NIH funding to new drug approvals 2010–2016",
+          "publisher": "PubMed (NIH)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjC6w1sreS7f0E0Cajrgd5WkuLWPyBuhRoFlkR4cB03iDs1yRqPP2F6ikz_1otWcdFqcxytkvuuMWYd2D9vPXIP4rSUh4cGeAeqErqpchtKAfC72nwcNLKVxGmzbeg"
+        }
+      ]
+    },
+    {
+      "text": "Selon la modélisation mathématique de David Robert Grimes (PLOS ONE, 2016) calibrée sur de vrais complots historiques révélés, un complot cachant un remède contre le cancer impliquerait environ 714 000 personnes et fuiterait inévitablement en environ 3,2 ans.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "On the Viability of Conspiratorial Beliefs",
+          "publisher": "PLOS ONE",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAs6nwzAp6VD2q6k-MSneU4oi3ds-083abA7BlZv8YBxzOarDQgNEjHc1P0j3f9F6sD-BfKvH3mcmfPoZliJ09ApFCrTMaMMMkwU2eX1j4TEDSl07VOtm5_4-aRCwAPMn1yaawZDgzHJQrsX0r21sw2GfUkefwMD29eLLPc_Kd"
+        },
+        {
+          "title": "On the Viability of Conspiratorial Beliefs",
+          "publisher": "PubMed (NIH)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH8o1MchtUBC4KBdBmTIoa06Nzwu_IfZemrbfEL3smzXiTCYO4dB5FjokHdfcM1udYoEh1h-GxezHMPOqgflxUAoSL6tN8E68z8Mf6ja-qMhWurL75NJtgJr6SZSxEvA=="
+        }
+      ]
+    },
+    {
+      "text": "Selon Cancer Statistics 2025 de Rebecca Siegel et ses collègues (CA: A Cancer Journal for Clinicians, 2025), le taux de mortalité par cancer aux États-Unis a baissé de 34 % entre son pic de 1991 et 2022, évitant près de 4,5 millions de décès grâce au recul du tabagisme, au dépistage précoce et aux progrès thérapeutiques.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Cancer statistics, 2025",
+          "publisher": "CA: A Cancer Journal for Clinicians / PubMed (NIH)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGJ8fpnTCXmqGDhntEBsbZsoCBOWcHABvNtmAYcYhxco3xnncEb5ovJVRvPRS7IgHtfbC_YHSmQTHImcGjfKtaYatHY6Q3VO93fbdzpvRxZoukBD_huiRksThOpToMUA=="
+        },
+        {
+          "title": "Cancer Statistics, 2025",
+          "publisher": "American Cancer Society",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDfaO54lAxBNIu4laGCJyBTwMN8HagSiw853PCALmbR-wazYzqy0QO8QEuh8mFzLIEx4I_85N6ugchJGCF61lmJWh0wjinKc4avgwuVVwshv38YgvE_XWrMT8bIQYwh0tbnuYoS0kaNcJwirKgbR4P9EQN3expGU37c4J8orLeQTagsoIUjuCueKk9Vz1ST6ddLcX1Ux4LG1HbR8y4yjfZWM--7SlMu7pOu9ECNXDkF6Dd67-ioxXiq2hyC6m6rbWWLZGJ_e73P9gvrgkismB4iQdZDQ=="
+        }
+      ]
+    },
+    {
+      "text": "L'industrie pharmaceutique commercialise des vaccins contre le papillomavirus et l'hépatite B qui préviennent l'apparition de certains cancers.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Human papillomavirus (HPV) and cancer",
+          "publisher": "World Health Organization",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6M0nsEWpWjIASYpbZgHSFIUNl7EjPgyX6nILqVu7UJihNGZsYOeMXgmBw_upT40ey2kf-aey3FZGWxstrA2FsE0RlhQgmcogxHCjeRBz-IScmXp5_aJxFfsUvvA-4RmpNbP28xK3vk4A8T6jCpbiGCinTjet5Qgxto9S7zYVpteZmGQnVc7hngNIfmdTm7wrX76UkmyPwe7tTWmPsNw=="
+        },
+        {
+          "title": "Hepatitis B vaccination and liver cancer prevention",
+          "publisher": "PubMed (NIH)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-rN3kwk7qMZJ6_qNhChPRVsrcSEfeJKBZQ8dHpY5dGOCNntDGxhmpqnlFTuTPy7TsXm5WaS_TXy_9Lis8zm7PFVWhsyXOSVFWbd0eiW_SvO9JzbeQo-Mokl0_D0vbdOuyjYc="
+        }
+      ]
+    }
+  ],
+  "review": {
+    "kind": "confidence",
+    "domain": "biologie moléculaire, génétique du cancer, pharmacologie et médecine clinique",
+    "threshold": 6.6,
+    "passages": 7,
+    "approximations": [
+      {
+        "excerpt": "Entre 2003 et 2016, aux États-Unis, vingt-deux des vingt-six plus grands laboratoires pharmaceutiques ont cumulé près de 33 milliards de dollars d'amendes.",
+        "note": "Montant financier arrondi (« près de 33 milliards ») qui ne concerne pas la santé et dont la valeur exacte ne change pas l'argument."
+      },
+      {
+        "excerpt": "De l'autre, des protocoles longs, renouvelés mois après mois avec des molécules contre les effets secondaires, parfois facturés des dizaines de milliers d'euros par an.",
+        "note": "Ordre de grandeur de coût (« des dizaines de milliers d'euros par an ») sans incidence sanitaire ni besoin de précision exacte."
+      },
+      {
+        "excerpt": "Entre fin 2013 et début 2016, le sofosbuvir a généré plus de 35 milliards de dollars de revenus, soit plus du triple de son coût d'achat, tout en supplantant rapidement la concurrence.",
+        "note": "Ordre de grandeur financier (« plus de 35 milliards », « plus du triple ») qui ne porte pas sur un effet médical."
+      },
+      {
+        "excerpt": "Les financements publics des National Institutes of Health, plus de 100 milliards de dollars dont plus de 90 % en recherche fondamentale, ont contribué aux travaux à l'origine de l'ensemble de ces 210 molécules.",
+        "note": "Chiffres budgétaires arrondis (« plus de 100 milliards », « plus de 90 % ») utilisés comme ordre de grandeur du financement public."
+      },
+      {
+        "excerpt": "Selon son calcul, dissimuler un remède contre le cancer impliquerait environ 714 000 personnes et fuiterait inévitablement en 3,2 ans en moyenne.",
+        "note": "Estimation issue d'un modèle statistique (« environ 714 000 personnes », « 3,2 ans en moyenne ») qui ne porte pas sur la santé et dont seul l'ordre de grandeur compte pour l'argument."
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Je vais mieux depuis que je le prends : est-ce la preuve que ça marche ?",
+      "channel": null,
+      "url": "https://www.youtube.com/watch?v=VHlIdYYHDjE",
+      "own": true
+    }
+  ],
+  "next": {
+    "title": "LSD et psilocybine : pourquoi sont-ils interdits alors qu'ils pourraient guérir ?",
+    "url": "https://www.youtube.com/watch?v=pkWmvjiYoAE"
+  },
+  "shorts": [],
+  "corrections": []
+}
