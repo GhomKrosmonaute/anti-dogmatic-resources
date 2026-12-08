@@ -69,6 +69,48 @@
   ],
   "examples": [
     {
+      "id": "la-pleine-conscience-supprime-t-elle-vraiment-l-20df",
+      "title": "La pleine conscience peut-elle vraiment supprimer la peur de la mort ?",
+      "format": "video",
+      "publishedAt": "2026-12-08T13:00:15.885Z",
+      "durationSeconds": 619,
+      "rubric": {
+        "id": "philosophie",
+        "name": "Philosophie moderne"
+      },
+      "claim": {
+        "statement": "La pleine conscience supprime l'angoisse de la mort",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "caution-scientifique",
+          "name": "La caution scientifique détournée"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "DU5JHK5NOvg",
+        "url": "https://www.youtube.com/watch?v=DU5JHK5NOvg",
+        "thumbnail": "https://i.ytimg.com/vi/DU5JHK5NOvg/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-pleine-conscience-supprime-t-elle-vraiment-l-20df/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/la-pleine-conscience-supprime-t-elle-vraiment-l-20df.json"
+      }
+    },
+    {
       "id": "experiences-de-mort-imminente-emi-et-sorties-hors-7afa",
       "title": "Non, ABC Talk, sortir de son corps n'a jamais passé le test",
       "format": "short",

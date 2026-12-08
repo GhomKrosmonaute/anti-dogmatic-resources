@@ -6,7 +6,18 @@
 <atom:link href="https://ghomkrosmonaute.github.io/anti-dogmatic-resources/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Chaque affirmation examinée, son verdict, ses sources et ses corrections.</description>
 <language>fr</language>
-<lastBuildDate>Tue, 08 Dec 2026 11:31:25 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 13:01:16 GMT</lastBuildDate>
+<item>
+<title>La pleine conscience peut-elle vraiment supprimer la peur de la mort ?</title>
+<link>https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-pleine-conscience-supprime-t-elle-vraiment-l-20df/</link>
+<guid isPermaLink="true">https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-pleine-conscience-supprime-t-elle-vraiment-l-20df/</guid>
+<pubDate>Tue, 08 Dec 2026 13:00:15 GMT</pubDate>
+<description>Trompeur : « La pleine conscience supprime l&apos;angoisse de la mort ». L&apos;affirmation est trompeuse : si la pleine conscience peut calmer modérément le stress courant et réduire ponctuellement certains réflexes défensifs face à un rappel de mortalité, les essais contrôlés randomisés ne démontrent aucune disparition de la peur de sa propre mort. Les méta-analyses révèlent des effets modestes qui reculent dans le temps, nettement en retrait face aux thérapies cognitivo-comportementales sur l&apos;anxiété de mort, tout en documentant des effets indésirables notables comme l&apos;anxiété.</description>
+<category>La caution scientifique détournée</category>
+<category>Le tri des cas favorables</category>
+<category>L&apos;affirmation à l&apos;épreuve de tout</category>
+<category>Philosophie moderne</category>
+</item>
 <item>
 <title>Une sagesse ancestrale qui traverse les siècles peut-elle se tromper ?</title>
 <link>https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/une-sagesse-transmise-depuis-des-millenaires-peut-288a/</link>
@@ -532,16 +543,6 @@
 <pubDate>Tue, 13 Oct 2026 13:30:24 GMT</pubDate>
 <description>LSD et psilocybine : pourquoi sont-ils interdits alors qu&apos;ils pourraient guérir ?</description>
 
-</item>
-<item>
-<title>L&apos;IA peut-elle être un guide spirituel fiable ? Ce que disent vraiment les études</title>
-<link>https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-vrais-dangers-de-l-ia-etudes-scientifiques-a-c05c/</link>
-<guid isPermaLink="true">https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-vrais-dangers-de-l-ia-etudes-scientifiques-a-c05c/</guid>
-<pubDate>Mon, 12 Oct 2026 20:15:16 GMT</pubDate>
-<description>Faux : « Une IA conversationnelle, qui connaît tous les textes sacrés, répond à toute heure et ne juge jamais, est un guide fiable pour les questions de foi et de sens. ». La vidéo conclut qu&apos;une IA n&apos;est pas un guide fiable : les études montrent qu&apos;elle invente des réponses plausibles, reproduit les préjugés de ses données, donne raison à son utilisateur et persuade efficacement, sans jamais répondre de ses erreurs. L&apos;argument le plus fort est la complaisance : elle est mesurée, et en partie produite par l&apos;entraînement lui-même (Sharma et al., 2023).</description>
-<category>L&apos;argument d&apos;autorité</category>
-<category>Le tri des cas favorables</category>
-<category>Religions</category>
 </item>
 </channel>
 </rss>

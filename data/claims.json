@@ -1,9 +1,222 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T11:31:25.642Z",
+  "generatedAt": "2026-12-08T13:01:16.099Z",
   "license": "CC BY 4.0",
   "site": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources",
   "videos": [
+    {
+      "id": "la-pleine-conscience-supprime-t-elle-vraiment-l-20df",
+      "title": "La pleine conscience peut-elle vraiment supprimer la peur de la mort ?",
+      "format": "video",
+      "publishedAt": "2026-12-08T13:00:15.885Z",
+      "durationSeconds": 619,
+      "rubric": {
+        "id": "philosophie",
+        "name": "Philosophie moderne"
+      },
+      "claim": {
+        "statement": "La pleine conscience supprime l'angoisse de la mort",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur",
+        "summary": "L'affirmation est trompeuse : si la pleine conscience peut calmer modérément le stress courant et réduire ponctuellement certains réflexes défensifs face à un rappel de mortalité, les essais contrôlés randomisés ne démontrent aucune disparition de la peur de sa propre mort. Les méta-analyses révèlent des effets modestes qui reculent dans le temps, nettement en retrait face aux thérapies cognitivo-comportementales sur l'anxiété de mort, tout en documentant des effets indésirables notables comme l'anxiété."
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "caution-scientifique",
+          "name": "La caution scientifique détournée"
+        },
+        {
+          "id": "selection-des-cas",
+          "name": "Le tri des cas favorables"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "DU5JHK5NOvg",
+        "url": "https://www.youtube.com/watch?v=DU5JHK5NOvg",
+        "thumbnail": "https://i.ytimg.com/vi/DU5JHK5NOvg/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/la-pleine-conscience-supprime-t-elle-vraiment-l-20df/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/la-pleine-conscience-supprime-t-elle-vraiment-l-20df.json"
+      },
+      "facts": [
+        {
+          "text": "Jon Kabat-Zinn définit en 2003, dans Mindfulness-Based Interventions in Context, la pleine conscience laïque comme une attention intentionnelle à l'instant présent sans jugement, ancrée dans la tradition contemplative bouddhiste et adaptée à la réduction du stress en milieu hospitalier.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Mindfulness-Based Interventions in Context: Past, Present, and Future",
+              "publisher": "Clinical Psychology: Science and Practice",
+              "url": "https://doi.org/10.1093/clipsy.bpg016"
+            }
+          ]
+        },
+        {
+          "text": "En 2010, dans le Journal of Personality and Social Psychology, sept études expérimentales menées par Christopher Niemiec et ses collègues dans le cadre de la théorie de la gestion de la terreur montrent que la pleine conscience dispositionnelle réduit les réactions défensives et l'évitement des pensées de mort après un rappel de mortalité, sans démontrer de suppression de l'angoisse existentielle.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Being present in the face of existential threat: The role of trait mindfulness in reducing defensive responses to mortality salience",
+              "publisher": "Journal of Personality and Social Psychology",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20658848/"
+            },
+            {
+              "title": "Being present in the face of existential threat: The role of trait mindfulness in reducing defensive responses to mortality salience",
+              "publisher": "Journal of Personality and Social Psychology",
+              "url": "https://doi.org/10.1037/a0019388"
+            }
+          ]
+        },
+        {
+          "text": "En 2019, dans le Journal of Personality and Social Psychology, trois études menées par Young Chin Park et Tom Pyszczynski en Corée du Sud et aux États-Unis montrent qu'une séance brève de méditation ou une pratique bouddhiste neutralise ponctuellement la défense de la vision du monde après un rappel de la mort, sans éradiquer l'angoisse.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Reducing defensive responses to thoughts of death: Meditation, mindfulness, and Buddhism",
+              "publisher": "Journal of Personality and Social Psychology",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28836803/"
+            },
+            {
+              "title": "Reducing defensive responses to thoughts of death: Meditation, mindfulness, and Buddhism",
+              "publisher": "Journal of Personality and Social Psychology",
+              "url": "https://doi.org/10.1037/pspp0000163"
+            }
+          ]
+        },
+        {
+          "text": "Dans un essai contrôlé randomisé de six semaines publié en 2022 dans Mindfulness (89 participants, 20 minutes par jour), Bhikkhu Anālayo, Oleg Medvedev, Nirbhay Singh et Marie Dhaussy observent que la pleine conscience réduit la peur du processus de mourir et de la mort d'autrui au même niveau qu'un groupe contrôle actif de contemplation, sans réduction statistiquement significative de la peur de sa propre mort.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Effects of Mindful Practices on Terror of Mortality: A Randomized Controlled Trial",
+              "publisher": "Mindfulness",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36089935/"
+            },
+            {
+              "title": "Effects of Mindful Practices on Terror of Mortality: A Randomized Controlled Trial",
+              "publisher": "Mindfulness",
+              "url": "https://doi.org/10.1007/s12671-022-01967-8"
+            }
+          ]
+        },
+        {
+          "text": "La méta-analyse de quinze essais contrôlés randomisés publiée en 2018 dans le Journal of Anxiety Disorders par Rachel Menzies et ses collègues montre une baisse modérée de l'anxiété de mort pour les thérapies psychosociales (g = 0,45), portée par les thérapies cognitivo-comportementales (g = 1,7), tandis que les autres approches réunies n'atteignent pas la significativité statistique (g = 0,20).",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The effects of psychosocial interventions on death anxiety: A meta-analysis and systematic review of randomised controlled trials",
+              "publisher": "Journal of Anxiety Disorders",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30308474/"
+            },
+            {
+              "title": "The effects of psychosocial interventions on death anxiety: A meta-analysis and systematic review of randomised controlled trials",
+              "publisher": "Journal of Anxiety Disorders",
+              "url": "https://doi.org/10.1016/j.janxdis.2018.09.004"
+            }
+          ]
+        },
+        {
+          "text": "La méta-analyse publiée en 2014 dans JAMA Internal Medicine par Madhav Goyal et ses collègues (47 essais à contrôle actif, 3 515 participants) établit un effet modéré et déclinant de la pleine conscience sur l'anxiété (taille d'effet de 0,38 à huit semaines puis 0,22 entre trois et six mois), sans supériorité sur les autres traitements actifs.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Meditation Programs for Psychological Stress and Well-being: A Systematic Review and Meta-analysis",
+              "publisher": "JAMA Internal Medicine",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24395196/"
+            },
+            {
+              "title": "Meditation Programs for Psychological Stress and Well-being: A Systematic Review and Meta-analysis",
+              "publisher": "JAMA Internal Medicine",
+              "url": "https://doi.org/10.1001/jamainternmed.2013.13018"
+            }
+          ]
+        },
+        {
+          "text": "La revue systématique publiée en 2020 dans Acta Psychiatrica Scandinavica par Miguel Farias et ses collègues (83 études, 6 703 participants) mesure une prévalence globale de 8,3 % d'effets indésirables liés à la méditation (3,7 % en essais expérimentaux et 33,2 % en études observationnelles), l'anxiété (33 %) et la dépression (27 %) étant les plus fréquentes, y compris sans antécédent psychiatrique.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Adverse events in meditation practices and meditation-based therapies: a systematic review",
+              "publisher": "Acta Psychiatrica Scandinavica",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/32820538/"
+            },
+            {
+              "title": "Adverse events in meditation practices and meditation-based therapies: a systematic review",
+              "publisher": "Acta Psychiatrica Scandinavica",
+              "url": "https://doi.org/10.1111/acps.13225"
+            }
+          ]
+        },
+        {
+          "text": "En 2018, dans Perspectives on Psychological Science (Mind the Hype), quinze chercheurs en sciences contemplatives autour de Nicholas Van Dam documentent la surenchère médiatique autour de la pleine conscience, le flou définitionnel, la faiblesse des groupes contrôles et la sous-déclaration des effets négatifs dans les études cliniques.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation",
+              "publisher": "Perspectives on Psychological Science",
+              "url": "https://doi.org/10.1177/1745691617709589"
+            }
+          ]
+        },
+        {
+          "text": "Dans le bouddhisme classique, la méditation sur la mort s'inscrit dans un cadre doctrinal religieux incluant le karma, la renaissance et la délivrance, dont la pleine conscience laïque retire la métaphysique.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Is mindfulness Buddhist? (and why it matters)",
+              "publisher": "Transcultural Psychiatry",
+              "url": "https://doi.org/10.1177/1363461514557561"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "kind": "human",
+        "domain": "médecine clinique (psychiatrie et essais cliniques) et biostatistique",
+        "approximations": [
+          {
+            "excerpt": "En quelques décennies, cette approche a gagné les cliniques, les universités et des millions de pratiquants.",
+            "note": "« Quelques décennies » et « des millions de pratiquants » sont des ordres de grandeur sans portée médicale ni incidence sur la validité de l'argumentation."
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Que vaut vraiment La MEDITATION de Pleine Conscience ? [PSNC]",
+          "channel": "La Tronche en Biais",
+          "url": "https://www.youtube.com/watch?v=12SExERmh2Q",
+          "own": false
+        },
+        {
+          "title": "Le bouddhisme est-il une religion ou une philosophie ? Ce qu'enseignait vraiment le Bouddha",
+          "channel": null,
+          "url": "https://www.youtube.com/watch?v=l4ANI17qsCc",
+          "own": true
+        }
+      ],
+      "next": {
+        "title": "Peut-on ne plus avoir peur de mourir ? Ce qu'Épicure répondait il y a 2300 ans",
+        "url": "https://www.youtube.com/watch?v=P5mCUf3i8Cs"
+      },
+      "shorts": [],
+      "corrections": []
+    },
     {
       "id": "une-sagesse-transmise-depuis-des-millenaires-peut-288a",
       "title": "Une sagesse ancestrale qui traverse les siècles peut-elle se tromper ?",
@@ -258,7 +471,13 @@
         "title": "La sagesse ancestrale savait-elle des choses que la science ignore ?",
         "url": "https://www.youtube.com/watch?v=AFk9CaSz7PY"
       },
-      "shorts": [],
+      "shorts": [
+        {
+          "title": "Pourquoi un remède inefficace survit parfois mieux qu'un vrai soin",
+          "url": "https://www.youtube.com/watch?v=CZ1xMlezRTs",
+          "publishedAt": "2026-12-08T12:50:16.493Z"
+        }
+      ],
       "corrections": []
     },
     {
