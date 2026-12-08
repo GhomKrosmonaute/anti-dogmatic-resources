@@ -1,9 +1,266 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T09:18:01.300Z",
+  "generatedAt": "2026-12-08T11:31:25.642Z",
   "license": "CC BY 4.0",
   "site": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources",
   "videos": [
+    {
+      "id": "une-sagesse-transmise-depuis-des-millenaires-peut-288a",
+      "title": "Une sagesse ancestrale qui traverse les siècles peut-elle se tromper ?",
+      "format": "video",
+      "publishedAt": "2026-12-08T11:30:25.304Z",
+      "durationSeconds": 635,
+      "rubric": {
+        "id": "esprit-critique",
+        "name": "Esprit critique"
+      },
+      "claim": null,
+      "technique": {
+        "id": "appel-a-l-anciennete",
+        "name": "L'appel à l'ancienneté"
+      },
+      "techniques": [],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "5fAcsvUIREs",
+        "url": "https://www.youtube.com/watch?v=5fAcsvUIREs",
+        "thumbnail": "https://i.ytimg.com/vi/5fAcsvUIREs/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/une-sagesse-transmise-depuis-des-millenaires-peut-288a/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/une-sagesse-transmise-depuis-des-millenaires-peut-288a.json"
+      },
+      "facts": [
+        {
+          "text": "Les scribes babyloniens observaient les planètes et consignaient des présages célestes sur des tablettes d'argile près de quatre mille ans avant les télescopes spatiaux modernes, influençant ensuite les traditions grecque, arabe et européenne.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture",
+              "publisher": "Cambridge University Press",
+              "url": "https://doi.org/10.1017/CBO9780511617409"
+            }
+          ]
+        },
+        {
+          "text": "Des figures majeures de l'histoire des sciences ont rédigé des traités d'astrologie, comme Claude Ptolémée, et même dressé des thèmes astraux, comme Johannes Kepler.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Starry Messenger: Astrology",
+              "publisher": "University of Cambridge (Department of History and Philosophy of Science)",
+              "url": "https://www.sites.hps.cam.ac.uk/starry/astrology.html"
+            },
+            {
+              "title": "Tetrabiblos",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://www.britannica.com/topic/Tetrabiblos"
+            }
+          ]
+        },
+        {
+          "text": "En 2017, Iddo Eliazar a formalisé mathématiquement dans Physica A l'effet Lindy comme une loi de puissance reliant l'âge d'un phénomène non périssable à son espérance de survie future, mesurant la persistance statistique et non la vérité.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Lindy's Law",
+              "publisher": "Physica A: Statistical Mechanics and its Applications",
+              "url": "https://doi.org/10.1016/j.physa.2017.05.077"
+            }
+          ]
+        },
+        {
+          "text": "En 2000, Douglas N. Walton a analysé l'appel au nombre dans Inquiry comme un argument présomptif révisable qui devient un sophisme lorsque le consensus populaire remplace l'examen critique des faits.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Appeal to Popular Opinion",
+              "publisher": "Pennsylvania State University Press",
+              "url": "https://www.psupress.org/books/titles/0-271-01818-6.html"
+            },
+            {
+              "title": "Evaluating Appeal to Popular Opinion (Douglas N. Walton, 2000)",
+              "publisher": "Inquiry: Critical Thinking Across the Disciplines (Philosophy Documentation Center)",
+              "url": "https://www.pdcnet.org/inquiryctnews/content/inquiryctnews_2000_0020_0001_0033_0045"
+            }
+          ]
+        },
+        {
+          "text": "En 2009, Mark M. Tanaka, Jeremy R. Kendal et Kevin N. Laland ont montré par modélisation mathématique dans PLoS ONE que des remèdes traditionnels inefficaces ou superstitieux peuvent se diffuser et persister mieux que des traitements efficaces parce que la prolongation de la maladie multiplie les occasions d'observer et de copier la pratique.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "From Traditional Medicine to Witchcraft: Why Medical Treatments Are Not Always Efficacious",
+              "publisher": "PLoS ONE",
+              "url": "https://doi.org/10.1371/journal.pone.0005192"
+            },
+            {
+              "title": "How Feedback Biases Give Ineffective Medical Treatments a Good Reputation",
+              "publisher": "Journal of Medical Internet Research",
+              "url": "https://doi.org/10.2196/jmir.3214"
+            }
+          ]
+        },
+        {
+          "text": "En 2014, Mícheál de Barra, Kimmo Eriksson et Pontus Strimling ont analysé 1 901 avis en ligne dans le Journal of Medical Internet Research et constaté que 93 % des internautes (64 sur 69) rapportaient une perte d'au moins 10 kg après 6 mois pour un traitement peu efficace, contre 27 % (19 sur 71) dans les essais cliniques.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "How Feedback Biases Give Ineffective Medical Treatments a Good Reputation",
+              "publisher": "Journal of Medical Internet Research",
+              "url": "https://doi.org/10.2196/jmir.3214"
+            },
+            {
+              "title": "How Feedback Biases Give Ineffective Medical Treatments a Good Reputation (PMC4147705)",
+              "publisher": "PubMed Central / NIH",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4147705/"
+            }
+          ]
+        },
+        {
+          "text": "En 1985, dans Nature, Shawn Carlson a testé en double aveugle 28 astrologues reconnus selon un protocole co-construit avec des organisations astrologiques et obtenu 40 correspondances exactes sur 116 essais (34,5 %), score indiscernable du hasard (33,3 %).",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "A double-blind test of astrology",
+              "publisher": "Nature",
+              "url": "https://doi.org/10.1038/318419a0"
+            }
+          ]
+        },
+        {
+          "text": "Dans le British Journal of Haematology en 2008, Liakat Ali Parapia retrace comment la saignée, pratiquée pendant des millénaires sur la base de la théorie non démontrée des humeurs malgré ses effets nocifs, n'a reculé qu'à partir du XIXe siècle grâce à des évaluations cliniques empiriques impartiales et malgré une vive résistance médicale.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "History of bloodletting by phlebotomy",
+              "publisher": "British Journal of Haematology",
+              "url": "https://doi.org/10.1111/j.1365-2141.2008.07361.x"
+            },
+            {
+              "title": "Pierre-Charles-Alexandre Louis and the evaluation of bloodletting",
+              "publisher": "Journal of the Royal Society of Medicine",
+              "url": "https://doi.org/10.1177/014107680609900322"
+            }
+          ]
+        },
+        {
+          "text": "En 2015, dans Evolution and Human Behavior, Helena Miton, Nicolas Claidière et Hugo Mercier ont montré à partir de la base eHRAF que la saignée thérapeutique est apparue indépendamment dans 15 des 60 aires culturelles de l'échantillon mondial (25 %) et dans 60 cultures au total, son succès s'expliquant par des mécanismes cognitifs universels plutôt que par son efficacité médicale.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Universal cognitive mechanisms explain the cultural success of bloodletting",
+              "publisher": "Evolution and Human Behavior",
+              "url": "https://doi.org/10.1016/j.evolhumbehav.2015.01.003"
+            },
+            {
+              "title": "History of bloodletting by phlebotomy",
+              "publisher": "British Journal of Haematology",
+              "url": "https://doi.org/10.1111/j.1365-2141.2008.07361.x"
+            }
+          ]
+        },
+        {
+          "text": "L'écorce de saule utilisée traditionnellement contient un précurseur chimique à l'origine du développement de l'aspirine, dont l'efficacité a été validée par des essais cliniques.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Willow species and aspirin: different mechanism of actions",
+              "publisher": "Phytotherapy Research",
+              "url": "https://doi.org/10.1002/ptr.3386"
+            }
+          ]
+        },
+        {
+          "text": "Le Psaume 104, verset 5 (traduction Louis Segond) dit : « Il a établi la terre sur ses fondements, elle ne sera jamais ébranlée. »",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Psaumes 104:5 (Louis Segond)",
+              "publisher": "Bible Gateway",
+              "url": "https://www.biblegateway.com/passage/?search=Psaumes+104%3A5&version=LSG"
+            }
+          ]
+        },
+        {
+          "text": "Le modèle géocentrique a bénéficié pendant des siècles du soutien conjoint de l'astronomie ptolémaïque et d'interprétations littérales des Écritures, jusqu'à la condamnation de Galilée par le Saint-Office en 1633 après les travaux de Copernic et Galilée sur l'héliocentrisme.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Galileo Galilei",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "url": "https://plato.stanford.edu/entries/galileo/"
+            },
+            {
+              "title": "Retrying Galileo, 1633–1992",
+              "publisher": "University of California Press",
+              "url": "https://doi.org/10.1525/california/9780520242616.001.0001"
+            }
+          ]
+        },
+        {
+          "text": "L'hindouisme, le bouddhisme, le judaïsme, le christianisme et l'islam sont des traditions comptant des siècles ou des millénaires d'existence et rassemblant des millions, des centaines de millions, voire des milliards de fidèles, tout en professant des doctrines mutuellement incompatibles sur la nature du divin et la destinée après la mort.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "How the Global Religious Landscape Changed From 2010 to 2020",
+              "publisher": "Pew Research Center",
+              "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
+            },
+            {
+              "title": "Religious Diversity (Pluralism)",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "url": "https://plato.stanford.edu/entries/religious-pluralism/"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "kind": "not_required",
+        "approximations": [
+          {
+            "excerpt": "Quarante siècles avant nos télescopes spatiaux, à l'œil nu, des scribes babyloniens scrutaient déjà la course des planètes pour y lire le sort des cités et des rois.",
+            "note": "Ordre de grandeur arrondi pour l'ancienneté de l'astrologie babylonienne ; la datation exacte au siècle près ne change rien à l'argument sur la longévité de la tradition."
+          },
+          {
+            "excerpt": "Aujourd'hui encore, à l'ère des satellites et des smartphones, des millions de personnes consultent leur signe, leur ascendant ou leurs transits avant une décision importante.",
+            "note": "Estimation en ordre de grandeur du nombre contemporain d'adeptes de l'astrologie ; le chiffre exact n'est pas nécessaire pour illustrer sa persistance actuelle."
+          },
+          {
+            "excerpt": "Chacune compte des siècles ou des millénaires d'histoire et rassemble des millions, des centaines de millions, voire des milliards de fidèles.",
+            "note": "Ordres de grandeur pour l'ancienneté et le nombre de fidèles des grandes religions ; l'argument sur l'incompatibilité des dogmes ne dépend pas de chiffres précis."
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "L'appel à la nature - La Tronche en Biais #7",
+          "channel": "La Tronche en Biais",
+          "url": "https://www.youtube.com/watch?v=5lXIK_4tpDs",
+          "own": false
+        }
+      ],
+      "next": {
+        "title": "La sagesse ancestrale savait-elle des choses que la science ignore ?",
+        "url": "https://www.youtube.com/watch?v=AFk9CaSz7PY"
+      },
+      "shorts": [],
+      "corrections": []
+    },
     {
       "id": "l-immaculee-conception-est-elle-dans-la-bible-8508",
       "title": "Non, Frère Paul-Adrien, la Bible ignore l'Immaculée Conception",

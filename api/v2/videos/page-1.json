@@ -1,12 +1,40 @@
 {
   "version": 2,
-  "total": 128,
+  "total": 129,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "une-sagesse-transmise-depuis-des-millenaires-peut-288a",
+      "title": "Une sagesse ancestrale qui traverse les siècles peut-elle se tromper ?",
+      "format": "video",
+      "publishedAt": "2026-12-08T11:30:25.304Z",
+      "durationSeconds": 635,
+      "rubric": {
+        "id": "esprit-critique",
+        "name": "Esprit critique"
+      },
+      "claim": null,
+      "technique": {
+        "id": "appel-a-l-anciennete",
+        "name": "L'appel à l'ancienneté"
+      },
+      "techniques": [],
+      "answers": null,
+      "series": null,
+      "youtube": {
+        "id": "5fAcsvUIREs",
+        "url": "https://www.youtube.com/watch?v=5fAcsvUIREs",
+        "thumbnail": "https://i.ytimg.com/vi/5fAcsvUIREs/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/une-sagesse-transmise-depuis-des-millenaires-peut-288a/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/une-sagesse-transmise-depuis-des-millenaires-peut-288a.json"
+      }
+    },
     {
       "id": "l-immaculee-conception-est-elle-dans-la-bible-8508",
       "title": "Non, Frère Paul-Adrien, la Bible ignore l'Immaculée Conception",
@@ -2015,52 +2043,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/les-vrais-dangers-de-l-ia-etudes-scientifiques-a-c05c/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/les-vrais-dangers-de-l-ia-etudes-scientifiques-a-c05c.json"
-      }
-    },
-    {
-      "id": "sentir-la-presence-d-un-proche-defunt-pendant-le-120d",
-      "title": "Non, La Télé de Lilou Macé, sentir un défunt ne prouve pas l'âme",
-      "format": "short",
-      "publishedAt": "2026-10-12T18:00:03.862Z",
-      "durationSeconds": 123,
-      "rubric": {
-        "id": "philosophie",
-        "name": "Philosophie moderne"
-      },
-      "claim": {
-        "statement": "Les personnes en deuil qui sentent une présence, un souffle ou voient apparaître un proche défunt ne sont pas victimes de leur imagination : ces contacts avec les morts sont réels, plus de la moitié des endeuillés les vivent, et ils montrent que l'âme survit à la mort, comme les traditions védiques l'ont toujours admis.",
-        "verdict": "trompeur",
-        "verdictLabel": "Trompeur"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "temoignage-inverifiable",
-          "name": "Le témoignage invérifiable"
-        },
-        {
-          "id": "caution-scientifique",
-          "name": "La caution scientifique détournée"
-        },
-        {
-          "id": "appel-a-l-anciennete",
-          "name": "L'appel à l'ancienneté"
-        }
-      ],
-      "answers": {
-        "title": "Contact avec défunts_ Science, Védas et expériences vécues",
-        "channel": "La Télé de Lilou Macé",
-        "url": "https://www.youtube.com/watch?v=s3GeA8W-Uxg"
-      },
-      "series": null,
-      "youtube": {
-        "id": "O1bBF6R6FwA",
-        "url": "https://www.youtube.com/watch?v=O1bBF6R6FwA",
-        "thumbnail": "https://i.ytimg.com/vi/O1bBF6R6FwA/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/sentir-la-presence-d-un-proche-defunt-pendant-le-120d/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/sentir-la-presence-d-un-proche-defunt-pendant-le-120d.json"
       }
     }
   ]
