@@ -1,9 +1,159 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T09:16:05.576Z",
+  "generatedAt": "2026-12-08T09:18:01.300Z",
   "license": "CC BY 4.0",
   "site": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources",
   "videos": [
+    {
+      "id": "l-immaculee-conception-est-elle-dans-la-bible-8508",
+      "title": "Non, Frère Paul-Adrien, la Bible ignore l'Immaculée Conception",
+      "format": "short",
+      "publishedAt": "2026-12-08T09:17:00.745Z",
+      "durationSeconds": 124,
+      "rubric": {
+        "id": "religions",
+        "name": "Religions"
+      },
+      "claim": {
+        "statement": "La Vierge Marie a été préservée du péché originel dès le premier instant de sa conception par une grâce particulière de Dieu (dogme de l'Immaculée Conception).",
+        "verdict": "inverifiable",
+        "verdictLabel": "Invérifiable",
+        "summary": "Aucune donnée historique ou empirique ne permet de tester une préservation surnaturelle du péché originel dès la conception, et les textes bibliques comme Luc 1,28 ne l'énoncent pas. Longtemps contestée au sein même de l'Église par Bernard de Clairvaux, Thomas d'Aquin et Bonaventure, cette doctrine repose en dernier ressort sur la définition dogmatique proclamée par Pie IX le 8 décembre 1854."
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "argument-autorite",
+          "name": "L'argument d'autorité"
+        },
+        {
+          "id": "relecture-a-posteriori",
+          "name": "La relecture après coup"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": {
+        "title": "8 décembre, immaculée conception",
+        "channel": "Frère Paul-Adrien",
+        "channelId": "UCWsPptxhLaTv8ATmceTOTog",
+        "url": "https://www.youtube.com/watch?v=AHwQoBEoJ5g",
+        "passages": [
+          {
+            "text": "8 décembre, immaculée conception"
+          }
+        ]
+      },
+      "series": null,
+      "youtube": {
+        "id": "h8xJQLBz_es",
+        "url": "https://www.youtube.com/watch?v=h8xJQLBz_es",
+        "thumbnail": "https://i.ytimg.com/vi/h8xJQLBz_es/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-immaculee-conception-est-elle-dans-la-bible-8508/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-immaculee-conception-est-elle-dans-la-bible-8508.json"
+      },
+      "facts": [
+        {
+          "text": "L'Immaculée Conception concerne exclusivement la conception de Marie dans le sein de sa mère Anne, et non la conception virginale de Jésus.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Immaculate Conception",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://www.britannica.com/topic/Immaculate-Conception-Roman-Catholicism"
+            }
+          ]
+        },
+        {
+          "text": "Le 8 décembre 1854, le pape Pie IX a promulgué la constitution apostolique Ineffabilis Deus définissant le dogme de l'Immaculée Conception de Marie.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Costituzione apostolica Ineffabilis Deus",
+              "publisher": "Saint-Siège (vatican.va)",
+              "url": "https://www.vatican.va/content/pius-ix/it/documents/18541208-costituzione-apostolica-ineffabilis-deus.html"
+            }
+          ]
+        },
+        {
+          "text": "Au Moyen Âge, des théologiens majeurs comme Bernard de Clairvaux, Thomas d'Aquin et Bonaventure ont rejeté la croyance en l'Immaculée Conception au nom de la rédemption universelle, comme le documente Marielle Lamy (2000).",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "L'Immaculée Conception. Étapes et enjeux d'une controverse au Moyen Age (XIIe-XVe siècles)",
+              "publisher": "Institut d'Études Augustiniennes (HAL)",
+              "url": "https://hal.science/hal-03316934"
+            },
+            {
+              "title": "Immaculate Conception",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://www.britannica.com/topic/Immaculate-Conception-Roman-Catholicism"
+            }
+          ]
+        },
+        {
+          "text": "Le théologien franciscain Jean Duns Scot a levé l'objection de Thomas d'Aquin concernant la rédemption universelle grâce au concept de rédemption préservative, analysé par Marilyn McCord Adams (2010).",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "The Immaculate Conception of the Blessed Virgin Mary: A Thought-Experiment in Medieval Philosophical Theology",
+              "publisher": "Harvard Theological Review / Cambridge University Press",
+              "url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/immaculate-conception-of-the-blessed-virgin-mary-a-thoughtexperiment-in-medieval-philosophical-theology/D5E6F5441E6F3CC8A4F13E784FBB5C16"
+            }
+          ]
+        },
+        {
+          "text": "En Luc 1,28, le participe grec kecharitomene exprime la faveur divine sans mentionner le péché originel, et le rapport œcuménique de la commission ARCIC II (2005) examine l'articulation critique entre ce texte biblique et la définition dogmatique de 1854.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Mary: Grace and Hope in Christ (ARCIC II, 2005)",
+              "publisher": "Anglican-Roman Catholic International Commission / Vatican.va",
+              "url": "https://www.vatican.va/roman_curia/pontifical_councils/chrstuni/angl-comm-docs/rc_pc_chrstuni_doc_20050516_mary-grace-and-hope_en.html"
+            },
+            {
+              "title": "Kecharitomene (Lk. 1:28) in the Light of Gen. 18:16-33: A Matter of Quantity",
+              "publisher": "Marian Studies / University of Dayton",
+              "url": "https://ecommons.udayton.edu/marian_studies/vol55/iss1/10"
+            }
+          ]
+        },
+        {
+          "text": "Aucun texte biblique ne décrit explicitement Marie comme ayant été préservée du péché originel dès sa conception.",
+          "status": "supported",
+          "note": "",
+          "sources": [
+            {
+              "title": "Mary: Grace and Hope in Christ (ARCIC II, 2005)",
+              "publisher": "Anglican-Roman Catholic International Commission / Vatican.va",
+              "url": "https://www.vatican.va/roman_curia/pontifical_councils/chrstuni/angl-comm-docs/rc_pc_chrstuni_doc_20050516_mary-grace-and-hope_en.html"
+            },
+            {
+              "title": "Immaculate Conception",
+              "publisher": "Encyclopædia Britannica",
+              "url": "https://www.britannica.com/topic/Immaculate-Conception-Roman-Catholicism"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "kind": "not_required",
+        "approximations": []
+      },
+      "references": [],
+      "next": null,
+      "shorts": [],
+      "corrections": []
+    },
     {
       "id": "chamanisme-et-therapies-holistiques-11e6",
       "title": "ABC Talk, ces « trésors intérieurs » ne guérissent rien (partie 3/3)",
@@ -47107,6 +47257,121 @@
       }
     },
     {
+      "id": "frere-paul-adrien-5d5b",
+      "name": "Frère Paul-Adrien",
+      "url": "https://www.youtube.com/channel/UCWsPptxhLaTv8ATmceTOTog",
+      "subscribers": 689000,
+      "answers": [
+        {
+          "examined": {
+            "title": "8 décembre, immaculée conception",
+            "url": "https://www.youtube.com/watch?v=AHwQoBEoJ5g"
+          },
+          "video": {
+            "id": "l-immaculee-conception-est-elle-dans-la-bible-8508",
+            "title": "Non, Frère Paul-Adrien, la Bible ignore l'Immaculée Conception",
+            "format": "short",
+            "publishedAt": "2026-12-08T09:17:00.745Z",
+            "durationSeconds": 124,
+            "rubric": {
+              "id": "religions",
+              "name": "Religions"
+            },
+            "claim": {
+              "statement": "La Vierge Marie a été préservée du péché originel dès le premier instant de sa conception par une grâce particulière de Dieu (dogme de l'Immaculée Conception).",
+              "verdict": "inverifiable",
+              "verdictLabel": "Invérifiable"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "argument-autorite",
+                "name": "L'argument d'autorité"
+              },
+              {
+                "id": "relecture-a-posteriori",
+                "name": "La relecture après coup"
+              },
+              {
+                "id": "infalsifiabilite",
+                "name": "L'affirmation à l'épreuve de tout"
+              }
+            ],
+            "answers": {
+              "title": "8 décembre, immaculée conception",
+              "channel": "Frère Paul-Adrien",
+              "url": "https://www.youtube.com/watch?v=AHwQoBEoJ5g"
+            },
+            "series": null,
+            "youtube": {
+              "id": "h8xJQLBz_es",
+              "url": "https://www.youtube.com/watch?v=h8xJQLBz_es",
+              "thumbnail": "https://i.ytimg.com/vi/h8xJQLBz_es/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-immaculee-conception-est-elle-dans-la-bible-8508/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-immaculee-conception-est-elle-dans-la-bible-8508.json"
+            }
+          }
+        },
+        {
+          "examined": {
+            "title": "Les MORTS nous VOIENT-ILS ? Fantômes, signes, purgatoire… les réponses d’un prêtre de @montligeon",
+            "url": "https://www.youtube.com/watch?v=OrnSPDx61-c"
+          },
+          "video": {
+            "id": "nos-defunts-nous-voient-ils-depuis-l-au-dela-d49d",
+            "title": "Frère Paul-Adrien, rien ne prouve que nos morts nous voient",
+            "format": "short",
+            "publishedAt": "2026-11-03T20:43:24.773Z",
+            "durationSeconds": 116,
+            "rubric": {
+              "id": "religions",
+              "name": "Religions"
+            },
+            "claim": {
+              "statement": "Les défunts continuent d'exister après la mort : leur âme survit, peut nous voir, entendre nos prières et intercéder pour nous, et la communion des saints maintient un lien d'amour entre les vivants et les morts.",
+              "verdict": "non_demontre",
+              "verdictLabel": "Non démontré"
+            },
+            "technique": null,
+            "techniques": [
+              {
+                "id": "argument-autorite",
+                "name": "L'argument d'autorité"
+              },
+              {
+                "id": "temoignage-inverifiable",
+                "name": "Le témoignage invérifiable"
+              },
+              {
+                "id": "infalsifiabilite",
+                "name": "L'affirmation à l'épreuve de tout"
+              }
+            ],
+            "answers": {
+              "title": "Les MORTS nous VOIENT-ILS ? Fantômes, signes, purgatoire… les réponses d’un prêtre de @montligeon",
+              "channel": "Frère Paul-Adrien",
+              "url": "https://www.youtube.com/watch?v=OrnSPDx61-c"
+            },
+            "series": null,
+            "youtube": {
+              "id": "Yj0vH1kIfb0",
+              "url": "https://www.youtube.com/watch?v=Yj0vH1kIfb0",
+              "thumbnail": "https://i.ytimg.com/vi/Yj0vH1kIfb0/hqdefault.jpg"
+            },
+            "links": {
+              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/nos-defunts-nous-voient-ils-depuis-l-au-dela-d49d/",
+              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/nos-defunts-nous-voient-ils-depuis-l-au-dela-d49d.json"
+            }
+          }
+        }
+      ],
+      "links": {
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/frere-paul-adrien-5d5b.json"
+      }
+    },
+    {
       "id": "coffeebird-official-6800",
       "name": "Coffeebird_official",
       "url": "https://www.youtube.com/channel/UCmkxA7DNnj4HCFLeUHgCjmg",
@@ -47223,69 +47488,6 @@
       ],
       "links": {
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/enoch-decrypte-c01d.json"
-      }
-    },
-    {
-      "id": "frere-paul-adrien-5d5b",
-      "name": "Frère Paul-Adrien",
-      "url": "https://www.youtube.com/channel/UCWsPptxhLaTv8ATmceTOTog",
-      "subscribers": 689000,
-      "answers": [
-        {
-          "examined": {
-            "title": "Les MORTS nous VOIENT-ILS ? Fantômes, signes, purgatoire… les réponses d’un prêtre de @montligeon",
-            "url": "https://www.youtube.com/watch?v=OrnSPDx61-c"
-          },
-          "video": {
-            "id": "nos-defunts-nous-voient-ils-depuis-l-au-dela-d49d",
-            "title": "Frère Paul-Adrien, rien ne prouve que nos morts nous voient",
-            "format": "short",
-            "publishedAt": "2026-11-03T20:43:24.773Z",
-            "durationSeconds": 116,
-            "rubric": {
-              "id": "religions",
-              "name": "Religions"
-            },
-            "claim": {
-              "statement": "Les défunts continuent d'exister après la mort : leur âme survit, peut nous voir, entendre nos prières et intercéder pour nous, et la communion des saints maintient un lien d'amour entre les vivants et les morts.",
-              "verdict": "non_demontre",
-              "verdictLabel": "Non démontré"
-            },
-            "technique": null,
-            "techniques": [
-              {
-                "id": "argument-autorite",
-                "name": "L'argument d'autorité"
-              },
-              {
-                "id": "temoignage-inverifiable",
-                "name": "Le témoignage invérifiable"
-              },
-              {
-                "id": "infalsifiabilite",
-                "name": "L'affirmation à l'épreuve de tout"
-              }
-            ],
-            "answers": {
-              "title": "Les MORTS nous VOIENT-ILS ? Fantômes, signes, purgatoire… les réponses d’un prêtre de @montligeon",
-              "channel": "Frère Paul-Adrien",
-              "url": "https://www.youtube.com/watch?v=OrnSPDx61-c"
-            },
-            "series": null,
-            "youtube": {
-              "id": "Yj0vH1kIfb0",
-              "url": "https://www.youtube.com/watch?v=Yj0vH1kIfb0",
-              "thumbnail": "https://i.ytimg.com/vi/Yj0vH1kIfb0/hqdefault.jpg"
-            },
-            "links": {
-              "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/nos-defunts-nous-voient-ils-depuis-l-au-dela-d49d/",
-              "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/nos-defunts-nous-voient-ils-depuis-l-au-dela-d49d.json"
-            }
-          }
-        }
-      ],
-      "links": {
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/frere-paul-adrien-5d5b.json"
       }
     },
     {

@@ -1,12 +1,58 @@
 {
   "version": 2,
-  "total": 127,
+  "total": 128,
   "pageSize": 50,
   "page": 1,
   "pages": 3,
   "previous": null,
   "next": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/page-2.json",
   "items": [
+    {
+      "id": "l-immaculee-conception-est-elle-dans-la-bible-8508",
+      "title": "Non, Frère Paul-Adrien, la Bible ignore l'Immaculée Conception",
+      "format": "short",
+      "publishedAt": "2026-12-08T09:17:00.745Z",
+      "durationSeconds": 124,
+      "rubric": {
+        "id": "religions",
+        "name": "Religions"
+      },
+      "claim": {
+        "statement": "La Vierge Marie a été préservée du péché originel dès le premier instant de sa conception par une grâce particulière de Dieu (dogme de l'Immaculée Conception).",
+        "verdict": "inverifiable",
+        "verdictLabel": "Invérifiable"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "argument-autorite",
+          "name": "L'argument d'autorité"
+        },
+        {
+          "id": "relecture-a-posteriori",
+          "name": "La relecture après coup"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": {
+        "title": "8 décembre, immaculée conception",
+        "channel": "Frère Paul-Adrien",
+        "url": "https://www.youtube.com/watch?v=AHwQoBEoJ5g"
+      },
+      "series": null,
+      "youtube": {
+        "id": "h8xJQLBz_es",
+        "url": "https://www.youtube.com/watch?v=h8xJQLBz_es",
+        "thumbnail": "https://i.ytimg.com/vi/h8xJQLBz_es/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-immaculee-conception-est-elle-dans-la-bible-8508/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-immaculee-conception-est-elle-dans-la-bible-8508.json"
+      }
+    },
     {
       "id": "chamanisme-et-therapies-holistiques-11e6",
       "title": "ABC Talk, ces « trésors intérieurs » ne guérissent rien (partie 3/3)",
@@ -2015,41 +2061,6 @@
       "links": {
         "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/sentir-la-presence-d-un-proche-defunt-pendant-le-120d/",
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/sentir-la-presence-d-un-proche-defunt-pendant-le-120d.json"
-      }
-    },
-    {
-      "id": "ghost-in-the-shell-plus-realiste-qu-on-le-pense-c263",
-      "title": "Ghost in the Shell : pourra-t-on transférer son âme dans une machine ? Ce que dit la science",
-      "format": "video",
-      "publishedAt": "2026-10-12T14:45:10.524Z",
-      "durationSeconds": 707,
-      "rubric": null,
-      "claim": {
-        "statement": "Comme dans Ghost in the Shell, notre esprit est un « ghost » distinct du cerveau, et les implants cérébraux permettront bientôt de le télécharger et de le transférer dans une machine.",
-        "verdict": "non_demontre",
-        "verdictLabel": "Non démontré"
-      },
-      "technique": null,
-      "techniques": [
-        {
-          "id": "caution-scientifique",
-          "name": "La caution scientifique détournée"
-        },
-        {
-          "id": "infalsifiabilite",
-          "name": "L'affirmation à l'épreuve de tout"
-        }
-      ],
-      "answers": null,
-      "series": null,
-      "youtube": {
-        "id": "d_cYKeU-9fE",
-        "url": "https://www.youtube.com/watch?v=d_cYKeU-9fE",
-        "thumbnail": "https://i.ytimg.com/vi/d_cYKeU-9fE/hqdefault.jpg"
-      },
-      "links": {
-        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/ghost-in-the-shell-plus-realiste-qu-on-le-pense-c263/",
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/ghost-in-the-shell-plus-realiste-qu-on-le-pense-c263.json"
       }
     }
   ],

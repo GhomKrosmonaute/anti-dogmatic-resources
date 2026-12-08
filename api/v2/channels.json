@@ -52,6 +52,16 @@
       }
     },
     {
+      "id": "frere-paul-adrien-5d5b",
+      "name": "Frère Paul-Adrien",
+      "url": "https://www.youtube.com/channel/UCWsPptxhLaTv8ATmceTOTog",
+      "subscribers": 689000,
+      "answers": 2,
+      "links": {
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/frere-paul-adrien-5d5b.json"
+      }
+    },
+    {
       "id": "coffeebird-official-6800",
       "name": "Coffeebird_official",
       "url": "https://www.youtube.com/channel/UCmkxA7DNnj4HCFLeUHgCjmg",
@@ -69,16 +79,6 @@
       "answers": 1,
       "links": {
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/enoch-decrypte-c01d.json"
-      }
-    },
-    {
-      "id": "frere-paul-adrien-5d5b",
-      "name": "Frère Paul-Adrien",
-      "url": "https://www.youtube.com/channel/UCWsPptxhLaTv8ATmceTOTog",
-      "subscribers": 689000,
-      "answers": 1,
-      "links": {
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/frere-paul-adrien-5d5b.json"
       }
     },
     {

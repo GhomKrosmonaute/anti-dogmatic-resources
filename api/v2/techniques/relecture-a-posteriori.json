@@ -41,6 +41,52 @@
   ],
   "examples": [
     {
+      "id": "l-immaculee-conception-est-elle-dans-la-bible-8508",
+      "title": "Non, Frère Paul-Adrien, la Bible ignore l'Immaculée Conception",
+      "format": "short",
+      "publishedAt": "2026-12-08T09:17:00.745Z",
+      "durationSeconds": 124,
+      "rubric": {
+        "id": "religions",
+        "name": "Religions"
+      },
+      "claim": {
+        "statement": "La Vierge Marie a été préservée du péché originel dès le premier instant de sa conception par une grâce particulière de Dieu (dogme de l'Immaculée Conception).",
+        "verdict": "inverifiable",
+        "verdictLabel": "Invérifiable"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "argument-autorite",
+          "name": "L'argument d'autorité"
+        },
+        {
+          "id": "relecture-a-posteriori",
+          "name": "La relecture après coup"
+        },
+        {
+          "id": "infalsifiabilite",
+          "name": "L'affirmation à l'épreuve de tout"
+        }
+      ],
+      "answers": {
+        "title": "8 décembre, immaculée conception",
+        "channel": "Frère Paul-Adrien",
+        "url": "https://www.youtube.com/watch?v=AHwQoBEoJ5g"
+      },
+      "series": null,
+      "youtube": {
+        "id": "h8xJQLBz_es",
+        "url": "https://www.youtube.com/watch?v=h8xJQLBz_es",
+        "thumbnail": "https://i.ytimg.com/vi/h8xJQLBz_es/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/l-immaculee-conception-est-elle-dans-la-bible-8508/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/l-immaculee-conception-est-elle-dans-la-bible-8508.json"
+      }
+    },
+    {
       "id": "le-livre-d-henoch-et-le-grand-sphinx-de-gizeh-46ca",
       "title": "Le Livre d'Hénoch et le Sphinx de Gizeh : que cache vraiment le gardien au visage brisé ?",
       "format": "video",
