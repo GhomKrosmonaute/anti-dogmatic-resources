@@ -22,6 +22,16 @@
       }
     },
     {
+      "id": "abc-talk-tv-ef06",
+      "name": "ABC TALK TV",
+      "url": "https://www.youtube.com/channel/UCmq4zc4J2u4IOpuwnYjSv6A",
+      "subscribers": 316000,
+      "answers": 4,
+      "links": {
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/abc-talk-tv-ef06.json"
+      }
+    },
+    {
       "id": "elohim-b7b2",
       "name": "Elohim",
       "url": "https://www.youtube.com/channel/UC2w81_CZFXgQ1RJWgjQlZcQ",
@@ -29,16 +39,6 @@
       "answers": 4,
       "links": {
         "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/elohim-b7b2.json"
-      }
-    },
-    {
-      "id": "abc-talk-tv-ef06",
-      "name": "ABC TALK TV",
-      "url": "https://www.youtube.com/channel/UCmq4zc4J2u4IOpuwnYjSv6A",
-      "subscribers": 316000,
-      "answers": 3,
-      "links": {
-        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/channels/abc-talk-tv-ef06.json"
       }
     },
     {

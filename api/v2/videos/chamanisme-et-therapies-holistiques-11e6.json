@@ -1,0 +1,138 @@
+{
+  "version": 2,
+  "id": "chamanisme-et-therapies-holistiques-11e6",
+  "title": "ABC Talk, ces « trésors intérieurs » ne guérissent rien (partie 3/3)",
+  "format": "short",
+  "publishedAt": "2026-12-08T09:11:42.392Z",
+  "durationSeconds": 129,
+  "rubric": {
+    "id": "pseudo-sciences",
+    "name": "Pseudo-sciences et charlatans"
+  },
+  "claim": {
+    "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
+    "verdict": "trompeur",
+    "verdictLabel": "Trompeur",
+    "summary": "Cette promesse est trompeuse parce qu'elle confond des traditions autochtones ancrées dans leur communauté avec un néo-chamanisme occidental tourné vers le développement personnel. Même si un rituel peut apaiser le ressenti par des effets contextuels et relationnels, les revues cliniques ne prouvent pas d'efficacité thérapeutique propre et la Miviludes signale des risques d'emprise psychologique et de rupture de soins."
+  },
+  "technique": null,
+  "techniques": [
+    {
+      "id": "appel-a-l-anciennete",
+      "name": "L'appel à l'ancienneté"
+    },
+    {
+      "id": "temoignage-inverifiable",
+      "name": "Le témoignage invérifiable"
+    },
+    {
+      "id": "placebo",
+      "name": "Le placebo pris pour un remède"
+    }
+  ],
+  "answers": {
+    "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+    "channel": "ABC TALK TV",
+    "channelId": "UCmq4zc4J2u4IOpuwnYjSv6A",
+    "url": "https://www.youtube.com/watch?v=K8xTts55Rlk",
+    "passages": [
+      {
+        "text": "Pérou, Amazonie, Brésil et bien d’autres territoires : elle raconte avoir été régulièrement approchée par des sages et des chamanes qui lui parlaient déjà des « trésors » qu’elle porterait en elle."
+      },
+      {
+        "text": "----------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+      }
+    ]
+  },
+  "series": {
+    "part": 3,
+    "parts": 3
+  },
+  "youtube": {
+    "id": "K1-L4m8-mcU",
+    "url": "https://www.youtube.com/watch?v=K1-L4m8-mcU",
+    "thumbnail": "https://i.ytimg.com/vi/K1-L4m8-mcU/hqdefault.jpg"
+  },
+  "links": {
+    "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-11e6/",
+    "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-11e6.json"
+  },
+  "facts": [
+    {
+      "text": "En 1995, l'anthropologue Paul C. Johnson a comparé les rituels shuars d'Équateur à leurs adaptations urbaines à Chicago, distinguant le chamanisme autochtone ancré dans une cosmologie et une communauté précises du néo-chamanisme occidental orienté vers la quête individuelle.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Shamanism from Ecuador to Chicago: A Case Study in New Age Ritual Appropriation",
+          "publisher": "Religion",
+          "url": "https://doi.org/10.1006/reli.1995.0015"
+        },
+        {
+          "title": "Paul Christopher Johnson — Faculty Profile",
+          "publisher": "University of Michigan",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFgn12IF4jIWYtzzKS-2m_taPnVozSXW-qOeHhN7xhk-UvBbXcr5Q50zNRbQDvf1J2WihG-LwBA7Fh3CUtlSupGrFQBHrQ7w3nmr85XvFhWNnhVNznF6SUrC8Ci9Mbeerp4CpRqS0uMjSCVplbIhFA"
+        }
+      ]
+    },
+    {
+      "text": "En 2011, Ted J. Kaptchuk montre que les rituels de soin produisent des effets sur le ressenti par des mécanismes contextuels comme les attentes et la relation thérapeutique, plutôt que par une énergie invisible.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Placebo studies and ritual theory: a comparative analysis of Navajo, acupuncture and biomedical healing",
+          "publisher": "Philosophical Transactions of the Royal Society B (PubMed Central)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3130398/"
+        }
+      ]
+    },
+    {
+      "text": "La revue systématique Cochrane de Janine Joyce et G. Peter Herbison (2015) ne retient que 3 essais contrôlés randomisés éligibles sur le reiki (62 participants au total) et conclut que les preuves scientifiques sont insuffisantes pour démontrer une efficacité contre l'anxiété ou la dépression.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Reiki for depression and anxiety",
+          "publisher": "Cochrane Database of Systematic Reviews",
+          "url": "https://doi.org/10.1002/14651858.CD006833.pub2"
+        },
+        {
+          "title": "Reiki for depression and anxiety (PMC11088458)",
+          "publisher": "PubMed Central (NIH)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11088458/"
+        }
+      ]
+    },
+    {
+      "text": "Dans son rapport d'activité 2022-2024 publié en 2025, la Miviludes recense 4 571 saisines en 2024, soit un doublement depuis 2015, et alerte sur les risques d'emprise psychologique et de rupture de soins liés au néo-chamanisme.",
+      "status": "supported",
+      "note": "",
+      "sources": [
+        {
+          "title": "Rapport d'activité 2022-2024 de la Miviludes",
+          "publisher": "Ministère de l'Intérieur (Miviludes)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmRfa5JmqzXhazyS-Ij-mfY297djy7moX0dC-KQ_UfTvwHnDNLGcorDWmDRN7hdbj9hcr25hMILXdAKZIYXqC_ZO-O5vwdaavYiN0NGszzoX25MV1dJTdvKz43cEvpzkWSogPf-_A7-6nkLcEUTy6cP2nZLuk1pfoGghzDClZMY86O9jx9Bj2ZNIZdVbLc4Bpc_9A="
+        },
+        {
+          "title": "Rapport d'activité 2022-2024 de la Miviludes",
+          "publisher": "Vie-publique.fr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUuYeY4-0hESe8BREdPKQ5bumqbLdiHI_bcLizVywxAukaibG32uIFsWNSSPOx4R91hp9qNFMHvG0jJNVPh_IgTnA0im1PS0FFtWMXrQqYkZCsjVLPeZdRHUye54kGifYrRSs1RgaHvK9k3laLOgrOvCXIBD-FZVSXkQI4pXCG-N2Gg6rGygZV5OkWXPbtlb2I6i0="
+        }
+      ]
+    }
+  ],
+  "review": {
+    "kind": "not_required",
+    "approximations": [
+      {
+        "excerpt": "Or le danger existe : le rapport 2022-2024 de la Miviludes, paru en 2025, compte 4 571 saisines en 2024, le double de 2015, et alerte sur l'emprise psychologique et la rupture de soins liées au néo-chamanisme.",
+        "note": "« le double de 2015 » est un ordre de grandeur arrondi pour l'évolution du nombre de saisines administratives ; l'argument porte sur la forte hausse des signalements et ne dépend pas du ratio exact."
+      }
+    ]
+  },
+  "references": [],
+  "next": null,
+  "shorts": [],
+  "corrections": []
+}

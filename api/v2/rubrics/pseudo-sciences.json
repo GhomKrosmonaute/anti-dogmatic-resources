@@ -5,6 +5,55 @@
   "description": "astrologie, voyance, numérologie, tarot, médecines alternatives, bullshit quantique, lithothérapie, développement personnel",
   "items": [
     {
+      "id": "chamanisme-et-therapies-holistiques-11e6",
+      "title": "ABC Talk, ces « trésors intérieurs » ne guérissent rien (partie 3/3)",
+      "format": "short",
+      "publishedAt": "2026-12-08T09:11:42.392Z",
+      "durationSeconds": 129,
+      "rubric": {
+        "id": "pseudo-sciences",
+        "name": "Pseudo-sciences et charlatans"
+      },
+      "claim": {
+        "statement": "Les traditions chamaniques ancestrales et les thérapies holistiques transmettent des savoirs spirituels capables de révéler nos trésors intérieurs et de soigner le corps et l'esprit.",
+        "verdict": "trompeur",
+        "verdictLabel": "Trompeur"
+      },
+      "technique": null,
+      "techniques": [
+        {
+          "id": "appel-a-l-anciennete",
+          "name": "L'appel à l'ancienneté"
+        },
+        {
+          "id": "temoignage-inverifiable",
+          "name": "Le témoignage invérifiable"
+        },
+        {
+          "id": "placebo",
+          "name": "Le placebo pris pour un remède"
+        }
+      ],
+      "answers": {
+        "title": "Katia DUCRET transmet aujourd’hui les enseignements reçus auprès de chamanes",
+        "channel": "ABC TALK TV",
+        "url": "https://www.youtube.com/watch?v=K8xTts55Rlk"
+      },
+      "series": {
+        "part": 3,
+        "parts": 3
+      },
+      "youtube": {
+        "id": "K1-L4m8-mcU",
+        "url": "https://www.youtube.com/watch?v=K1-L4m8-mcU",
+        "thumbnail": "https://i.ytimg.com/vi/K1-L4m8-mcU/hqdefault.jpg"
+      },
+      "links": {
+        "page": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/v/chamanisme-et-therapies-holistiques-11e6/",
+        "api": "https://ghomkrosmonaute.github.io/anti-dogmatic-resources/api/v2/videos/chamanisme-et-therapies-holistiques-11e6.json"
+      }
+    },
+    {
       "id": "chamanisme-et-therapies-holistiques-bb0d",
       "title": "ABC Talk, mêler des traditions chamaniques ne fait pas un soin (partie 2/3)",
       "format": "short",
